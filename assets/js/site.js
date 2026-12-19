@@ -3,6 +3,39 @@
   "use strict";
 
   var STORAGE_KEY = "viz_study_theme";
+  var MODE_KEY = "viz_study_mode";
+
+  // 読み手のモード：beginner（はじめての人向け、既定）／expert（可視化研究者向け）。
+  // ページ内の [data-for="beginner"] / [data-for="expert"] の出し分けは CSS で行う。
+  function currentMode() {
+    try { return localStorage.getItem(MODE_KEY) === "expert" ? "expert" : "beginner"; } catch (e) { return "beginner"; }
+  }
+  function setMode(m) {
+    try { localStorage.setItem(MODE_KEY, m); } catch (e) {}
+    document.documentElement.setAttribute("data-mode", m);
+    document.querySelectorAll("[data-mode-btn]").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-mode-btn") === m));
+    });
+  }
+  document.documentElement.setAttribute("data-mode", currentMode());
+
+  function addModeToggle() {
+    var nav = document.querySelector(".site-header nav");
+    if (!nav || nav.querySelector(".mode-toggle")) return;
+    var box = document.createElement("div");
+    box.className = "mode-toggle";
+    box.setAttribute("role", "group");
+    box.setAttribute("aria-label", "読み手のモード");
+    box.innerHTML =
+      '<button type="button" data-mode-btn="beginner">はじめての人</button>' +
+      '<button type="button" data-mode-btn="expert">研究者</button>';
+    box.addEventListener("click", function (e) {
+      var m = e.target.getAttribute && e.target.getAttribute("data-mode-btn");
+      if (m) setMode(m);
+    });
+    nav.insertBefore(box, nav.firstChild);
+    setMode(currentMode());
+  }
 
   function applyTheme(theme) {
     if (theme === "dark" || theme === "light") {
@@ -48,6 +81,7 @@
       updateToggleLabel();
     }
 
+    addModeToggle();
     var grid = document.querySelector("[data-paper-grid]");
     if (grid) renderPaperGrid(grid);
   });
