@@ -25,9 +25,9 @@ COLORS = [  # metro-figure の色 → サイトの CSS 変数
 def restyle(svg: str) -> str:
     svg = re.sub(r"<\?xml[^>]*>", "", svg)
     svg = re.sub(r"<defs>.*?</defs>", "", svg, flags=re.S)          # 網点の模様
-    svg = re.sub(r'<g[^>]*fill="url\(#ht\)"[^>]*>.*?</g>', "", svg, flags=re.S)  # 網点の影
-    svg = re.sub(r'\s(fill|stroke)="url\(#hti?\)"', "", svg)
+    svg = re.sub(r'<g[^>]*fill="url\(#hti?\)"[^>]*>.*?</g>', "", svg, flags=re.S)  # 網点の影（箱とアイコン）
     svg = re.sub(r"<[^>]*(fill|stroke)=\"url\(#hti?\)\"[^>]*/>", "", svg)
+    svg = re.sub(r'\s(fill|stroke)="url\(#hti?\)"', "", svg)
     svg = re.sub(r'font-family="[^"]*"', 'font-family="inherit"', svg)
     # 比較の図の強調列の見出し：黄の地 → 淡い青の地（文字を読めるように）
     svg = re.sub(r'(<path d="M[\d.]+ [\d.]+ V[\d.]+ a[^"]*"\s)fill="#ffd23f"', rf'\1fill="{TINT}"', svg)
