@@ -4,6 +4,11 @@
 
   var STORAGE_KEY = "viz_study_theme";
   var MODE_KEY = "viz_study_mode";
+  // サイトの根（papers.json の場所）。site.js の src から求める（記事ページは ../../）。
+  var ROOT = (function () {
+    var s = document.currentScript && document.currentScript.getAttribute("src") || "";
+    return s.split("assets/js/site.js")[0];
+  })();
 
   // 読み手のモード：beginner（はじめての人向け、既定）／expert（可視化研究者向け）。
   // ページ内の [data-for="beginner"] / [data-for="expert"] の出し分けは CSS で行う。
@@ -16,6 +21,7 @@
     document.querySelectorAll("[data-mode-btn]").forEach(function (b) {
       b.setAttribute("aria-pressed", String(b.getAttribute("data-mode-btn") === m));
     });
+    buildToc();
   }
   document.documentElement.setAttribute("data-mode", currentMode());
 
@@ -81,10 +87,53 @@
       updateToggleLabel();
     }
 
+    addSidebar();
     addModeToggle();
     var grid = document.querySelector("[data-paper-grid]");
     if (grid) renderPaperGrid(grid);
   });
+
+  // ブログ風の 2 カラム：本文を article に入れ、右にサイドバーを足す。
+  function addSidebar() {
+    var main = document.querySelector("main.wrap");
+    if (!main || main.classList.contains("has-sidebar") || main.hasAttribute("data-no-sidebar")) return;
+    var post = document.createElement("article");
+    post.className = "post";
+    while (main.firstChild) post.appendChild(main.firstChild);
+    var side = document.createElement("aside");
+    side.className = "sidebar";
+    side.innerHTML =
+      '<section class="widget"><h4>このサイトについて</h4>' +
+        '<p>可視化の研究論文を、触れるデモと図説で紹介するブログです。右上で「はじめての人」と「研究者」の読み方を切り替えられます。</p></section>' +
+      '<section class="widget toc-widget" hidden><h4>目次</h4><ol data-toc></ol></section>' +
+      '<section class="widget"><h4>最近の記事</h4><ul class="recent" data-recent><li>読み込み中…</li></ul></section>';
+    main.appendChild(post);
+    main.appendChild(side);
+    main.classList.add("has-sidebar");
+    buildToc();
+    fetch(ROOT + "papers.json?v=" + Date.now())
+      .then(function (r) { return r.json(); })
+      .then(function (papers) {
+        papers.sort(function (a, b) { return b.date.localeCompare(a.date); });
+        side.querySelector("[data-recent]").innerHTML = papers.slice(0, 6).map(function (p) {
+          return '<li><a href="' + ROOT + "papers/" + encodeURIComponent(p.slug) + '/">' +
+            (p.locked ? "🔒 " : "") + escapeHtml(p.title.split(":")[0]) + "</a>" +
+            '<span class="recent-date">' + escapeHtml(p.date) + "</span></li>";
+        }).join("");
+      })
+      .catch(function () { side.querySelector("[data-recent]").innerHTML = ""; });
+  }
+
+  // 目次：今のモードで見えている h2 だけを並べる（モードを切り替えたら作り直す）。
+  function buildToc() {
+    var ol = document.querySelector("[data-toc]");
+    var post = document.querySelector("article.post");
+    if (!ol || !post || document.querySelector("[data-paper-grid]")) return;
+    var hs = Array.prototype.filter.call(post.querySelectorAll("h2"), function (h) { return h.offsetParent !== null; });
+    hs.forEach(function (h, i) { if (!h.id) h.id = "sec-" + i; });
+    ol.innerHTML = hs.map(function (h) { return '<li><a href="#' + h.id + '">' + escapeHtml(h.textContent) + "</a></li>"; }).join("");
+    ol.parentNode.hidden = hs.length === 0;
+  }
 
   function renderPaperGrid(grid) {
     // cache-bust papers.json so a new entry shows up immediately after a
@@ -117,6 +166,7 @@
                 '<div class="card-body">' +
                   '<div class="card-date">' + escapeHtml(p.date) + "</div>" +
                   "<h3>" + (p.locked ? '<span title="有料の論文（パスワードで開く）">🔒 </span>' : "") + escapeHtml(p.title) + "</h3>" +
+                  (p.oneLiner ? '<p class="card-excerpt">' + escapeHtml(p.oneLiner) + "</p>" : "") +
                   '<div class="card-tags">' + tagChips + "</div>" +
                 "</div>" +
               "</a>"
