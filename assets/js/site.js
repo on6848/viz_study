@@ -22,6 +22,7 @@
       b.setAttribute("aria-pressed", String(b.getAttribute("data-mode-btn") === m));
     });
     buildToc();
+    document.dispatchEvent(new Event("viz-mode"));
   }
   document.documentElement.setAttribute("data-mode", currentMode());
 
@@ -110,11 +111,13 @@
     main.appendChild(post);
     main.appendChild(side);
     main.classList.add("has-sidebar");
+    decoratePost(post);
     buildToc();
     fetch(ROOT + "papers.json?v=" + Date.now())
       .then(function (r) { return r.json(); })
       .then(function (papers) {
         papers.sort(function (a, b) { return b.date.localeCompare(a.date); });
+        addPostNav(post, papers);
         side.querySelector("[data-recent]").innerHTML = papers.slice(0, 6).map(function (p) {
           return '<li><a href="' + ROOT + "papers/" + encodeURIComponent(p.slug) + '/">' +
             (p.locked ? "🔒 " : "") + escapeHtml(p.title.split(":")[0]) + "</a>" +
@@ -122,6 +125,48 @@
         }).join("");
       })
       .catch(function () { side.querySelector("[data-recent]").innerHTML = ""; });
+  }
+
+  // 記事ページの飾り：日付・読了時間・アイキャッチ（preview.svg）。
+  function thisSlug() {
+    var m = location.pathname.match(/papers\/([^/]+)\/?/);
+    return m ? decodeURIComponent(m[1]) : null;
+  }
+  function decoratePost(post) {
+    var slug = thisSlug(), h1 = post.querySelector("h1");
+    if (!slug || !h1) return;
+    var info = document.createElement("div");
+    info.className = "post-info";
+    var minutes = function () {  // 今のモードで見えている本文の文字数から（500 字／分）
+      return Math.max(1, Math.round(post.innerText.length / 500));
+    };
+    info.innerHTML = "<span>" + escapeHtml(slug.slice(0, 10)) + "</span><span data-read></span>";
+    h1.parentNode.insertBefore(info, h1.nextSibling);
+    var upd = function () { info.querySelector("[data-read]").textContent = "読了 約 " + minutes() + " 分"; };
+    upd();
+    document.addEventListener("viz-mode", upd);
+    fetch("preview.svg").then(function (r) { return r.ok ? r.text() : ""; }).then(function (svg) {
+      if (!svg) return;
+      var eye = document.createElement("div");
+      eye.className = "eyecatch";
+      eye.innerHTML = svg;
+      var at = post.querySelector(".meta") || info;
+      if (at.nextElementSibling && at.nextElementSibling.querySelector(".tag")) at = at.nextElementSibling;  // タグの下に置く
+      at.parentNode.insertBefore(eye, at.nextSibling);
+    }).catch(function () {});
+  }
+  function addPostNav(post, papers) {
+    var slug = thisSlug();
+    var i = papers.findIndex(function (p) { return p.slug === slug; });
+    if (i < 0) return;
+    var link = function (p, cls, label) {
+      return p ? '<a class="' + cls + '" href="' + ROOT + "papers/" + encodeURIComponent(p.slug) + '/"><small>' + label + "</small>" +
+        (p.locked ? "🔒 " : "") + escapeHtml(p.title.split(":")[0]) + "</a>" : "";
+    };
+    var nav = document.createElement("nav");
+    nav.className = "post-nav";
+    nav.innerHTML = link(papers[i + 1], "prev", "← 前の記事") + link(papers[i - 1], "next", "次の記事 →");
+    post.appendChild(nav);
   }
 
   // 目次：今のモードで見えている h2 だけを並べる（モードを切り替えたら作り直す）。
