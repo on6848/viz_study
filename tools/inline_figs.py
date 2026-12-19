@@ -10,6 +10,7 @@
 import html, re, sys
 from pathlib import Path
 
+ICON_STROKE = "1.5"  # アイコンの線の太さ（元は 2.4。2026-12-20 に細くした）
 TINT = "color-mix(in srgb, var(--series-1) 14%, var(--surface-1))"
 COLORS = [  # metro-figure の色 → サイトの CSS 変数
     ('stroke="#161616"', 'stroke="var(--text-secondary)"'),
@@ -31,6 +32,8 @@ def restyle(svg: str) -> str:
     svg = re.sub(r'font-family="[^"]*"', 'font-family="inherit"', svg)
     # 比較の図の強調列の見出し：黄の地 → 淡い青の地（文字を読めるように）
     svg = re.sub(r'(<path d="M[\d.]+ [\d.]+ V[\d.]+ a[^"]*"\s)fill="#ffd23f"', rf'\1fill="{TINT}"', svg)
+    # アイコンの線だけを細くする（アイコンの線は vector-effect を持ち、箱や矢印の線は持たない）
+    svg = re.sub(r'stroke-width="[\d.]+"([^>]*vector-effect="non-scaling-stroke")', rf'stroke-width="{ICON_STROKE}"\1', svg)
     for a, b in COLORS:
         svg = svg.replace(a, b)
     return svg.strip()
