@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>__TITLE__（鍵付き）</title>
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<main class="wrap" style="max-width:28rem;padding-top:4rem">
+  <p><a href="../../">← 一覧へ</a></p>
+  <h1>🔒 鍵付きのページ</h1>
+  <p>この論文は有料の論文のため、パスワードを知っている人だけが読めます。</p>
+  <form id="f">
+    <label>パスワード <input id="pw" type="password" autocomplete="current-password" required autofocus></label>
+    <button type="submit">開く</button>
+  </form>
+  <p id="msg" role="alert" style="color:var(--text-muted)"></p>
+</main>
+<script type="application/json" id="blob">__BLOB__</script>
+<script>
+(function () {
+  var KEY = "viz_study_pw";
+  var blob = JSON.parse(document.getElementById("blob").textContent);
+  var b = function (s) { return Uint8Array.from(atob(s), function (c) { return c.charCodeAt(0); }); };
+
+  async function open(pw) {
+    var base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveKey"]);
+    var key = await crypto.subtle.deriveKey(
+      { name: "PBKDF2", salt: b(blob.salt), iterations: blob.iter, hash: "SHA-256" },
+      base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+    var plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b(blob.iv) }, key, b(blob.ct));
+    try { localStorage.setItem(KEY, pw); } catch (e) {}
+    document.open();
+    document.write(new TextDecoder().decode(plain));
+    document.close();
+  }
+
+  document.getElementById("f").addEventListener("submit", function (e) {
+    e.preventDefault();
+    document.getElementById("msg").textContent = "確認しています…";
+    open(document.getElementById("pw").value).catch(function () {
+      document.getElementById("msg").textContent = "パスワードが違います。";
+    });
+  });
+
+  // 一度開けたら、同じ端末では他の鍵付きページも自動で開く
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  if (saved) open(saved).catch(function () { try { localStorage.removeItem(KEY); } catch (e) {} });
+})();
+</script>
+</body>
+</html>

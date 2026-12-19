@@ -82,7 +82,7 @@
                 '<div class="card-banner">' + item.svg + "</div>" +
                 '<div class="card-body">' +
                   '<div class="card-date">' + escapeHtml(p.date) + "</div>" +
-                  "<h3>" + escapeHtml(p.title) + "</h3>" +
+                  "<h3>" + (p.locked ? '<span title="有料の論文（パスワードで開く）">🔒 </span>' : "") + escapeHtml(p.title) + "</h3>" +
                   '<div class="card-tags">' + tagChips + "</div>" +
                 "</div>" +
               "</a>"
