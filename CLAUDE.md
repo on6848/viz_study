@@ -78,6 +78,16 @@
     色・字体・網点の影をサイトのデザインに合わせるため、**図は必ずこのスクリプトを通す**（png は置かない）。
   - 縦に大きい概念の図は `class="zusetsu narrow"` で幅を抑える。
 
+## 毎日の自動更新（2026-12-20）
+
+- systemd のユーザータイマー `viz-daily.timer` が毎日 10:47 に `tools/daily.py` を起動する（文献の定期調査 9:00 の後）。
+- 候補は `~/study/knowledge/literature-watch/papers.json`。まだ記事にしていない論文を新しい順に 1 本選び、
+  `claude -p`（MCP「metro-figure」つき）にこの CLAUDE.md の手順で記事を書かせる。commit はさせない。
+- `daily.py` が記事を検査し（2 つのモード・図の埋め込み・preview.svg・有料の論文の暗号化）、通ったときだけ commit・push する。
+  通らなければ変更を捨てて翌日に別の候補を扱う。今日の日付の記事がすでにあれば何もしない（1 日 1 本）。
+- 状態は `.daily-state.json`、記録は `log/`（どちらも git に入れない）。止めるときは `systemctl --user disable --now viz-daily.timer`。
+- 自動の実行のために、作業ツリーに未 commit の変更を残さないこと（残っていると daily.py は中止する）。
+
 ## 無料の論文と有料の論文（2026-12-20）
 
 - **無料の論文**（arXiv・OSF・オープンアクセスなど、誰でも本文を読める版がある論文）：
