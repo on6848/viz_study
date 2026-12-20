@@ -52,5 +52,14 @@
     "arxivUrl": "https://arxiv.org/abs/2508.07496",
     "oneLiner": "道路網に多変量データを重ねる可視化を、コードなしでmethod・色・太さなどの宣言的な指定だけで組み立てられる文法。",
     "tags": ["HCI", "Urban Visual Analytics", "Visualization Grammar"]
+  },
+  {
+    "slug": "2026-12-20-reasoning-overrides-seeing",
+    "date": "2026-12-20",
+    "title": "When Reasoning Overrides Seeing: Diagnosing Conflicts Between Visual Evidence and Reasoning Chains in Multimodal Judges",
+    "authors": "Chen, Yao et al., 2026",
+    "arxivUrl": "https://arxiv.org/abs/2612.16726",
+    "oneLiner": "判定役の VLM に誤った推論の文章を渡すと、解答のみなら却下できた誤答を受け入れるようになり、特に画像の観察の誤りが強く判定を誤らせることを示した論文。",
+    "tags": ["Vision-Language Models", "LLM-as-a-Judge", "Evaluation"]
   }
 ]

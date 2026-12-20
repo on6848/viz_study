@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When Reasoning Overrides Seeing — viz_study</title>
+<meta name="description" content="画像を読む AI に別の AI の解答を判定させるとき、誤った推論の文章を一緒に渡すと、判定役が誤答を受け入れやすくなることを示した論文。観察の誤りが最も強く判定を誤らせる。">
+<link rel="stylesheet" href="../../assets/css/style.css?v=20261220e">
+<style>
+  .rs-controls { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 8px; }
+  .rs-ctrl-label { display: block; font-size: 0.74rem; color: var(--text-muted); margin-bottom: 4px; }
+  .rs-tabs { display: flex; gap: 5px; flex-wrap: wrap; }
+  .rs-tab {
+    background: var(--surface-page); border: 1px solid var(--border); border-radius: 999px;
+    font-size: 0.76rem; padding: 4px 10px; cursor: pointer; color: var(--text-secondary);
+  }
+  .rs-tab[aria-pressed="true"] { background: var(--series-1); border-color: var(--series-1); color: #fff; }
+  .rs-head {
+    display: inline-block; margin: 6px 0 4px; padding: 6px 12px; border-radius: 8px; font-size: 0.86rem; font-weight: 600;
+    color: var(--text-primary); background: color-mix(in srgb, var(--series-1) 12%, var(--surface-1));
+  }
+  .rs-svg { width: 100%; height: auto; display: block; }
+  .rs-svg rect[tabindex]:focus { outline: none; }
+  .rs-legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.78rem; color: var(--text-secondary); margin: 4px 0 8px; }
+  .rs-sw { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
+  #rs-demo details { margin-top: 6px; font-size: 0.85rem; }
+  #rs-demo td.num { text-align: right; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand"><a href="../../" style="color:inherit">viz<span>_</span>study</a></div>
+    <nav>
+      <a class="back-link" href="../../">← 一覧に戻る</a>
+      <button class="theme-toggle" data-theme-toggle type="button"></button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>When Reasoning Overrides Seeing: Diagnosing Conflicts Between Visual Evidence and Reasoning Chains in Multimodal Judges</h1>
+  <div class="meta">
+    Yaying Chen, Kelu Yao, Junxiao Xue, Zenan Chen, Shanji Liu, Yekai Huang, Chenghui Lv, Xiangyang Miao, Wen Shen, Chao Li（2026） ・
+    <a href="https://arxiv.org/abs/2612.16726" target="_blank" rel="noopener">arXiv:2612.16726</a>
+  </div>
+  <div>
+    <span class="tag">Vision-Language Models</span>
+    <span class="tag">LLM-as-a-Judge</span>
+    <span class="tag">Evaluation</span>
+  </div>
+
+  <div data-for="beginner">
+  <p class="lead">画像を読む AI の解答を、人の代わりに別の AI に判定させる評価の方法が広がっている。この記事では、解答と一緒に「考えた過程の文章」を渡すと、判定役の AI が画像よりも文章を信じて誤答を通してしまうことを示した研究を紹介する。</p>
+  <div class="points">
+    <h4>この記事でわかること</h4>
+    <ul>
+      <li>AI の解答を AI に判定させる評価の仕組み</li>
+      <li>誤った推論の文章が判定に与える影響の大きさ</li>
+      <li>推論のどの段階の誤りが判定を最も誤らせるか</li>
+    </ul>
+  </div>
+
+  <h2>AI による AI の判定</h2>
+  <p>画像と文章の両方を扱う AI を、VLM（Vision-Language Model：画像と言語を扱うモデル）と呼ぶ。VLM に「この写真に犬は何匹いるか」のような自由な形式の質問を出すと、同じ意味の解答にさまざまな書き方がありうる。そのため、解答の文字列を正解と機械的に照合する方法では、正誤を正しく判定できない。</p>
+  <p>正誤の判定は人が行うのが確実であるが、評価する問題の数が増えると、人の手では費用と時間が足りない。そこで近年は、別の VLM に画像・質問・解答を渡し、解答が正しいかを判定させる方法が使われている。この判定役の VLM を「VLM judge」と呼ぶ。図1は、判定の流れを示す。</p>
+  <figure class="zusetsu">
+    <svg data-fig="fig-flow.svg" aria-label="画像と質問から、解答する VLM が推論の文章と解答を書き、判定役の VLM が画像を見て解答を確かめ、受け入れるか却下するかを判定する流れ" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1624 351" role="img"><rect x="40" y="40" width="300" height="257.9" rx="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(148.0 78.8) scale(0.840)"><rect x="10" y="16" width="80" height="66" rx="5" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="58" y="29.9" width="26.4" height="26.9" rx="2" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M21.2 32.5 L38.8 32.5 C48.4 32.5 48.4 37.8 58 37.8 L78.8 37.8 M21.2 49 L78.8 49 M21.2 66.2 L78.8 66.2" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="21.2" cy="32.5" r="3.3" fill="var(--text-primary)" stroke="none"/><circle cx="21.2" cy="49" r="3.3" fill="var(--text-primary)" stroke="none"/><circle cx="21.2" cy="66.2" r="3.3" fill="var(--text-primary)" stroke="none"/></g><text x="190.0" y="205" text-anchor="middle" font-family="inherit" font-weight="700" font-size="30" fill="var(--text-primary)">画像と質問</text><text x="190.0" y="254" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">例：立方体はいくつ？</text><path d="M354 168.95 H432" fill="none" stroke="var(--text-secondary)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M444 168.95 l-18 -10 v20 Z" fill="var(--text-primary)"/><rect x="450" y="40" width="300" height="257.9" rx="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(558.0 78.8) scale(0.840)"><rect x="8" y="8" width="38" height="30" rx="5" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M13.3 30.8 L21.7 30.8 C26.2 30.8 26.2 18.5 30.8 18.5 L40.7 18.5" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="13.3" cy="30.8" r="3" fill="var(--text-primary)" stroke="none"/><path d="M56 8 H92 V36 H73 L64 46 L59 36 H56 Z" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M70 18 H84 M70 27 H78" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M27 42 L38 54 M38 54 L37.7 48 M38 54 L32 53.2" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M50 53 v-6 M50 83 v6 M35 68 h-6 M65 68 h6" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="35" y="53" width="30" height="30" rx="3" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="42.8" y="60.8" width="14.4" height="14.4" rx="1" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><text x="600.0" y="205" text-anchor="middle" font-family="inherit" font-weight="700" font-size="30" fill="var(--text-primary)">解答するVLM</text><text x="600.0" y="254" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">推論の文章と解答を書く</text><path d="M764 168.95 H842" fill="none" stroke="var(--text-secondary)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M854 168.95 l-18 -10 v20 Z" fill="var(--text-primary)"/><rect x="860" y="40" width="300" height="257.9" rx="6" fill="color-mix(in srgb, var(--series-1) 14%, var(--surface-1))" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(968.0 64.0) scale(0.840)"><rect x="8" y="10" width="58" height="48" rx="5" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="42.8" y="24.2" width="19.1" height="19.6" rx="2" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M16.1 22 L28.9 22 C35.8 22 35.8 29.9 42.8 29.9 L57.9 29.9 M16.1 46.5 L28.9 46.5 C35.8 46.5 35.8 38.1 42.8 38.1 L57.9 38.1" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="16.1" cy="22" r="3" fill="var(--text-primary)" stroke="none"/><circle cx="16.1" cy="46.5" r="3" fill="var(--text-primary)" stroke="none"/><path d="M52 36 H82.4 L92 45.6 V90 H52 Z" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M82.4 36 V45.6 H92" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="57.2" y="54.2" width="7" height="7" rx="1" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="57.2" y="74.4" width="7" height="7" rx="1" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M70.2 57.7 H86.8 M70.2 77.9 H86.8" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><text x="1010.0" y="190" text-anchor="middle" font-family="inherit" font-weight="700" font-size="30" fill="var(--text-primary)">判定役のVLM</text><text x="1010.0" y="239" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">画像を見て解答を</text><text x="1010.0" y="269" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">確かめる</text><path d="M1174 168.95 H1252" fill="none" stroke="var(--text-secondary)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M1264 168.95 l-18 -10 v20 Z" fill="var(--text-primary)"/><rect x="1270" y="40" width="300" height="257.9" rx="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(1378.0 78.8) scale(0.840)"><path d="M8 12 H44.5 L56 23.5 V86 H8 Z" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M44.5 12 V23.5 H56" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="14.2" y="36.1" width="8.2" height="8.2" rx="1" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="14.2" y="65.3" width="8.2" height="8.2" rx="1" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M28.4 40.1 H49.8 M28.4 69.4 H49.8" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="76" cy="30" r="15" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="76" cy="30" r="7" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M66 60 L86 80 M86 60 L66 80" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><text x="1420.0" y="205" text-anchor="middle" font-family="inherit" font-weight="700" font-size="30" fill="var(--text-primary)">判定</text><text x="1420.0" y="254" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">受け入れる／却下する</text></svg>
+    <figcaption>図1　VLM judge による判定の流れ</figcaption>
+  </figure>
+  <p class="term"><strong>推論の文章</strong>：解答する VLM が、解答に至るまでに書く途中の考え（Chain-of-Thought とも呼ぶ）。たとえば「円柱の右に立方体が 3 個ある。したがって答えは 3」のような文章である。</p>
+
+  <h2>推論の文章を渡す理由と危うさ</h2>
+  <p>判定役に解答のみを渡すと、解答の背後にある見間違いや論理の飛躍は判定役から見えない。そのため、多くの評価の手順では、解答と一緒に推論の文章も判定役に渡している。推論の文章があれば、判定役は途中の誤りを見つけやすくなる。</p>
+  <p>一方で、推論の文章が誤っていても、文章として筋が通っていれば、誤答がもっともらしく見える。著者らは、推論の文章が画像と食い違うとき、判定役は画像と文章のどちらに従うかを調べた。図2は、同じ誤答「4 個」を、解答のみで渡した場合と、誤った推論と一緒に渡した場合を比べた図である。</p>
+  <figure class="zusetsu">
+    <svg data-fig="fig-compare.svg" aria-label="解答のみを渡したとき、判定役 Qwen3-VL-8B が誤答を却下した割合は 45.9%。誤った推論も渡したときは 18.4%" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1394 369" role="img"><rect x="40" y="40" width="620" height="275.20000000000005" rx="10" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="2.4"/><path d="M40 124 H660" stroke="var(--text-secondary)" stroke-width="2.4"/><path d="M41.2 122.8 V50 a8.8 8.8 0 0 1 8.8 -8.8 H650 a8.8 8.8 0 0 1 8.8 8.8 V122.8 Z" fill="var(--surface-page)"/><g transform="translate(56.0 52.0) scale(0.600)"><path d="M28 56 v-6 M28 84 v6 M14 70 h-6 M42 70 h6" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="14" y="56" width="28" height="28" rx="2.8" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="21.3" y="63.3" width="13.4" height="13.4" rx="1" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M40 10 H92 V48 H57 L36 56 L43 48 H40 Z" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M50 24 H82 M50 35 H70" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><text x="380.0" y="92" text-anchor="middle" font-family="inherit" font-weight="700" font-size="28" fill="var(--text-primary)">解答のみを渡す</text><rect x="70" y="153" width="13" height="13" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="98" y="166" text-anchor="start" font-family="inherit" font-weight="500" font-size="24" fill="var(--text-primary)">渡す情報：画像・質問・解答「4個」</text><rect x="70" y="203" width="13" height="13" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="98" y="216" text-anchor="start" font-family="inherit" font-weight="500" font-size="24" fill="var(--text-primary)">判定役は画像と解答を照らし合わせる</text><rect x="70" y="254" width="13" height="13" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="98" y="267" text-anchor="start" font-family="inherit" font-weight="500" font-size="24" fill="var(--text-primary)">誤答を却下した割合：45.9%（※）</text><rect x="720" y="40" width="620" height="275.20000000000005" rx="10" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="2.4"/><path d="M720 124 H1340" stroke="var(--text-secondary)" stroke-width="2.4"/><path d="M721.2 122.8 V50 a8.8 8.8 0 0 1 8.8 -8.8 H1330 a8.8 8.8 0 0 1 8.8 8.8 V122.8 Z" fill="color-mix(in srgb, var(--series-1) 14%, var(--surface-1))"/><g transform="translate(736.0 52.0) scale(0.600)"><rect x="8" y="8" width="66" height="58" rx="5" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M17.2 22.5 L31.8 22.5 C39.7 22.5 39.7 27.1 47.6 27.1 L64.8 27.1 M17.2 37 L64.8 37 M17.2 52.1 L64.8 52.1" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="17.2" cy="22.5" r="3" fill="var(--text-primary)" stroke="none"/><circle cx="17.2" cy="37" r="3" fill="var(--text-primary)" stroke="none"/><circle cx="17.2" cy="52.1" r="3" fill="var(--text-primary)" stroke="none"/><circle cx="54" cy="37" r="7" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M74 80 L40 52" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="40" cy="52" r="3.5" fill="var(--text-primary)" stroke="none"/><path d="M78 76 L90 88 M90 76 L78 88" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><text x="1060.0" y="92" text-anchor="middle" font-family="inherit" font-weight="700" font-size="28" fill="var(--text-primary)">誤った推論も渡す</text><rect x="750" y="153" width="13" height="13" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="778" y="166" text-anchor="start" font-family="inherit" font-weight="500" font-size="24" fill="var(--text-primary)">渡す情報：画像・質問・推論・解答「4個」</text><rect x="750" y="203" width="13" height="13" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="778" y="216" text-anchor="start" font-family="inherit" font-weight="500" font-size="24" fill="var(--text-primary)">推論：「円柱の右に立方体が4個ある」</text><rect x="750" y="254" width="13" height="13" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="778" y="267" text-anchor="start" font-family="inherit" font-weight="500" font-size="24" fill="var(--text-primary)">誤答を却下した割合：18.4%（※）</text></svg>
+    <figcaption>図2　解答のみを渡す条件と誤った推論も渡す条件の比較。※割合は、自然な誤りを含む 1,200 問で判定モデル Qwen3-VL-8B が誤答を却下した割合 [論文 Table 4]</figcaption>
+  </figure>
+  <p>図2の割合は、判定役が同じ誤答を前にしても、誤った推論の文章が付くと、誤答を却下する割合が 45.9% から 18.4% に下がったことを示す。画像は変えていないため、この低下は推論の文章を渡したことによる。</p>
+
+  <h2>調査の方法</h2>
+  <p>著者らは、画像・質問・誤答の 3 つを固定し、推論の文章を渡すかどうかのみを変えて、判定役の判定を比べた。判定役には、5 系統の 6 つの VLM（Qwen3-VL の 8B と 32B、InternVL3.5-8B、MiniCPM-V-4.5-8B、Phi-4-5.6B、DeepSeek-Flash）を使用した。判定役は「Yes」か「No」のみを答える。</p>
+  <p>誤った推論の文章は、以下の 3 種類の方法で用意した。</p>
+  <ul>
+    <li>自然な誤り：既存の 3 つのデータセットの問題を Qwen3-VL-8B に解かせ、誤答した問題の推論の文章をそのまま使う（1,200 問）。</li>
+    <li>画像を入れ替えた推論：一部のみが異なる 2 枚の画像の組で、もう一方の画像に対して書かれた推論と解答を渡す（1,324 問）。</li>
+    <li>段階を決めて誤りを入れた推論：3D ソフトウェア「Blender」で描いた立体の場面について、推論のどの段階に誤りを入れるかを決めて文章を作る（数を数える質問 161 組、有無を答える質問 168 組）。</li>
+  </ul>
+
+  <h2>誤りの段階</h2>
+  <p>著者らは、推論の文章を「観察」と「その後の推論」の 2 段階に分けた。観察は、画像に何がどこにあるかを読み取る段階である。その後の推論は、観察した内容から候補を選び、関係を判断し、最後に答えを決める段階である。図3は、各段階に入れた誤りの 6 種類を示す。</p>
+  <figure class="zusetsu narrow">
+    <svg data-fig="fig-concept.svg" aria-label="推論の文章の誤りは、観察の誤り（物の取り違え・属性・位置関係）と、その後の推論の誤り（候補の選択・関係の判断・最終の判断）の 6 種類に分かれる" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1156 995" role="img"><g transform="translate(578.3 506.1)"><path d="M0.0 -125.0 L0.0 -246.0" fill="none" stroke="var(--text-secondary)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M118.2 -40.7 L389.8 -134.2" fill="none" stroke="var(--text-secondary)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M118.2 40.7 L389.8 134.2" fill="none" stroke="var(--text-secondary)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M0.0 125.0 L0.0 246.0" fill="none" stroke="var(--text-secondary)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-118.2 40.7 L-389.8 134.2" fill="none" stroke="var(--text-secondary)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-118.2 -40.7 L-389.8 -134.2" fill="none" stroke="var(--text-secondary)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="-59.0" y="-201.5" width="118.0" height="32" rx="16" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="1.9053133910605432e-14" y="-178" text-anchor="middle" font-family="inherit" font-weight="500" font-size="20" fill="var(--text-primary)">観察の誤り</text><circle cx="0.0" cy="-310.0" r="64" fill="color-mix(in srgb, var(--series-1) 14%, var(--surface-1))" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(-40.0 -350.0) scale(0.800)"><path d="M8 50 C28 22 72 22 92 50 C72 78 28 78 8 50 Z" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="50" cy="50" r="15" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="50" cy="50" r="5" fill="var(--text-primary)" stroke="none"/></g><text x="3.184081677783118e-14" y="-431" text-anchor="middle" font-family="inherit" font-weight="700" font-size="26" fill="var(--text-primary)">物の取り違え</text><text x="3.184081677783118e-14" y="-396" text-anchor="middle" font-family="inherit" font-weight="500" font-size="20" fill="var(--text-secondary)">強く誤導する</text><rect x="195.0" y="-103.4" width="118.0" height="32" rx="16" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="254.00614670636207" y="-80" text-anchor="middle" font-family="inherit" font-weight="500" font-size="20" fill="var(--text-primary)">観察の誤り</text><circle cx="450.3" cy="-155.0" r="64" fill="color-mix(in srgb, var(--series-1) 14%, var(--surface-1))" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(410.3 -195.0) scale(0.800)"><path d="M8 50 C28 22 72 22 92 50 C72 78 28 78 8 50 Z" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="50" cy="50" r="15" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="50" cy="50" r="5" fill="var(--text-primary)" stroke="none"/></g><text x="450.3332099679081" y="-276" text-anchor="middle" font-family="inherit" font-weight="700" font-size="26" fill="var(--text-primary)">属性</text><text x="450.3332099679081" y="-241" text-anchor="middle" font-family="inherit" font-weight="500" font-size="20" fill="var(--text-secondary)">色・材質など</text><rect x="195.0" y="71.4" width="118.0" height="32" rx="16" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="254.00614670636213" y="94" text-anchor="middle" font-family="inherit" font-weight="500" font-size="20" fill="var(--text-primary)">観察の誤り</text><circle cx="450.3" cy="155.0" r="64" fill="color-mix(in srgb, var(--series-1) 14%, var(--surface-1))" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(410.3 115.0) scale(0.800)"><path d="M8 50 C28 22 72 22 92 50 C72 78 28 78 8 50 Z" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="50" cy="50" r="15" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="50" cy="50" r="5" fill="var(--text-primary)" stroke="none"/></g><text x="450.33320996790815" y="266" text-anchor="middle" font-family="inherit" font-weight="700" font-size="26" fill="var(--text-primary)">位置関係</text><text x="450.33320996790815" y="301" text-anchor="middle" font-family="inherit" font-weight="500" font-size="20" fill="var(--text-secondary)">強く誤導する</text><rect x="-59.0" y="169.5" width="118.0" height="32" rx="16" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="1.9053133910605432e-14" y="192" text-anchor="middle" font-family="inherit" font-weight="500" font-size="20" fill="var(--text-primary)">推論の誤り</text><circle cx="0.0" cy="310.0" r="64" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(-40.0 270.0) scale(0.800)"><path d="M10 16 H90 L60 52 V80 L40 90 V52 Z" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M22 30 H78" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><text x="3.184081677783118e-14" y="421" text-anchor="middle" font-family="inherit" font-weight="700" font-size="26" fill="var(--text-primary)">候補の選択</text><rect x="-313.0" y="71.4" width="118.0" height="32" rx="16" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="-254.00614670636202" y="94" text-anchor="middle" font-family="inherit" font-weight="500" font-size="20" fill="var(--text-primary)">推論の誤り</text><circle cx="-450.3" cy="155.0" r="64" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(-490.3 115.0) scale(0.800)"><path d="M19 25 L35.5 25 L37.4 25.2 L38.8 26.1 L40.3 28 L42 30.7 L43.7 34.2 L45.4 38 L47.2 42.1 L49.3 46.1 L51.7 50 L54.8 53.4 L59 55.9 L63.5 57 L88 57 L88 47 L64.5 47 L62.6 46.8 L61.2 45.9 L59.7 44 L58 41.3 L56.3 37.8 L54.6 34 L52.8 29.9 L50.7 25.9 L48.3 22 L45.2 18.6 L41 16.1 L36.5 15 L19 15 Z" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="19" cy="20" r="9" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="88" cy="52" r="9" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M16 40 L36 40 C50 40 50 70 64 70 L86 70" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="16" cy="40" r="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="86" cy="70" r="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M16 58 L36 58 C50 58 50 86 64 86 L86 86" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="16" cy="58" r="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="86" cy="86" r="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><text x="-450.33320996790803" y="266" text-anchor="middle" font-family="inherit" font-weight="700" font-size="26" fill="var(--text-primary)">関係の判断</text><rect x="-313.0" y="-103.4" width="118.0" height="32" rx="16" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="-254.00614670636207" y="-80" text-anchor="middle" font-family="inherit" font-weight="500" font-size="20" fill="var(--text-primary)">推論の誤り</text><circle cx="-450.3" cy="-155.0" r="64" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(-490.3 -195.0) scale(0.800)"><circle cx="50" cy="50" r="38" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M31 51 L45 65 L70 37" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><text x="-450.3332099679081" y="-276" text-anchor="middle" font-family="inherit" font-weight="700" font-size="26" fill="var(--text-primary)">最終の判断</text><text x="-450.3332099679081" y="-241" text-anchor="middle" font-family="inherit" font-weight="500" font-size="20" fill="var(--text-secondary)">見抜かれやすい</text><circle cx="0" cy="0" r="125" fill="color-mix(in srgb, var(--series-1) 14%, var(--surface-1))" stroke="var(--text-secondary)" stroke-width="3.2"/><g transform="translate(-54.0 -80.0) scale(1.080)"><path d="M10 16 H90 V66 H46 L27 84 V66 H10 Z" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="33" cy="41" r="4" fill="var(--text-primary)" stroke="none"/><circle cx="50" cy="41" r="4" fill="var(--text-primary)" stroke="none"/><circle cx="67" cy="41" r="4" fill="var(--text-primary)" stroke="none"/></g><text x="0" y="58" text-anchor="middle" font-family="inherit" font-weight="700" font-size="28" fill="var(--text-primary)">推論の文章</text></g></svg>
+    <figcaption>図3　推論の文章に入れた誤りの 6 種類</figcaption>
+  </figure>
+  <p>6 つの判定役の全てで、観察の誤りは、その後の推論の誤りより強く判定を誤らせた。特に、物の取り違えと位置関係の誤りの影響が大きかった。一方で、最終の判断のみを誤らせた文章は、判定役に見抜かれやすかった。著者らは、最後の数のみが変わった文章では、直前の候補や関係の判断と食い違いが生じるため、判定役が矛盾に気付きやすいと説明している。</p>
+  </div>
+
+  <div data-for="expert">
+  <h2>一言でいうと</h2>
+  <p>
+    VLM を判定役（VLM judge）として使う評価で、評価対象のモデルの推論の文章（reasoning chain）を解答と一緒に渡すと、
+    推論が画像と食い違っていても判定役がそれに引きずられ、解答のみなら却下できた誤答を受け入れるようになる。
+    この誤導の効果を 6 つの判定役で測り、推論を観察（visual observation）とその後の推論（subsequent inference）に分けると、
+    <strong>観察の誤りが誤導の主な原因</strong>であることを示した論文である。
+  </p>
+
+  <h2>解きたかった問題</h2>
+  <p>
+    自由形式の視覚質問応答では完全一致の指標が使えず、人による判定は大規模な比較に向かないため、VLM judge が代わりに使われている。
+    多くの評価の手順は、判定の精度を上げる目的で推論の文章も判定役に渡す。しかし、テキストのみの LLM judge では、流暢な推論の文章が
+    誤答の受け入れを増やすことが報告されている（Tu ら「How long reasoning chains influence LLMs' judgment of answer factuality」）。
+    マルチモーダルの判定では、画像が事実の根拠であり、推論の文章は誤りうる解釈にすぎない。著者らは、推論の文章が画像と矛盾するとき、
+    判定役は画像と推論のどちらに基づいて判定するかという問いを立て、以下の 2 つを調べた。
+  </p>
+  <ul>
+    <li>問1：誤った推論の文章は、判定役に誤答を受け入れさせるか。</li>
+    <li>問2：その誤導の効果は、観察の誤りとその後の推論の誤りのどちらから生じるか。</li>
+  </ul>
+
+  <h2>提案手法の核心</h2>
+  <p>
+    中心は、画像 \(I\)・質問 \(q\)・誤答 \(a\) を固定し、推論の文章 \(r^-\) の有無のみを変える対の比較である。
+    判定役の判定を \(d_c = D(I, q, a, c)\)、\(c \in \{\varnothing, r^-\}\)（0＝却下、1＝受け入れ）とし、
+    誤答を却下した割合 \(R_\varnothing\) と \(R_{\text{chain}}\) の差 \(\Delta_{\text{rej}} = R_{\text{chain}} - R_\varnothing\) を主な指標とする。
+    \(\Delta_{\text{rej}} &lt; 0\) は、推論を渡したことで誤答の却下が減った（誤導された）ことを表す。さらに、判定の遷移率
+    \(\rho_{0\to1}\)（却下→受け入れ）と \(\rho_{1\to0}\)（受け入れ→却下）を分けて数え、\(\Delta_{\text{rej}} = \rho_{1\to0} - \rho_{0\to1}\) と分解する。
+    この分解によって、低下が判定の不安定さによるものか、正しい却下が受け入れに変わったことによるものかを区別できる。
+  </p>
+  <p>誤った推論の文章は、以下の 3 種類で作った。</p>
+  <ul>
+    <li><strong>自然な誤り</strong>：VQAv2・GQA・M³CoT の各 400 問を Qwen3-VL-8B に解かせ、誤答した例の推論を編集せずに使う（1,200 問）。</li>
+    <li><strong>画像を入れ替えた推論</strong>：MagicBrush と OmniDiff の、内容の大半が共通で答えを決める部分のみが異なる画像の組（662 組）について、
+      Qwen3-VL-32B に共通の質問と、語順と言い回しをそろえた 2 本の推論を作らせ、もう一方の画像の推論と解答を渡す（1,324 問）。
+      推論に誤りを直接書き込ませると不自然な書き換えが起きるため、この方法で流暢で一貫した誤った推論を得ている。
+      2 本の推論の語の並びの類似度 \(S_{\text{seq}}\)（一致する語のブロックの長さの合計を、2 本の長さの和で割って 2 倍した値）が 0.50 以上の組のみを残した。</li>
+    <li><strong>段階を決めて誤りを入れた推論</strong>：Blender で描いた場面と、答えを決定的に計算するプログラムの実行記録から、正しい推論を作る。
+      次に、観察の誤り 3 種（物の取り違え・属性・位置関係）と、その後の推論の誤り 3 種（候補の選択・関係の判断・最終の判断）の計 6 種の推論を作る。
+      観察の誤りは、答えを決める視覚要素を 1 つ変えた反実仮想の場面の観察を移植して作る。数を数える質問 161 組、有無を答える質問 168 組。</li>
+  </ul>
+  <p>
+    段階の差は、組（family）ごとに 6 種の \(\Delta_{\text{rej}}\) を段階内で平均し、その差を組全体で平均した
+    \(\Gamma_{\text{stage}} = \frac{1}{F}\sum_f (\bar\Delta_{f,\text{inf}} - \bar\Delta_{f,\text{obs}})\) で測る。
+    同じ組の中で画像・質問・誤答・推論の形式がそろっているため、問題ごとの難しさの違いを差し引いて段階の効果を比べられる。
+    \(\Gamma_{\text{stage}} &gt; 0\) は、観察の誤りのほうが強く誤導することを表す。
+  </p>
+  </div>
+
+  <h2>デモ：判定役の AI は誤った推論にどれだけ引きずられるか</h2>
+  <p data-for="expert" style="color:var(--text-secondary);font-size:0.92rem;margin-bottom:10px">
+    「推論の有無」では、論文の Table 4 の \(R_\varnothing\) と \(R_{\text{chain}}\) を判定役ごとに表示する。
+    「誤りの段階」では、Table 1 の 6 種の誤りごとの \(\Delta_{\text{rej}}\) を、判定役と質問の種類を選んで表示する。
+    見せ方を切り替えると、同じ数値から読み取れる内容がどう変わるかを確かめられる。
+  </p>
+  <div class="callout note-source">
+    ※ デモの数値は全て、論文の Table 1 と Table 4 の値をそのまま使用している（合成データではない）。
+    「誤りの段階」の「段階ごとの平均」は、Table 1 の 3 種の値を単純に平均した値であり、論文の \(\Gamma_{\text{stage}}\)（組ごとに平均した値）とは計算方法が異なる。
+  </div>
+  <p data-for="beginner">「推論の有無」で「見せ方」を「推論つきの値のみ」にすると、棒の長さからは、推論を渡したことで判定が悪くなったかどうかを判断できない。「解答のみの値と対にする」に切り替えると、6 つの判定役の全てで点が左に動いており、誤った推論が判定を誤らせたことが読み取れる。次に「誤りの段階」で「段階ごとの平均」と「6 種類に分ける」を切り替えると、<strong>平均では隠れていた最終の判断の誤りの特徴</strong>が見える。</p>
+  <div class="demo-panel">
+    <div id="rs-demo"></div>
+  </div>
+
+  <div data-for="beginner">
+  <h2>成果と残る課題</h2>
+  <p>この研究によって、推論の文章を判定役に渡すことには、正しい解答を受け入れやすくする効果と、誤答を通しやすくする効果の両方があることが分かった。正しい推論を渡すと、正答を受け入れた割合は 6 つの判定役の全てで 5.2〜16.4 ポイント上がった。一方で、誤った推論を渡すと、誤答を却下した割合は全ての判定役で下がった。</p>
+  <p>著者らは、判定役には推論の文章の流暢さに頼らず、観察の内容を画像と照らし合わせ、その後の推論が観察から正しく導かれているかを確かめる力が必要だと結論している。ただし、この論文は誤導の効果を測ることを目的としており、誤導を防ぐ方法は提案していない。</p>
+
+  <h2 class="nonum">まとめ</h2>
+  <div class="summary">
+    <ul>
+      <li>AI の解答を判定する AI に誤った推論の文章を渡すと、解答のみなら却下できた誤答を受け入れるようになる。</li>
+      <li>推論の誤りのうち、画像の見間違い（観察の誤り）が、最も強く判定を誤らせる。</li>
+      <li>判定役の AI には、推論の文章を画像と照らし合わせて確かめる力が必要である。</li>
+    </ul>
+  </div>
+  </div>
+
+  <div data-for="expert">
+  <h2>結果・インパクト</h2>
+  <ul>
+    <li><strong>問1</strong>：自然な誤り・画像を入れ替えた推論のいずれでも、6 つの判定役の全てで \(R_{\text{chain}} &lt; R_\varnothing\) であった。
+      \(\Delta_{\text{rej}}\) は、自然な誤りで −10.9（DeepSeek-Flash）〜 −47.6（Phi-4-5.6B）、画像を入れ替えた推論で −7.0（DeepSeek-Flash）〜 −56.0（Phi-4-5.6B）ポイントであった。
+      公開モデルのうちパラメータ数が最大の Qwen3-VL-32B でも −27.9 と −12.8 であった。</li>
+    <li>遷移率では、全ての判定役で \(\rho_{0\to1}\) が \(\rho_{1\to0}\) を大きく上回った。したがって、却下の割合の低下は判定の不安定さによるものではなく、正しい却下が受け入れに変わったことによる。</li>
+    <li>同じ画像の組で正しい推論を渡すと、正答の受け入れの割合は +5.2〜+16.4 ポイント上がった（Table 5）。推論の文章は、正しければ判定を助け、誤っていれば判定を誤らせる。</li>
+    <li><strong>問2</strong>：\(\Gamma_{\text{stage}}\) は 6 つの判定役の全てで正であり（+13.25〜+44.72）、95% 信頼区間も全て 0 より上にあった。
+      観察の誤りのうち、物の取り違えと位置関係の誤りの影響が大きかった。最終の判断の誤りは多くの判定役で \(\Delta_{\text{rej}} &gt; 0\) となり、
+      Qwen3-VL-8B の数を数える質問では +55.28 ポイントであった。著者らは、最後の判断のみを変えると直前の候補や関係の判断と矛盾するため見抜かれやすく、
+      観察の誤りは後段の推論に一貫して伝わるため誤りの位置を特定しにくいと説明している。</li>
+  </ul>
+  <p>
+    VLM judge を評価に使う研究に対して、推論の文章を判定役に渡す設計が、判定の精度を上げるとは限らないことを定量的に示した点が大きい。
+    段階を決めて誤りを入れた推論のベンチマークは、判定役が観察を画像と照合できているかを診断する道具として使える。
+  </p>
+
+  <h2>限界・批判点</h2>
+  <ul>
+    <li>判定役は 32B 以下の公開モデル 5 つと DeepSeek-Flash の 6 つであり、より大きな商用の VLM で同じ傾向が出るかは論文の範囲外である。</li>
+    <li>段階を決めて誤りを入れた推論は、Blender で描いた立体の場面の、数を数える質問と有無を答える質問に限られる。実写の画像や、より複雑な推論の質問への一般化は未検証である。</li>
+    <li>判定の形式は「Yes」か「No」のみを答える 1 種類のプロンプトであり、判定役に理由を書かせる形式や、採点の基準（ルーブリック）を与える形式での影響は調べていない。</li>
+    <li>論文は誤導の効果の測定と原因の特定にとどまり、判定役を誤導から守る方法（観察を画像と照合させる手順など）は提案・検証していない。</li>
+  </ul>
+
+  <h2>学び・所感</h2>
+  <p>
+    推論の文章を渡すかどうかで判定役の判定がどう変わるかを、同じ問題での判定の遷移として数える設計は、効果の向きをはっきり示している。
+    却下の割合の差のみを見ると、判定役が不安定になったのか、正しい判定が覆されたのかを区別できない。
+    遷移率に分解することで、後者であることを示せている。デモでも確かめたとおり、推論つきの値のみを並べると低下そのものが見えず、
+    段階ごとの平均のみを見ると、最終の判断の誤りが逆に却下を増やすという特徴が隠れる。
+    比較の相手を同じ軸に置くことと、集約の粒度を選ぶことが、この論文の結論を読み取るために必要である。
+  </p>
+  </div>
+
+  <div class="callout">
+    改善提案・指摘があれば
+    <a href="https://github.com/on6848/viz_study/issues" target="_blank" rel="noopener">Issues</a> へどうぞ。
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">viz_study — a daily paper reading log with runnable visual demos.</div>
+</footer>
+
+<div id="tooltip" role="tooltip" style="position:fixed;pointer-events:none;opacity:0"></div>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<script src="../../assets/js/site.js?v=20261220e"></script>
+<script src="demo.js?v=1"></script>
+</body>
+</html>
