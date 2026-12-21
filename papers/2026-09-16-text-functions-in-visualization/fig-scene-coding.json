@@ -1,0 +1,13 @@
+{"w": 1200, "h": 440, "items": [
+ {"type": "box", "x": 20, "y": 20, "w": 330, "h": 400, "label": "グラフの文字"},
+ {"type": "bubble", "x": 70, "y": 110, "w": 230, "text": ["-9.3%"]},
+ {"type": "bubble", "x": 70, "y": 290, "w": 230, "text": ["出典：財務省"]},
+ {"type": "icon", "icon": "person", "x": 520, "y": 220, "size": 110, "label": "著者ら", "sub": "1 つずつ読む"},
+ {"type": "arrow", "from": [310, 135], "to": [450, 190]},
+ {"type": "arrow", "from": [310, 315], "to": [450, 250]},
+ {"type": "box", "x": 720, "y": 20, "w": 460, "h": 400, "label": "付けた役割（動詞＋対象）", "highlight": true},
+ {"type": "arrow", "from": [595, 190], "to": [760, 135]},
+ {"type": "arrow", "from": [595, 250], "to": [760, 315]},
+ {"type": "text", "x": 780, "y": 145, "text": ["示す ＋ 値"], "size": 30, "weight": 700, "anchor": "start"},
+ {"type": "text", "x": 780, "y": 325, "text": ["示す ＋ 出典など"], "size": 30, "weight": 700, "anchor": "start"}
+]}

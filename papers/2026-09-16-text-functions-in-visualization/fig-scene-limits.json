@@ -1,0 +1,17 @@
+{"w": 1200, "h": 500, "items": [
+ {"type": "box", "x": 20, "y": 20, "w": 640, "h": 460, "label": "A　調べた図の範囲"},
+ {"type": "icon", "icon": "text_document", "x": 130, "y": 170, "size": 100, "label": "報道系の図", "sub": "主な調査対象"},
+ {"type": "icon", "icon": "paper", "x": 340, "y": 170, "size": 100, "label": "学術論文の図"},
+ {"type": "icon", "icon": "dashboard", "x": 550, "y": 170, "size": 100, "label": "ダッシュボード"},
+ {"type": "mark", "kind": "ok", "x": 130, "y": 380, "size": 50},
+ {"type": "text", "x": 130, "y": 440, "text": ["分類を作った"], "size": 20},
+ {"type": "box", "x": 260, "y": 330, "w": 380, "h": 130, "dashed": true},
+ {"type": "text", "x": 450, "y": 390, "text": ["同じ 10 の役割が", "当てはまるかは未確認"], "size": 22},
+
+ {"type": "box", "x": 700, "y": 20, "w": 480, "h": 460, "label": "B　感情・評価の判定", "highlight": true},
+ {"type": "icon", "icon": "person", "x": 800, "y": 300, "size": 90, "label": "著者ら"},
+ {"type": "icon", "icon": "person", "x": 1080, "y": 300, "size": 90, "label": "図を作った人"},
+ {"type": "bubble", "x": 730, "y": 90, "w": 200, "text": ["評価を含む", "と解釈"], "tail": [800, 245]},
+ {"type": "bubble", "x": 960, "y": 90, "w": 200, "text": ["意図は", "確かめていない"], "tail": [1080, 245]},
+ {"type": "text", "x": 940, "y": 440, "text": ["両者が一致するとは限らない"], "size": 20, "muted": true}
+]}

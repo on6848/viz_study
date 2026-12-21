@@ -1,0 +1,296 @@
+{
+ "w": 1200,
+ "h": 600,
+ "items": [
+  {
+   "type": "box",
+   "x": 60,
+   "y": 262,
+   "w": 140,
+   "h": 56,
+   "highlight": true
+  },
+  {
+   "type": "text",
+   "x": 130.0,
+   "y": 297.35,
+   "text": [
+    "it"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "text",
+   "x": 130,
+   "y": 370,
+   "text": [
+    "Query",
+    "何を知りたいか"
+   ],
+   "size": 20
+  },
+  {
+   "type": "text",
+   "x": 540,
+   "y": 50,
+   "text": [
+    "Key：何を提供できるか"
+   ],
+   "size": 20,
+   "muted": true
+  },
+  {
+   "type": "text",
+   "x": 860,
+   "y": 50,
+   "text": [
+    "Value：語の中身"
+   ],
+   "size": 20,
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 470,
+   "y": 80,
+   "w": 140,
+   "h": 56,
+   "highlight": true
+  },
+  {
+   "type": "text",
+   "x": 540.0,
+   "y": 115.35,
+   "text": [
+    "cat"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "arrow",
+   "from": [
+    200,
+    290
+   ],
+   "to": [
+    466,
+    108
+   ],
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 625,
+   "y": 116,
+   "text": [
+    "重み 大"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "muted": false
+  },
+  {
+   "type": "arrow",
+   "from": [
+    720,
+    108
+   ],
+   "to": [
+    946,
+    250
+   ],
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 470,
+   "y": 190,
+   "w": 140,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 540.0,
+   "y": 225.35,
+   "text": [
+    "sat"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "arrow",
+   "from": [
+    200,
+    290
+   ],
+   "to": [
+    466,
+    218
+   ],
+   "dashed": true
+  },
+  {
+   "type": "text",
+   "x": 625,
+   "y": 226,
+   "text": [
+    "重み 小"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "type": "arrow",
+   "from": [
+    720,
+    218
+   ],
+   "to": [
+    946,
+    277
+   ],
+   "dashed": true
+  },
+  {
+   "type": "box",
+   "x": 470,
+   "y": 300,
+   "w": 140,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 540.0,
+   "y": 335.35,
+   "text": [
+    "mat"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "arrow",
+   "from": [
+    200,
+    290
+   ],
+   "to": [
+    466,
+    328
+   ],
+   "dashed": true
+  },
+  {
+   "type": "text",
+   "x": 625,
+   "y": 336,
+   "text": [
+    "重み 小"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "type": "arrow",
+   "from": [
+    720,
+    328
+   ],
+   "to": [
+    946,
+    304
+   ],
+   "dashed": true
+  },
+  {
+   "type": "box",
+   "x": 470,
+   "y": 410,
+   "w": 140,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 540.0,
+   "y": 445.35,
+   "text": [
+    "tired"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "arrow",
+   "from": [
+    200,
+    290
+   ],
+   "to": [
+    466,
+    438
+   ],
+   "dashed": true
+  },
+  {
+   "type": "text",
+   "x": 625,
+   "y": 446,
+   "text": [
+    "重み 小"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "type": "arrow",
+   "from": [
+    720,
+    438
+   ],
+   "to": [
+    946,
+    331
+   ],
+   "dashed": true
+  },
+  {
+   "type": "icon",
+   "icon": "ai_brain",
+   "x": 1010,
+   "y": 290,
+   "size": 100,
+   "highlight": true,
+   "label": "it の新しい表現",
+   "sub": "cat の中身を多く含む"
+  },
+  {
+   "type": "text",
+   "x": 335,
+   "y": 540,
+   "text": [
+    "Query と Key が似ているほど",
+    "重みが大きい"
+   ],
+   "size": 20
+  },
+  {
+   "type": "text",
+   "x": 835,
+   "y": 540,
+   "text": [
+    "重みの大きい語の中身ほど",
+    "多く混ぜる"
+   ],
+   "size": 20
+  }
+ ]
+}

@@ -1,0 +1,734 @@
+{
+ "w": 1200,
+ "h": 580,
+ "items": [
+  {
+   "type": "box",
+   "x": 15,
+   "y": 15,
+   "w": 280,
+   "h": 500,
+   "label": "線の交差"
+  },
+  {
+   "type": "icon",
+   "icon": "rs_line_cross",
+   "x": 155,
+   "y": 120,
+   "size": 80
+  },
+  {
+   "type": "text",
+   "x": 155,
+   "y": 195,
+   "text": [
+    "交点を含む区画"
+   ],
+   "size": 20
+  },
+  {
+   "type": "arrow",
+   "from": [
+    155,
+    242
+   ],
+   "to": [
+    155,
+    272
+   ]
+  },
+  {
+   "type": "box",
+   "x": 74,
+   "y": 285,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 116,
+   "y": 285,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 158,
+   "y": 285,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 200,
+   "y": 285,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 74,
+   "y": 327,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 116,
+   "y": 327,
+   "w": 36,
+   "h": 36,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 158,
+   "y": 327,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 200,
+   "y": 327,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 74,
+   "y": 369,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 116,
+   "y": 369,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 158,
+   "y": 369,
+   "w": 36,
+   "h": 36,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 200,
+   "y": 369,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 74,
+   "y": 411,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 116,
+   "y": 411,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 158,
+   "y": 411,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 200,
+   "y": 411,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 310,
+   "y": 15,
+   "w": 280,
+   "h": 500,
+   "label": "線の追跡"
+  },
+  {
+   "type": "icon",
+   "icon": "graph_theory",
+   "x": 450,
+   "y": 120,
+   "size": 80
+  },
+  {
+   "type": "text",
+   "x": 450,
+   "y": 195,
+   "text": [
+    "2 点を結ぶ線が",
+    "通る区画"
+   ],
+   "size": 20
+  },
+  {
+   "type": "arrow",
+   "from": [
+    450,
+    242
+   ],
+   "to": [
+    450,
+    272
+   ]
+  },
+  {
+   "type": "box",
+   "x": 369,
+   "y": 285,
+   "w": 36,
+   "h": 36,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 411,
+   "y": 285,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 453,
+   "y": 285,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 495,
+   "y": 285,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 369,
+   "y": 327,
+   "w": 36,
+   "h": 36,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 411,
+   "y": 327,
+   "w": 36,
+   "h": 36,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 453,
+   "y": 327,
+   "w": 36,
+   "h": 36,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 495,
+   "y": 327,
+   "w": 36,
+   "h": 36,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 369,
+   "y": 369,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 411,
+   "y": 369,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 453,
+   "y": 369,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 495,
+   "y": 369,
+   "w": 36,
+   "h": 36,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 369,
+   "y": 411,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 411,
+   "y": 411,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 453,
+   "y": 411,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 495,
+   "y": 411,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 605,
+   "y": 15,
+   "w": 280,
+   "h": 500,
+   "label": "位置の指示"
+  },
+  {
+   "type": "icon",
+   "icon": "map_pin",
+   "x": 745,
+   "y": 120,
+   "size": 80
+  },
+  {
+   "type": "text",
+   "x": 745,
+   "y": 195,
+   "text": [
+    "点を含む区画"
+   ],
+   "size": 20
+  },
+  {
+   "type": "arrow",
+   "from": [
+    745,
+    242
+   ],
+   "to": [
+    745,
+    272
+   ]
+  },
+  {
+   "type": "box",
+   "x": 664,
+   "y": 285,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 706,
+   "y": 285,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 748,
+   "y": 285,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 790,
+   "y": 285,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 664,
+   "y": 327,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 706,
+   "y": 327,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 748,
+   "y": 327,
+   "w": 36,
+   "h": 36,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 790,
+   "y": 327,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 664,
+   "y": 369,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 706,
+   "y": 369,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 748,
+   "y": 369,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 790,
+   "y": 369,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 664,
+   "y": 411,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 706,
+   "y": 411,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 748,
+   "y": 411,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 790,
+   "y": 411,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 900,
+   "y": 15,
+   "w": 280,
+   "h": 500,
+   "label": "物を探す"
+  },
+  {
+   "type": "icon",
+   "icon": "search",
+   "x": 1040,
+   "y": 120,
+   "size": 80
+  },
+  {
+   "type": "text",
+   "x": 1040,
+   "y": 195,
+   "text": [
+    "枠の中心線が",
+    "通る区画"
+   ],
+   "size": 20
+  },
+  {
+   "type": "arrow",
+   "from": [
+    1040,
+    242
+   ],
+   "to": [
+    1040,
+    272
+   ]
+  },
+  {
+   "type": "box",
+   "x": 959,
+   "y": 285,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 1001,
+   "y": 285,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 1043,
+   "y": 285,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 1085,
+   "y": 285,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 959,
+   "y": 327,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 1001,
+   "y": 327,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 1043,
+   "y": 327,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 1085,
+   "y": 327,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 959,
+   "y": 369,
+   "w": 36,
+   "h": 36,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 1001,
+   "y": 369,
+   "w": 36,
+   "h": 36,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 1043,
+   "y": 369,
+   "w": 36,
+   "h": 36,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 1085,
+   "y": 369,
+   "w": 36,
+   "h": 36,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 959,
+   "y": 411,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 1001,
+   "y": 411,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 1043,
+   "y": 411,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 1085,
+   "y": 411,
+   "w": 36,
+   "h": 36,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 560,
+   "text": [
+    "濃い区画：注意の正解の地図で値を置く区画"
+   ],
+   "size": 20,
+   "muted": true
+  }
+ ]
+}

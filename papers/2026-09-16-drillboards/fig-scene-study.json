@@ -1,0 +1,114 @@
+{
+ "w": 1200,
+ "h": 480,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 300,
+   "h": 440,
+   "label": "作る人 3 名"
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 170,
+   "y": 105,
+   "size": 60,
+   "label": "財政データの分析者"
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 170,
+   "y": 235,
+   "size": 60,
+   "label": "行政官"
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 170,
+   "y": 365,
+   "size": 60,
+   "label": "地域格差の研究者"
+  },
+  {
+   "type": "icon",
+   "icon": "hierarchy",
+   "x": 500,
+   "y": 230,
+   "size": 110,
+   "highlight": true,
+   "label": "Drillboards",
+   "sub": "自分のデータで作成"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    320,
+    230
+   ],
+   "to": [
+    435,
+    230
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "people",
+   "x": 820,
+   "y": 230,
+   "size": 110,
+   "label": "一般の参加者",
+   "sub": "10 名が読んで答える"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    755,
+    230
+   ],
+   "to": [
+    570,
+    230
+   ]
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 1060,
+   "y": 150,
+   "size": 54
+  },
+  {
+   "type": "text",
+   "x": 1060,
+   "y": 215,
+   "text": [
+    "ほぼ全員が",
+    "10 分以内に正答"
+   ],
+   "size": 20
+  },
+  {
+   "type": "icon",
+   "icon": "bar_chart",
+   "x": 1060,
+   "y": 330,
+   "size": 60,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 1060,
+   "y": 400,
+   "text": [
+    "グラフの少ない",
+    "表示を好んだ"
+   ],
+   "size": 20
+  }
+ ]
+}

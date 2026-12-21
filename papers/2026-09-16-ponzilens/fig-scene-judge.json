@@ -1,0 +1,21 @@
+{"w": 1200, "h": 520, "items": [
+ {"type": "box", "x": 20, "y": 20, "w": 560, "h": 480, "label": "A　これまでの自動判定"},
+ {"type": "icon", "icon": "source_code", "x": 100, "y": 170, "size": 80, "label": "コントラクト"},
+ {"type": "icon", "icon": "robot", "x": 300, "y": 170, "size": 80, "label": "ルール・モデル"},
+ {"type": "icon", "icon": "person", "x": 490, "y": 170, "size": 80, "label": "投資家"},
+ {"type": "arrow", "from": [145, 170], "to": [252, 170]},
+ {"type": "arrow", "from": [345, 170], "to": [442, 170], "label": "結果だけ"},
+ {"type": "bubble", "x": 300, "y": 300, "w": 250, "text": ["なぜ詐欺なのか", "確かめられない"], "tail": [480, 260]},
+ {"type": "mark", "kind": "ng", "x": 70, "y": 440, "size": 46},
+ {"type": "text", "x": 105, "y": 448, "text": ["判定の理由が見えない"], "size": 22, "anchor": "start"},
+
+ {"type": "box", "x": 620, "y": 20, "w": 560, "h": 480, "label": "B　PonziLens+", "highlight": true},
+ {"type": "icon", "icon": "source_code", "x": 700, "y": 170, "size": 80, "label": "コントラクト"},
+ {"type": "icon", "icon": "sankey", "x": 900, "y": 170, "size": 80, "highlight": true, "label": "処理の流れの図"},
+ {"type": "icon", "icon": "person", "x": 1090, "y": 170, "size": 80, "label": "投資家"},
+ {"type": "arrow", "from": [745, 170], "to": [852, 170]},
+ {"type": "arrow", "from": [945, 170], "to": [1042, 170], "label": "根拠"},
+ {"type": "bubble", "x": 900, "y": 300, "w": 250, "text": ["お金が過去の", "投資者へ回っている"], "tail": [1080, 260]},
+ {"type": "mark", "kind": "ok", "x": 670, "y": 440, "size": 46},
+ {"type": "text", "x": 705, "y": 448, "text": ["根拠を見て自分で判断できる"], "size": 22, "anchor": "start"}
+]}

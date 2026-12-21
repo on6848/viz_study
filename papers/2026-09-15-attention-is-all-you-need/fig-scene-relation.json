@@ -1,0 +1,226 @@
+{
+ "w": 1200,
+ "h": 400,
+ "items": [
+  {
+   "type": "box",
+   "x": 40,
+   "y": 170,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 88.0,
+   "y": 205.35,
+   "text": [
+    "The"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 152,
+   "y": 170,
+   "w": 96,
+   "h": 56,
+   "highlight": true
+  },
+  {
+   "type": "text",
+   "x": 200.0,
+   "y": 205.35,
+   "text": [
+    "cat"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 264,
+   "y": 170,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 312.0,
+   "y": 205.35,
+   "text": [
+    "sat"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 376,
+   "y": 170,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 424.0,
+   "y": 205.35,
+   "text": [
+    "on"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 488,
+   "y": 170,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 536.0,
+   "y": 205.35,
+   "text": [
+    "the"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 600,
+   "y": 170,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 648.0,
+   "y": 205.35,
+   "text": [
+    "mat"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 712,
+   "y": 170,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 760.0,
+   "y": 205.35,
+   "text": [
+    "because"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 824,
+   "y": 170,
+   "w": 96,
+   "h": 56,
+   "highlight": true
+  },
+  {
+   "type": "text",
+   "x": 872.0,
+   "y": 205.35,
+   "text": [
+    "it"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 936,
+   "y": 170,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 984.0,
+   "y": 205.35,
+   "text": [
+    "was"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 1048,
+   "y": 170,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 1096.0,
+   "y": 205.35,
+   "text": [
+    "tired"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     872.0,
+     170
+    ],
+    [
+     872.0,
+     100
+    ],
+    [
+     200.0,
+     100
+    ],
+    [
+     200.0,
+     166
+    ]
+   ],
+   "label": "it が指す語"
+  },
+  {
+   "type": "icon",
+   "icon": "ai_brain",
+   "x": 250,
+   "y": 330,
+   "size": 80
+  },
+  {
+   "type": "text",
+   "x": 310,
+   "y": 322,
+   "text": [
+    "文の意味を扱うには、どの語が",
+    "どの語と関係するかを捉える"
+   ],
+   "size": 24,
+   "anchor": "start"
+  }
+ ]
+}

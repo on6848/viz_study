@@ -1,0 +1,252 @@
+{
+"w": 1200,
+"h": 460,
+"items": [
+{
+"type": "box",
+"x": 20,
+"y": 20,
+"w": 380,
+"h": 420,
+"label": "A　辺が多いノード"
+},
+{
+"type": "box",
+"x": 410,
+"y": 20,
+"w": 380,
+"h": 420,
+"label": "B　交差が多いノード"
+},
+{
+"type": "box",
+"x": 800,
+"y": 20,
+"w": 380,
+"h": 420,
+"label": "C　無作為に選ぶ"
+},
+{
+"type": "box",
+"x": 85,
+"y": 112,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 185,
+"y": 112,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 285,
+"y": 112,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 115,
+"y": 352,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 255,
+"y": 352,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 185,
+"y": 232,
+"w": 50,
+"h": 36,
+"highlight": true
+},
+{
+"type": "arrow",
+"from": [
+110,
+148
+],
+"to": [
+194,
+232
+]
+},
+{
+"type": "arrow",
+"from": [
+210,
+148
+],
+"to": [
+210,
+232
+]
+},
+{
+"type": "arrow",
+"from": [
+310,
+148
+],
+"to": [
+226,
+232
+]
+},
+{
+"type": "arrow",
+"from": [
+210,
+268
+],
+"to": [
+140,
+352
+]
+},
+{
+"type": "arrow",
+"from": [
+210,
+268
+],
+"to": [
+280,
+352
+]
+},
+{
+"type": "box",
+"x": 475,
+"y": 112,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 575,
+"y": 112,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 675,
+"y": 112,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 475,
+"y": 232,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 575,
+"y": 232,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 675,
+"y": 232,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 675,
+"y": 112,
+"w": 50,
+"h": 36,
+"highlight": true
+},
+{
+"type": "arrow",
+"from": [
+700,
+148
+],
+"to": [
+500,
+232
+]
+},
+{
+"type": "arrow",
+"from": [
+500,
+148
+],
+"to": [
+600,
+232
+]
+},
+{
+"type": "arrow",
+"from": [
+600,
+148
+],
+"to": [
+700,
+232
+]
+},
+{
+"type": "arrow",
+"from": [
+500,
+148
+],
+"to": [
+500,
+232
+]
+},
+{
+"type": "text",
+"x": 600,
+"y": 360,
+"text": [
+"右上のノードの辺が",
+"2 本の辺と交差する"
+],
+"size": 20,
+"muted": true
+},
+{
+"type": "icon",
+"icon": "ds_random_assign",
+"x": 990,
+"y": 220,
+"size": 110,
+"label": "偏りなく選ぶ"
+}
+]
+}

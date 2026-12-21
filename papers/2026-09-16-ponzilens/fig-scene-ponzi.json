@@ -1,0 +1,75 @@
+{
+ "w": 1200,
+ "h": 440,
+ "items": [
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 150,
+   "y": 160,
+   "size": 110,
+   "label": "新しい投資者",
+   "sub": "お金を投資する"
+  },
+  {
+   "type": "icon",
+   "icon": "source_code",
+   "x": 600,
+   "y": 160,
+   "size": 110,
+   "highlight": true,
+   "label": "スマートコントラクト",
+   "sub": "決めた手順で自動送金"
+  },
+  {
+   "type": "icon",
+   "icon": "people",
+   "x": 1050,
+   "y": 160,
+   "size": 110,
+   "label": "過去の投資者",
+   "sub": "配当を受け取る"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    225,
+    160
+   ],
+   "to": [
+    520,
+    160
+   ],
+   "label": "投資のお金"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    680,
+    160
+   ],
+   "to": [
+    975,
+    160
+   ],
+   "label": "配当として回す"
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 430,
+   "y": 380,
+   "size": 50
+  },
+  {
+   "type": "text",
+   "x": 470,
+   "y": 390,
+   "text": [
+    "配当の元手は事業の利益ではない"
+   ],
+   "size": 24,
+   "anchor": "start"
+  }
+ ]
+}

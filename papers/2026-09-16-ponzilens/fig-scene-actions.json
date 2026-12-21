@@ -1,0 +1,132 @@
+{
+ "w": 1200,
+ "h": 540,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 400,
+   "h": 500,
+   "label": "A　命令の並び"
+  },
+  {
+   "type": "text",
+   "x": 220,
+   "y": 130,
+   "text": [
+    "6080604052",
+    "3480156100",
+    "1057600080",
+    "fd5b506004"
+   ],
+   "size": 26,
+   "weight": 500,
+   "muted": true
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 220,
+   "y": 340,
+   "size": 80,
+   "label": "投資家"
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 300,
+   "y": 300,
+   "size": 44
+  },
+  {
+   "type": "text",
+   "x": 220,
+   "y": 480,
+   "text": [
+    "意味を読み取れない"
+   ],
+   "size": 22
+  },
+  {
+   "type": "arrow",
+   "from": [
+    430,
+    260
+   ],
+   "to": [
+    510,
+    260
+   ]
+  },
+  {
+   "type": "box",
+   "x": 520,
+   "y": 20,
+   "w": 660,
+   "h": 500,
+   "label": "B　4 種類の動作の列",
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "pencil",
+   "x": 610,
+   "y": 150,
+   "size": 80,
+   "circle": true,
+   "label": "書き込む"
+  },
+  {
+   "type": "icon",
+   "icon": "web_e_wallet",
+   "x": 760,
+   "y": 150,
+   "size": 80,
+   "circle": true,
+   "label": "送金する"
+  },
+  {
+   "type": "icon",
+   "icon": "check",
+   "x": 910,
+   "y": 150,
+   "size": 80,
+   "circle": true,
+   "label": "条件を確認"
+  },
+  {
+   "type": "icon",
+   "icon": "search",
+   "x": 1060,
+   "y": 150,
+   "size": 80,
+   "circle": true,
+   "label": "読み取る"
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 850,
+   "y": 340,
+   "size": 80,
+   "label": "投資家"
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 930,
+   "y": 300,
+   "size": 44
+  },
+  {
+   "type": "text",
+   "x": 850,
+   "y": 480,
+   "text": [
+    "お金と情報の動きを追える"
+   ],
+   "size": 22
+  }
+ ]
+}

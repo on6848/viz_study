@@ -1,0 +1,316 @@
+{
+ "w": 1200,
+ "h": 640,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 560,
+   "h": 560,
+   "label": "A　通常の学習（NTP）",
+   "highlight": false
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm",
+   "x": 130,
+   "y": 170,
+   "size": 100,
+   "label": "VLM"
+  },
+  {
+   "type": "text",
+   "x": 250,
+   "y": 150,
+   "text": [
+    "答えの文字列を",
+    "正解に合わせる"
+   ],
+   "size": 22,
+   "anchor": "start"
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 520,
+   "y": 155,
+   "size": 48
+  },
+  {
+   "type": "text",
+   "x": 250,
+   "y": 300,
+   "text": [
+    "見る区画を",
+    "正解の地図に合わせる"
+   ],
+   "size": 22,
+   "anchor": "start"
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 520,
+   "y": 305,
+   "size": 48
+  },
+  {
+   "type": "box",
+   "x": 620,
+   "y": 20,
+   "w": 560,
+   "h": 560,
+   "label": "B　NTP＋KLAL",
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm",
+   "x": 730,
+   "y": 170,
+   "size": 100,
+   "label": "VLM"
+  },
+  {
+   "type": "text",
+   "x": 850,
+   "y": 150,
+   "text": [
+    "答えの文字列を",
+    "正解に合わせる"
+   ],
+   "size": 22,
+   "anchor": "start"
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 1120,
+   "y": 155,
+   "size": 48
+  },
+  {
+   "type": "text",
+   "x": 850,
+   "y": 300,
+   "text": [
+    "見る区画を",
+    "正解の地図に合わせる"
+   ],
+   "size": 22,
+   "anchor": "start"
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 1120,
+   "y": 305,
+   "size": 48
+  },
+  {
+   "type": "box",
+   "x": 730,
+   "y": 390,
+   "w": 28,
+   "h": 28,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 764,
+   "y": 390,
+   "w": 28,
+   "h": 28,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 798,
+   "y": 390,
+   "w": 28,
+   "h": 28,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 730,
+   "y": 424,
+   "w": 28,
+   "h": 28,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 764,
+   "y": 424,
+   "w": 28,
+   "h": 28,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 798,
+   "y": 424,
+   "w": 28,
+   "h": 28,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 730,
+   "y": 458,
+   "w": 28,
+   "h": 28,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 764,
+   "y": 458,
+   "w": 28,
+   "h": 28,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 798,
+   "y": 458,
+   "w": 28,
+   "h": 28,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "arrow",
+   "from": [
+    845,
+    440
+   ],
+   "to": [
+    970,
+    440
+   ],
+   "label": "近づける"
+  },
+  {
+   "type": "box",
+   "x": 990,
+   "y": 390,
+   "w": 28,
+   "h": 28,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 1024,
+   "y": 390,
+   "w": 28,
+   "h": 28,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 1058,
+   "y": 390,
+   "w": 28,
+   "h": 28,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 990,
+   "y": 424,
+   "w": 28,
+   "h": 28,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 1024,
+   "y": 424,
+   "w": 28,
+   "h": 28,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 1058,
+   "y": 424,
+   "w": 28,
+   "h": 28,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 990,
+   "y": 458,
+   "w": 28,
+   "h": 28,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 1024,
+   "y": 458,
+   "w": 28,
+   "h": 28,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 1058,
+   "y": 458,
+   "w": 28,
+   "h": 28,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 780,
+   "y": 530,
+   "text": [
+    "モデルの注意"
+   ],
+   "size": 20,
+   "muted": true
+  },
+  {
+   "type": "text",
+   "x": 1040,
+   "y": 530,
+   "text": [
+    "正解の地図"
+   ],
+   "size": 20,
+   "muted": true
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 620,
+   "text": [
+    "どちらもモデルの構造は同じ"
+   ],
+   "size": 20,
+   "muted": true
+  }
+ ]
+}

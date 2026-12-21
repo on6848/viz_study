@@ -1,0 +1,112 @@
+{
+ "w": 1200,
+ "h": 480,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 300,
+   "h": 440,
+   "label": "作る人"
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 170,
+   "y": 105,
+   "size": 60,
+   "label": "財政データの分析者"
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 170,
+   "y": 235,
+   "size": 60,
+   "label": "行政官"
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 170,
+   "y": 365,
+   "size": 60,
+   "label": "地域格差の研究者"
+  },
+  {
+   "type": "box",
+   "x": 400,
+   "y": 20,
+   "w": 420,
+   "h": 440,
+   "label": "ダッシュボード（1 画面）",
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "bar_chart",
+   "x": 520,
+   "y": 150,
+   "size": 80,
+   "label": "売上"
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 700,
+   "y": 150,
+   "size": 80,
+   "label": "人口"
+  },
+  {
+   "type": "icon",
+   "icon": "ds_area_chart",
+   "x": 520,
+   "y": 320,
+   "size": 80,
+   "label": "予算"
+  },
+  {
+   "type": "icon",
+   "icon": "map",
+   "x": 700,
+   "y": 320,
+   "size": 80,
+   "label": "地域"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    320,
+    230
+   ],
+   "to": [
+    400,
+    230
+   ],
+   "label": "作る"
+  },
+  {
+   "type": "icon",
+   "icon": "people",
+   "x": 1020,
+   "y": 200,
+   "size": 100,
+   "label": "読む人",
+   "sub": "専門家でない人も読む"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    960,
+    230
+   ],
+   "to": [
+    830,
+    230
+   ],
+   "label": "見渡す"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{"w": 1200, "h": 440, "items": [
+ {"type": "box", "x": 20, "y": 20, "w": 360, "h": 400, "label": "評価", "highlight": true},
+ {"type": "icon", "icon": "people", "x": 200, "y": 170, "size": 100, "label": "専門家と投資家 12 名", "sub": "2 つの事例で使う"},
+ {"type": "mark", "kind": "ok", "x": 110, "y": 355, "size": 44},
+ {"type": "text", "x": 140, "y": 363, "text": ["根拠に納得できた"], "size": 22, "anchor": "start"},
+ {"type": "box", "x": 420, "y": 20, "w": 760, "h": 400, "label": "残る課題"},
+ {"type": "icon", "icon": "ds_parallel_coords", "x": 550, "y": 170, "size": 90, "label": "実行パスが多い", "sub": "図で一覧しきれない"},
+ {"type": "icon", "icon": "external_link", "x": 800, "y": 170, "size": 90, "label": "仕組みが外にある", "sub": "処理を見ても見えない"},
+ {"type": "icon", "icon": "book", "x": 1050, "y": 170, "size": 90, "label": "読み方を知らない", "sub": "説明が求められた"}
+]}

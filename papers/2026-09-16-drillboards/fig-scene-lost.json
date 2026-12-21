@@ -1,0 +1,238 @@
+{
+ "w": 1200,
+ "h": 480,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 560,
+   "h": 440,
+   "label": "開く前"
+  },
+  {
+   "type": "box",
+   "x": 620,
+   "y": 20,
+   "w": 560,
+   "h": 440,
+   "label": "束 A を開いた後",
+   "highlight": true
+  },
+  {
+   "type": "box",
+   "x": 60,
+   "y": 90,
+   "w": 320,
+   "h": 320,
+   "label": ""
+  },
+  {
+   "type": "icon",
+   "icon": "grid_view",
+   "x": 140,
+   "y": 160,
+   "size": 60,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 140,
+   "y": 215,
+   "text": [
+    "束 A"
+   ],
+   "size": 20,
+   "weight": 700
+  },
+  {
+   "type": "icon",
+   "icon": "bar_chart",
+   "x": 300,
+   "y": 160,
+   "size": 60,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 300,
+   "y": 215,
+   "text": [
+    "B"
+   ],
+   "size": 20,
+   "weight": 700
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 140,
+   "y": 320,
+   "size": 60,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 140,
+   "y": 375,
+   "text": [
+    "C"
+   ],
+   "size": 20,
+   "weight": 700
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 490,
+   "y": 170,
+   "size": 70,
+   "label": "見る人"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    445,
+    170
+   ],
+   "to": [
+    350,
+    170
+   ],
+   "dashed": true
+  },
+  {
+   "type": "box",
+   "x": 660,
+   "y": 90,
+   "w": 320,
+   "h": 320,
+   "label": ""
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 740,
+   "y": 160,
+   "size": 60,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 740,
+   "y": 215,
+   "text": [
+    "A1"
+   ],
+   "size": 20,
+   "weight": 700
+  },
+  {
+   "type": "icon",
+   "icon": "ds_area_chart",
+   "x": 900,
+   "y": 160,
+   "size": 60,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 900,
+   "y": 215,
+   "text": [
+    "A2"
+   ],
+   "size": 20,
+   "weight": 700
+  },
+  {
+   "type": "icon",
+   "icon": "bar_chart",
+   "x": 740,
+   "y": 320,
+   "size": 60,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 740,
+   "y": 375,
+   "text": [
+    "B"
+   ],
+   "size": 20,
+   "weight": 700
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 900,
+   "y": 320,
+   "size": 60,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 900,
+   "y": 375,
+   "text": [
+    "C"
+   ],
+   "size": 20,
+   "weight": 700
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 1090,
+   "y": 170,
+   "size": 70,
+   "label": "見る人"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    1045,
+    170
+   ],
+   "to": [
+    950,
+    170
+   ],
+   "dashed": true
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 490,
+   "y": 300,
+   "size": 48
+  },
+  {
+   "type": "text",
+   "x": 490,
+   "y": 360,
+   "text": [
+    "B を見ている"
+   ],
+   "size": 20
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 1090,
+   "y": 300,
+   "size": 48
+  },
+  {
+   "type": "text",
+   "x": 1090,
+   "y": 360,
+   "text": [
+    "B が左下へ移り",
+    "見失う"
+   ],
+   "size": 20
+  }
+ ]
+}

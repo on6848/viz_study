@@ -1,0 +1,793 @@
+{
+ "w": 1200,
+ "h": 540,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 560,
+   "h": 500,
+   "label": "A　数値の表",
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 170,
+   "y": 90,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 198.0,
+   "y": 124.0,
+   "text": [
+    "0.1"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 226,
+   "y": 90,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 254.0,
+   "y": 124.0,
+   "text": [
+    "0.0"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 282,
+   "y": 90,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 124.0,
+   "text": [
+    "0.1"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 338,
+   "y": 90,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 366.0,
+   "y": 124.0,
+   "text": [
+    "0.2"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 394,
+   "y": 90,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 422.0,
+   "y": 124.0,
+   "text": [
+    "0.0"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 170,
+   "y": 146,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 198.0,
+   "y": 180.0,
+   "text": [
+    "0.0"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 226,
+   "y": 146,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 254.0,
+   "y": 180.0,
+   "text": [
+    "0.6"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 282,
+   "y": 146,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 180.0,
+   "text": [
+    "0.2"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 338,
+   "y": 146,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 366.0,
+   "y": 180.0,
+   "text": [
+    "0.0"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 394,
+   "y": 146,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 422.0,
+   "y": 180.0,
+   "text": [
+    "0.1"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 170,
+   "y": 202,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 198.0,
+   "y": 236.0,
+   "text": [
+    "0.1"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 226,
+   "y": 202,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 254.0,
+   "y": 236.0,
+   "text": [
+    "0.2"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 282,
+   "y": 202,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 236.0,
+   "text": [
+    "0.0"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 338,
+   "y": 202,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 366.0,
+   "y": 236.0,
+   "text": [
+    "0.1"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 394,
+   "y": 202,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 422.0,
+   "y": 236.0,
+   "text": [
+    "0.0"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 170,
+   "y": 258,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 198.0,
+   "y": 292.0,
+   "text": [
+    "0.6"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 226,
+   "y": 258,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 254.0,
+   "y": 292.0,
+   "text": [
+    "0.0"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 282,
+   "y": 258,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 292.0,
+   "text": [
+    "0.1"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 338,
+   "y": 258,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 366.0,
+   "y": 292.0,
+   "text": [
+    "0.0"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 394,
+   "y": 258,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 422.0,
+   "y": 292.0,
+   "text": [
+    "0.1"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 170,
+   "y": 314,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 198.0,
+   "y": 348.0,
+   "text": [
+    "0.0"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 226,
+   "y": 314,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 254.0,
+   "y": 348.0,
+   "text": [
+    "0.1"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 282,
+   "y": 314,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 348.0,
+   "text": [
+    "0.6"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 338,
+   "y": 314,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 366.0,
+   "y": 348.0,
+   "text": [
+    "0.1"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 394,
+   "y": 314,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 422.0,
+   "y": 348.0,
+   "text": [
+    "0.2"
+   ],
+   "size": 17,
+   "weight": 500
+  },
+  {
+   "type": "text",
+   "x": 156,
+   "y": 238.0,
+   "text": [
+    "注目する",
+    "側の語"
+   ],
+   "size": 18,
+   "anchor": "end",
+   "muted": true
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 400,
+   "text": [
+    "注目される側の語"
+   ],
+   "size": 18,
+   "muted": true
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 120,
+   "y": 440,
+   "size": 60
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 190,
+   "y": 440,
+   "size": 44
+  },
+  {
+   "type": "text",
+   "x": 225,
+   "y": 448,
+   "text": [
+    "数字を 1 つずつ読んで探す"
+   ],
+   "size": 22,
+   "anchor": "start"
+  },
+  {
+   "type": "box",
+   "x": 620,
+   "y": 20,
+   "w": 560,
+   "h": 500,
+   "label": "B　ヒートマップ",
+   "highlight": true
+  },
+  {
+   "type": "box",
+   "x": 770,
+   "y": 90,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 826,
+   "y": 90,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 882,
+   "y": 90,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 938,
+   "y": 90,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 994,
+   "y": 90,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 770,
+   "y": 146,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 826,
+   "y": 146,
+   "w": 56,
+   "h": 56,
+   "highlight": true
+  },
+  {
+   "type": "text",
+   "x": 854.0,
+   "y": 188.0,
+   "text": [
+    "■"
+   ],
+   "size": 40
+  },
+  {
+   "type": "box",
+   "x": 882,
+   "y": 146,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 938,
+   "y": 146,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 994,
+   "y": 146,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 770,
+   "y": 202,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 826,
+   "y": 202,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 882,
+   "y": 202,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 938,
+   "y": 202,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 994,
+   "y": 202,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 770,
+   "y": 258,
+   "w": 56,
+   "h": 56,
+   "highlight": true
+  },
+  {
+   "type": "text",
+   "x": 798.0,
+   "y": 300.0,
+   "text": [
+    "■"
+   ],
+   "size": 40
+  },
+  {
+   "type": "box",
+   "x": 826,
+   "y": 258,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 882,
+   "y": 258,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 938,
+   "y": 258,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 994,
+   "y": 258,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 770,
+   "y": 314,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 826,
+   "y": 314,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 882,
+   "y": 314,
+   "w": 56,
+   "h": 56,
+   "highlight": true
+  },
+  {
+   "type": "text",
+   "x": 910.0,
+   "y": 356.0,
+   "text": [
+    "■"
+   ],
+   "size": 40
+  },
+  {
+   "type": "box",
+   "x": 938,
+   "y": 314,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 994,
+   "y": 314,
+   "w": 56,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 756,
+   "y": 238.0,
+   "text": [
+    "注目する",
+    "側の語"
+   ],
+   "size": 18,
+   "anchor": "end",
+   "muted": true
+  },
+  {
+   "type": "text",
+   "x": 910.0,
+   "y": 400,
+   "text": [
+    "注目される側の語"
+   ],
+   "size": 18,
+   "muted": true
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 720,
+   "y": 440,
+   "size": 60
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 790,
+   "y": 440,
+   "size": 44
+  },
+  {
+   "type": "text",
+   "x": 825,
+   "y": 448,
+   "text": [
+    "濃いマスが一目で見つかる"
+   ],
+   "size": 22,
+   "anchor": "start"
+  }
+ ]
+}

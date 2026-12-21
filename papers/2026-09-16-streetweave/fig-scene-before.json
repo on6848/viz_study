@@ -1,0 +1,185 @@
+{
+ "w": 1200,
+ "h": 540,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 560,
+   "h": 500,
+   "label": "A　これまで"
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 110,
+   "y": 190,
+   "size": 90,
+   "label": "分野の専門家"
+  },
+  {
+   "type": "icon",
+   "icon": "code",
+   "x": 300,
+   "y": 190,
+   "size": 90,
+   "label": "技術者",
+   "sub": "一から書く"
+  },
+  {
+   "type": "icon",
+   "icon": "map",
+   "x": 480,
+   "y": 190,
+   "size": 90,
+   "label": "1 つの図"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    165,
+    190
+   ],
+   "to": [
+    245,
+    190
+   ]
+  },
+  {
+   "type": "arrow",
+   "from": [
+    355,
+    190
+   ],
+   "to": [
+    425,
+    190
+   ]
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 80,
+   "y": 390,
+   "size": 48
+  },
+  {
+   "type": "text",
+   "x": 120,
+   "y": 400,
+   "text": [
+    "他の街に流用しにくい"
+   ],
+   "size": 24,
+   "anchor": "start"
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 80,
+   "y": 460,
+   "size": 48
+  },
+  {
+   "type": "text",
+   "x": 120,
+   "y": 470,
+   "text": [
+    "書けない人は作れない"
+   ],
+   "size": 24,
+   "anchor": "start"
+  },
+  {
+   "type": "box",
+   "x": 620,
+   "y": 20,
+   "w": 560,
+   "h": 500,
+   "label": "B　StreetWeave",
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 710,
+   "y": 190,
+   "size": 90,
+   "label": "分野の専門家",
+   "sub": "設定を書く"
+  },
+  {
+   "type": "icon",
+   "icon": "gear",
+   "x": 900,
+   "y": 190,
+   "size": 90,
+   "label": "StreetWeave"
+  },
+  {
+   "type": "icon",
+   "icon": "map",
+   "x": 1080,
+   "y": 190,
+   "size": 90,
+   "label": "道の上の図"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    765,
+    190
+   ],
+   "to": [
+    845,
+    190
+   ]
+  },
+  {
+   "type": "arrow",
+   "from": [
+    955,
+    190
+   ],
+   "to": [
+    1025,
+    190
+   ]
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 680,
+   "y": 390,
+   "size": 48
+  },
+  {
+   "type": "text",
+   "x": 720,
+   "y": 400,
+   "text": [
+    "専門家が自分で作れる"
+   ],
+   "size": 24,
+   "anchor": "start"
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 680,
+   "y": 460,
+   "size": 48
+  },
+  {
+   "type": "text",
+   "x": 720,
+   "y": 470,
+   "text": [
+    "書き換えで別の図になる"
+   ],
+   "size": 24,
+   "anchor": "start"
+  }
+ ]
+}

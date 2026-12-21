@@ -1,0 +1,13 @@
+{"w": 1200, "h": 460, "items": [
+ {"type": "box", "x": 20, "y": 20, "w": 560, "h": 420, "label": "A　中立のタイトル"},
+ {"type": "text", "x": 60, "y": 110, "text": ["財政収支の推移"], "size": 28, "weight": 700, "anchor": "start"},
+ {"type": "icon", "icon": "ds_line_chart", "x": 170, "y": 270, "size": 170, "circle": false},
+ {"type": "icon", "icon": "person", "x": 450, "y": 320, "size": 100, "label": "読む人"},
+ {"type": "bubble", "x": 320, "y": 150, "w": 230, "text": ["値の増減を読む"], "tail": [440, 255]},
+
+ {"type": "box", "x": 620, "y": 20, "w": 560, "h": 420, "label": "B　評価を含むタイトル", "highlight": true},
+ {"type": "text", "x": 660, "y": 110, "text": ["財政危機の淵に"], "size": 28, "weight": 700, "anchor": "start"},
+ {"type": "icon", "icon": "ds_line_chart", "x": 770, "y": 270, "size": 170, "circle": false},
+ {"type": "icon", "icon": "person", "x": 1050, "y": 320, "size": 100, "label": "読む人"},
+ {"type": "bubble", "x": 920, "y": 150, "w": 230, "text": ["悪い状況と受け取る"], "tail": [1040, 255]}
+]}

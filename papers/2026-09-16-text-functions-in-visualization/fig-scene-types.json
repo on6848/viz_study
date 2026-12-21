@@ -1,0 +1,16 @@
+{"w": 1200, "h": 520, "items": [
+ {"type": "box", "x": 20, "y": 20, "w": 560, "h": 480, "label": "A　物語型"},
+ {"type": "text", "x": 60, "y": 115, "text": ["財政危機の淵に"], "size": 32, "weight": 700, "anchor": "start"},
+ {"type": "icon", "icon": "ds_line_chart", "x": 220, "y": 290, "size": 200, "circle": false},
+ {"type": "bubble", "x": 340, "y": 160, "w": 210, "text": ["10 年で最悪"], "tail": [290, 250]},
+ {"type": "text", "x": 300, "y": 460, "text": ["社会・政治の話題に多い"], "size": 22, "muted": true},
+
+ {"type": "box", "x": 620, "y": 20, "w": 560, "h": 480, "label": "B　注釈中心型", "highlight": true},
+ {"type": "text", "x": 660, "y": 115, "text": ["財政赤字（対GDP比、%）"], "size": 26, "weight": 700, "anchor": "start"},
+ {"type": "icon", "icon": "ds_line_chart", "x": 900, "y": 290, "size": 200, "circle": false},
+ {"type": "text", "x": 810, "y": 340, "text": ["1.0"], "size": 20, "weight": 700, "anchor": "end"},
+ {"type": "text", "x": 885, "y": 245, "text": ["2.0"], "size": 20, "weight": 700},
+ {"type": "text", "x": 935, "y": 350, "text": ["1.5"], "size": 20, "weight": 700, "anchor": "start"},
+ {"type": "text", "x": 960, "y": 210, "text": ["3.0"], "size": 20, "weight": 700},
+ {"type": "text", "x": 900, "y": 460, "text": ["報道機関の図に多い"], "size": 22, "muted": true}
+]}

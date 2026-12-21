@@ -1,0 +1,489 @@
+{
+ "w": 1200,
+ "h": 520,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 1160,
+   "h": 230,
+   "label": "ヘッド A　隣の語との関係を見る"
+  },
+  {
+   "type": "box",
+   "x": 20,
+   "y": 270,
+   "w": 1160,
+   "h": 230,
+   "label": "ヘッド B　代名詞が指す名詞を見る",
+   "highlight": true
+  },
+  {
+   "type": "box",
+   "x": 52,
+   "y": 150,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 100.0,
+   "y": 185.35,
+   "text": [
+    "The"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 164,
+   "y": 150,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 212.0,
+   "y": 185.35,
+   "text": [
+    "cat"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 276,
+   "y": 150,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 324.0,
+   "y": 185.35,
+   "text": [
+    "sat"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 388,
+   "y": 150,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 436.0,
+   "y": 185.35,
+   "text": [
+    "on"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 500,
+   "y": 150,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 548.0,
+   "y": 185.35,
+   "text": [
+    "the"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 612,
+   "y": 150,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 660.0,
+   "y": 185.35,
+   "text": [
+    "mat"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 724,
+   "y": 150,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 772.0,
+   "y": 185.35,
+   "text": [
+    "because"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 836,
+   "y": 150,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 884.0,
+   "y": 185.35,
+   "text": [
+    "it"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 948,
+   "y": 150,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 996.0,
+   "y": 185.35,
+   "text": [
+    "was"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 1060,
+   "y": 150,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 1108.0,
+   "y": 185.35,
+   "text": [
+    "tired"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     312.0,
+     150
+    ],
+    [
+     312.0,
+     120
+    ],
+    [
+     224.0,
+     120
+    ],
+    [
+     224.0,
+     146
+    ]
+   ]
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     424.0,
+     150
+    ],
+    [
+     424.0,
+     120
+    ],
+    [
+     336.0,
+     120
+    ],
+    [
+     336.0,
+     146
+    ]
+   ]
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     648.0,
+     150
+    ],
+    [
+     648.0,
+     120
+    ],
+    [
+     560.0,
+     120
+    ],
+    [
+     560.0,
+     146
+    ]
+   ]
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     984.0,
+     150
+    ],
+    [
+     984.0,
+     120
+    ],
+    [
+     896.0,
+     120
+    ],
+    [
+     896.0,
+     146
+    ]
+   ]
+  },
+  {
+   "type": "box",
+   "x": 52,
+   "y": 400,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 100.0,
+   "y": 435.35,
+   "text": [
+    "The"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 164,
+   "y": 400,
+   "w": 96,
+   "h": 56,
+   "highlight": true
+  },
+  {
+   "type": "text",
+   "x": 212.0,
+   "y": 435.35,
+   "text": [
+    "cat"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 276,
+   "y": 400,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 324.0,
+   "y": 435.35,
+   "text": [
+    "sat"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 388,
+   "y": 400,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 436.0,
+   "y": 435.35,
+   "text": [
+    "on"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 500,
+   "y": 400,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 548.0,
+   "y": 435.35,
+   "text": [
+    "the"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 612,
+   "y": 400,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 660.0,
+   "y": 435.35,
+   "text": [
+    "mat"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 724,
+   "y": 400,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 772.0,
+   "y": 435.35,
+   "text": [
+    "because"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 836,
+   "y": 400,
+   "w": 96,
+   "h": 56,
+   "highlight": true
+  },
+  {
+   "type": "text",
+   "x": 884.0,
+   "y": 435.35,
+   "text": [
+    "it"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 948,
+   "y": 400,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 996.0,
+   "y": 435.35,
+   "text": [
+    "was"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 1060,
+   "y": 400,
+   "w": 96,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 1108.0,
+   "y": 435.35,
+   "text": [
+    "tired"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     884.0,
+     400
+    ],
+    [
+     884.0,
+     365
+    ],
+    [
+     212.0,
+     365
+    ],
+    [
+     212.0,
+     396
+    ]
+   ],
+   "label": "it → cat"
+  }
+ ]
+}

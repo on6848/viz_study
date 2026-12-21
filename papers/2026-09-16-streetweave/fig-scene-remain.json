@@ -1,0 +1,163 @@
+{
+ "w": 1200,
+ "h": 480,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 560,
+   "h": 440,
+   "label": "示したこと",
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "database",
+   "x": 120,
+   "y": 200,
+   "size": 80,
+   "label": "実データ",
+   "sub": [
+    "歩道・大気汚染",
+    "犯罪の通報"
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "gear",
+   "x": 300,
+   "y": 200,
+   "size": 90,
+   "label": "StreetWeave"
+  },
+  {
+   "type": "icon",
+   "icon": "map",
+   "x": 480,
+   "y": 200,
+   "size": 80,
+   "label": "道の上の図"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    172,
+    200
+   ],
+   "to": [
+    245,
+    200
+   ]
+  },
+  {
+   "type": "arrow",
+   "from": [
+    355,
+    200
+   ],
+   "to": [
+    422,
+    200
+   ]
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 80,
+   "y": 410,
+   "size": 48
+  },
+  {
+   "type": "text",
+   "x": 120,
+   "y": 420,
+   "text": [
+    "短い設定で描ける"
+   ],
+   "size": 24,
+   "anchor": "start"
+  },
+  {
+   "type": "box",
+   "x": 620,
+   "y": 20,
+   "w": 560,
+   "h": 440,
+   "label": "残る課題"
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 710,
+   "y": 250,
+   "size": 90,
+   "label": "作る人"
+  },
+  {
+   "type": "bubble",
+   "x": 800,
+   "y": 80,
+   "w": 350,
+   "text": [
+    "騒音は色に割り当てるか、",
+    "太さに割り当てるか"
+   ],
+   "tail": [
+    750,
+    200
+   ]
+  },
+  {
+   "type": "box",
+   "x": 815,
+   "y": 262,
+   "w": 110,
+   "h": 16,
+   "highlight": true
+  },
+  {
+   "type": "text",
+   "x": 870,
+   "y": 320,
+   "text": [
+    "色で"
+   ],
+   "size": 20,
+   "muted": true
+  },
+  {
+   "type": "icon",
+   "icon": "question",
+   "x": 985,
+   "y": 270,
+   "size": 56
+  },
+  {
+   "type": "box",
+   "x": 1045,
+   "y": 255,
+   "w": 110,
+   "h": 30
+  },
+  {
+   "type": "text",
+   "x": 1100,
+   "y": 320,
+   "text": [
+    "太さで"
+   ],
+   "size": 20,
+   "muted": true
+  },
+  {
+   "type": "text",
+   "x": 900,
+   "y": 420,
+   "text": [
+    "読みやすい割り当ては人が決める"
+   ],
+   "size": 22
+  }
+ ]
+}

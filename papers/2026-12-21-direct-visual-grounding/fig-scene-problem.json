@@ -1,0 +1,268 @@
+{
+ "w": 1200,
+ "h": 560,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 560,
+   "h": 520,
+   "label": "見えたこと：線の交差の問題"
+  },
+  {
+   "type": "box",
+   "x": 110,
+   "y": 120,
+   "w": 54,
+   "h": 54,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 170,
+   "y": 120,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 230,
+   "y": 120,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 290,
+   "y": 120,
+   "w": 54,
+   "h": 54,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 110,
+   "y": 180,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 170,
+   "y": 180,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": true
+  },
+  {
+   "type": "box",
+   "x": 230,
+   "y": 180,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": true
+  },
+  {
+   "type": "box",
+   "x": 290,
+   "y": 180,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 110,
+   "y": 240,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 170,
+   "y": 240,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 230,
+   "y": 240,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 290,
+   "y": 240,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 110,
+   "y": 300,
+   "w": 54,
+   "h": 54,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 170,
+   "y": 300,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 230,
+   "y": 300,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 290,
+   "y": 300,
+   "w": 54,
+   "h": 54,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 400,
+   "y": 180,
+   "text": [
+    "破線の区画：",
+    "交点の区画"
+   ],
+   "size": 20,
+   "anchor": "start"
+  },
+  {
+   "type": "text",
+   "x": 400,
+   "y": 290,
+   "text": [
+    "濃い区画：",
+    "注意が向いた",
+    "区画"
+   ],
+   "size": 20,
+   "anchor": "start"
+  },
+  {
+   "type": "text",
+   "x": 300,
+   "y": 430,
+   "text": [
+    "交点の区画への注意は",
+    "全区画の平均より小さい"
+   ],
+   "size": 22
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 300,
+   "y": 510,
+   "size": 48
+  },
+  {
+   "type": "box",
+   "x": 620,
+   "y": 20,
+   "w": 560,
+   "h": 520,
+   "label": "原因：通常の学習（NTP）"
+  },
+  {
+   "type": "icon",
+   "icon": "ml_training",
+   "x": 900,
+   "y": 170,
+   "size": 100,
+   "label": "次の単語を当てる学習"
+  },
+  {
+   "type": "text",
+   "x": 700,
+   "y": 370,
+   "text": [
+    "答えの文字列"
+   ],
+   "size": 24,
+   "anchor": "start"
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 1080,
+   "y": 362,
+   "size": 48
+  },
+  {
+   "type": "text",
+   "x": 1080,
+   "y": 410,
+   "text": [
+    "教える"
+   ],
+   "size": 20,
+   "muted": true
+  },
+  {
+   "type": "text",
+   "x": 700,
+   "y": 470,
+   "text": [
+    "見るべき区画"
+   ],
+   "size": 24,
+   "anchor": "start"
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 1080,
+   "y": 462,
+   "size": 48
+  },
+  {
+   "type": "text",
+   "x": 1080,
+   "y": 510,
+   "text": [
+    "教えない"
+   ],
+   "size": 20,
+   "muted": true
+  }
+ ]
+}

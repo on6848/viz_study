@@ -1,0 +1,324 @@
+{
+ "w": 1200,
+ "h": 660,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 370,
+   "h": 300,
+   "label": "ラベル化",
+   "highlight": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 80,
+   "y": 115,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 80,
+   "y": 185,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 80,
+   "y": 255,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "arrow",
+   "from": [
+    120,
+    185
+   ],
+   "to": [
+    200,
+    185
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "ds_numeric",
+   "x": 285,
+   "y": 170,
+   "size": 100,
+   "label": "数値 1 つ",
+   "sub": "平均値などに置換"
+  },
+  {
+   "type": "box",
+   "x": 415,
+   "y": 20,
+   "w": 370,
+   "h": 300,
+   "label": "要約",
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 475,
+   "y": 115,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 475,
+   "y": 185,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 475,
+   "y": 255,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "arrow",
+   "from": [
+    515,
+    185
+   ],
+   "to": [
+    595,
+    185
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 680,
+   "y": 170,
+   "size": 100,
+   "label": "1 本の系列",
+   "sub": "足す・平均する"
+  },
+  {
+   "type": "box",
+   "x": 810,
+   "y": 20,
+   "w": 370,
+   "h": 300,
+   "label": "代表選択",
+   "highlight": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 870,
+   "y": 115,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 870,
+   "y": 185,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 870,
+   "y": 255,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "arrow",
+   "from": [
+    910,
+    185
+   ],
+   "to": [
+    990,
+    185
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 1075,
+   "y": 170,
+   "size": 100,
+   "label": "代表の 1 枚",
+   "sub": "残りは隠れる"
+  },
+  {
+   "type": "box",
+   "x": 20,
+   "y": 340,
+   "w": 370,
+   "h": 300,
+   "label": "射影",
+   "highlight": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 80,
+   "y": 435,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 80,
+   "y": 505,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 80,
+   "y": 575,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "arrow",
+   "from": [
+    120,
+    505
+   ],
+   "to": [
+    200,
+    505
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "ds_scatter_plot",
+   "x": 285,
+   "y": 490,
+   "size": 100,
+   "label": "散布図",
+   "sub": "次元を軸に写す"
+  },
+  {
+   "type": "box",
+   "x": 415,
+   "y": 340,
+   "w": 370,
+   "h": 300,
+   "label": "並置",
+   "highlight": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 475,
+   "y": 435,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 475,
+   "y": 505,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 475,
+   "y": 575,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "arrow",
+   "from": [
+    515,
+    505
+   ],
+   "to": [
+    595,
+    505
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "grid_view",
+   "x": 680,
+   "y": 490,
+   "size": 100,
+   "label": "縮小して並べる",
+   "sub": "情報を失わない"
+  },
+  {
+   "type": "box",
+   "x": 810,
+   "y": 340,
+   "w": 370,
+   "h": 300,
+   "label": "重ね合わせ",
+   "highlight": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 870,
+   "y": 435,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 870,
+   "y": 505,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 870,
+   "y": 575,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "arrow",
+   "from": [
+    910,
+    505
+   ],
+   "to": [
+    990,
+    505
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "ds_area_chart",
+   "x": 1075,
+   "y": 490,
+   "size": 100,
+   "label": "同じ軸に重ねる",
+   "sub": "軸が共通の場合"
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "w": 1200,
+ "h": 500,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 560,
+   "h": 460,
+   "label": "A　目盛りで値を読む"
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 300,
+   "y": 230,
+   "size": 220,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 205,
+   "y": 209,
+   "text": [
+    "20"
+   ],
+   "size": 20,
+   "muted": true,
+   "anchor": "end"
+  },
+  {
+   "type": "text",
+   "x": 205,
+   "y": 255,
+   "text": [
+    "15"
+   ],
+   "size": 20,
+   "muted": true,
+   "anchor": "end"
+  },
+  {
+   "type": "text",
+   "x": 205,
+   "y": 301,
+   "text": [
+    "10"
+   ],
+   "size": 20,
+   "muted": true,
+   "anchor": "end"
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     312,
+     248
+    ],
+    [
+     215,
+     248
+    ]
+   ],
+   "dashed": true
+  },
+  {
+   "type": "text",
+   "x": 300,
+   "y": 420,
+   "text": [
+    "点から目盛りまで目で追う"
+   ],
+   "size": 22
+  },
+  {
+   "type": "box",
+   "x": 620,
+   "y": 20,
+   "w": 560,
+   "h": 460,
+   "label": "B　値を点に書く",
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 900,
+   "y": 230,
+   "size": 220,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 808,
+   "y": 282,
+   "text": [
+    "12"
+   ],
+   "size": 22,
+   "weight": 700,
+   "anchor": "end"
+  },
+  {
+   "type": "text",
+   "x": 887,
+   "y": 196,
+   "text": [
+    "18"
+   ],
+   "size": 22,
+   "weight": 700,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 940,
+   "y": 290,
+   "text": [
+    "15"
+   ],
+   "size": 22,
+   "weight": 700,
+   "anchor": "start"
+  },
+  {
+   "type": "text",
+   "x": 965,
+   "y": 152,
+   "text": [
+    "24"
+   ],
+   "size": 22,
+   "weight": 700,
+   "anchor": "middle"
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 760,
+   "y": 420,
+   "size": 44
+  },
+  {
+   "type": "text",
+   "x": 795,
+   "y": 428,
+   "text": [
+    "目盛りなしで値が読める"
+   ],
+   "size": 22,
+   "anchor": "start"
+  }
+ ]
+}

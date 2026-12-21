@@ -1,0 +1,176 @@
+{
+ "w": 1200,
+ "h": 500,
+ "items": [
+  {
+   "type": "box",
+   "x": 40,
+   "y": 30,
+   "w": 640,
+   "h": 440
+  },
+  {
+   "type": "text",
+   "x": 80,
+   "y": 90,
+   "text": [
+    "財政収支の推移"
+   ],
+   "size": 30,
+   "weight": 700,
+   "anchor": "start"
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 300,
+   "y": 240,
+   "size": 200,
+   "circle": false
+  },
+  {
+   "type": "bubble",
+   "x": 440,
+   "y": 130,
+   "w": 180,
+   "text": [
+    "前年から上昇"
+   ],
+   "tail": [
+    350,
+    205
+   ]
+  },
+  {
+   "type": "text",
+   "x": 300,
+   "y": 380,
+   "text": [
+    "2015　　　　　2024"
+   ],
+   "size": 20,
+   "muted": true
+  },
+  {
+   "type": "text",
+   "x": 80,
+   "y": 440,
+   "text": [
+    "出典：財務省"
+   ],
+   "size": 18,
+   "muted": true,
+   "anchor": "start"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    800,
+    82
+   ],
+   "to": [
+    330,
+    82
+   ]
+  },
+  {
+   "type": "arrow",
+   "from": [
+    800,
+    162
+   ],
+   "to": [
+    645,
+    162
+   ]
+  },
+  {
+   "type": "arrow",
+   "from": [
+    800,
+    250
+   ],
+   "to": [
+    420,
+    250
+   ]
+  },
+  {
+   "type": "arrow",
+   "from": [
+    800,
+    380
+   ],
+   "to": [
+    420,
+    380
+   ]
+  },
+  {
+   "type": "arrow",
+   "from": [
+    800,
+    434
+   ],
+   "to": [
+    210,
+    434
+   ]
+  },
+  {
+   "type": "text",
+   "x": 815,
+   "y": 90,
+   "text": [
+    "タイトル：何の図か"
+   ],
+   "size": 24,
+   "weight": 700,
+   "anchor": "start"
+  },
+  {
+   "type": "text",
+   "x": 815,
+   "y": 170,
+   "text": [
+    "注釈：点に添える"
+   ],
+   "size": 24,
+   "weight": 700,
+   "anchor": "start"
+  },
+  {
+   "type": "text",
+   "x": 815,
+   "y": 258,
+   "text": [
+    "図形：データの値"
+   ],
+   "size": 24,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "type": "text",
+   "x": 815,
+   "y": 388,
+   "text": [
+    "軸：読み方を示す"
+   ],
+   "size": 24,
+   "weight": 700,
+   "anchor": "start"
+  },
+  {
+   "type": "text",
+   "x": 815,
+   "y": 442,
+   "text": [
+    "出典：データの出どころ"
+   ],
+   "size": 24,
+   "weight": 700,
+   "anchor": "start"
+  }
+ ]
+}

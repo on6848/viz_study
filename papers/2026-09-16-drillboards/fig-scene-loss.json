@@ -1,0 +1,247 @@
+{
+ "w": 1200,
+ "h": 440,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 560,
+   "h": 400,
+   "label": "A　ラベル化",
+   "highlight": false
+  },
+  {
+   "type": "icon",
+   "icon": "bar_chart",
+   "x": 90,
+   "y": 170,
+   "size": 50,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 160,
+   "y": 170,
+   "size": 50,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_area_chart",
+   "x": 90,
+   "y": 250,
+   "size": 50,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 160,
+   "y": 250,
+   "size": 50,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 125,
+   "y": 300,
+   "text": [
+    "4 枚のチャート"
+   ],
+   "size": 20,
+   "muted": true
+  },
+  {
+   "type": "arrow",
+   "from": [
+    195,
+    210
+   ],
+   "to": [
+    285,
+    210
+   ]
+  },
+  {
+   "type": "box",
+   "x": 300,
+   "y": 120,
+   "w": 180,
+   "h": 180,
+   "label": ""
+  },
+  {
+   "type": "icon",
+   "icon": "ds_numeric",
+   "x": 390,
+   "y": 195,
+   "size": 90,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 390,
+   "y": 280,
+   "text": [
+    "平均値"
+   ],
+   "size": 20
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 390,
+   "y": 350,
+   "size": 48
+  },
+  {
+   "type": "text",
+   "x": 390,
+   "y": 400,
+   "text": [
+    "元の形は見えない"
+   ],
+   "size": 20
+  },
+  {
+   "type": "text",
+   "x": 390,
+   "y": 105,
+   "text": [
+    "1 枠"
+   ],
+   "size": 20,
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 620,
+   "y": 20,
+   "w": 560,
+   "h": 400,
+   "label": "B　並置",
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "bar_chart",
+   "x": 690,
+   "y": 170,
+   "size": 50,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 760,
+   "y": 170,
+   "size": 50,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_area_chart",
+   "x": 690,
+   "y": 250,
+   "size": 50,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 760,
+   "y": 250,
+   "size": 50,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 725,
+   "y": 300,
+   "text": [
+    "4 枚のチャート"
+   ],
+   "size": 20,
+   "muted": true
+  },
+  {
+   "type": "arrow",
+   "from": [
+    795,
+    210
+   ],
+   "to": [
+    885,
+    210
+   ]
+  },
+  {
+   "type": "box",
+   "x": 900,
+   "y": 120,
+   "w": 180,
+   "h": 180,
+   "label": ""
+  },
+  {
+   "type": "icon",
+   "icon": "bar_chart",
+   "x": 950,
+   "y": 165,
+   "size": 40,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 1030,
+   "y": 165,
+   "size": 40,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_area_chart",
+   "x": 950,
+   "y": 245,
+   "size": 40,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 1030,
+   "y": 245,
+   "size": 40,
+   "circle": false
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 990,
+   "y": 350,
+   "size": 48
+  },
+  {
+   "type": "text",
+   "x": 990,
+   "y": 400,
+   "text": [
+    "4 枚の形が残る"
+   ],
+   "size": 20
+  },
+  {
+   "type": "text",
+   "x": 990,
+   "y": 105,
+   "text": [
+    "1 枠"
+   ],
+   "size": 20,
+   "muted": true
+  }
+ ]
+}

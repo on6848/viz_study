@@ -1,0 +1,25 @@
+{"w": 1200, "h": 580, "items": [
+ {"type": "box", "x": 20, "y": 20, "w": 560, "h": 540, "label": "A　送金先が投資者の記録", "highlight": true},
+ {"type": "icon", "icon": "database", "x": 200, "y": 140, "size": 80, "highlight": true, "label": "投資者の記録"},
+ {"type": "box", "x": 50, "y": 300, "w": 500, "h": 180, "label": "繰り返し", "dashed": true},
+ {"type": "icon", "icon": "search", "x": 200, "y": 390, "size": 70, "circle": true, "label": "読み取る"},
+ {"type": "icon", "icon": "web_e_wallet", "x": 340, "y": 390, "size": 70, "circle": true, "label": "送金する"},
+ {"type": "icon", "icon": "people", "x": 480, "y": 390, "size": 70, "label": "過去の投資者"},
+ {"type": "arrow", "from": [200, 225], "to": [200, 345]},
+ {"type": "text", "x": 215, "y": 280, "text": ["同じ場所を線で結ぶ"], "size": 20, "anchor": "start"},
+ {"type": "arrow", "from": [240, 390], "to": [295, 390]},
+ {"type": "arrow", "from": [385, 390], "to": [435, 390]},
+ {"type": "text", "x": 300, "y": 525, "text": ["過去の投資者へ還元している"], "size": 22},
+
+ {"type": "box", "x": 620, "y": 20, "w": 560, "h": 540, "label": "B　送金先が記録と無関係"},
+ {"type": "icon", "icon": "database", "x": 800, "y": 140, "size": 80, "label": "投資者の記録"},
+ {"type": "icon", "icon": "database", "x": 1030, "y": 140, "size": 80, "label": "別の記録"},
+ {"type": "box", "x": 650, "y": 300, "w": 500, "h": 180, "label": "繰り返し", "dashed": true},
+ {"type": "icon", "icon": "search", "x": 800, "y": 390, "size": 70, "circle": true, "label": "読み取る"},
+ {"type": "icon", "icon": "web_e_wallet", "x": 940, "y": 390, "size": 70, "circle": true, "label": "送金する"},
+ {"type": "icon", "icon": "person", "x": 1080, "y": 390, "size": 70, "label": "別の相手"},
+ {"type": "arrow", "points": [[1030, 225], [1030, 265], [800, 265], [800, 345]]},
+ {"type": "arrow", "from": [840, 390], "to": [895, 390]},
+ {"type": "arrow", "from": [985, 390], "to": [1035, 390]},
+ {"type": "text", "x": 900, "y": 525, "text": ["線は結ばれず、Ponzi とは限らない"], "size": 22}
+]}

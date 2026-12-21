@@ -1,0 +1,355 @@
+{
+"w": 1200,
+"h": 570,
+"items": [
+{
+"type": "box",
+"x": 20,
+"y": 20,
+"w": 520,
+"h": 455,
+"label": "図全体"
+},
+{
+"type": "box",
+"x": 168,
+"y": 168,
+"w": 200,
+"h": 200,
+"dashed": true,
+"highlight": true
+},
+{
+"type": "box",
+"x": 85,
+"y": 92,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 190,
+"y": 92,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 295,
+"y": 92,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 400,
+"y": 92,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 85,
+"y": 197,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 190,
+"y": 197,
+"w": 50,
+"h": 36,
+"highlight": true
+},
+{
+"type": "box",
+"x": 295,
+"y": 197,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 400,
+"y": 197,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 85,
+"y": 302,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 190,
+"y": 302,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 295,
+"y": 302,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 400,
+"y": 302,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 85,
+"y": 407,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 190,
+"y": 407,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 295,
+"y": 407,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "box",
+"x": 400,
+"y": 407,
+"w": 50,
+"h": 36,
+"highlight": false
+},
+{
+"type": "arrow",
+"from": [
+110,
+128
+],
+"to": [
+215,
+197
+]
+},
+{
+"type": "arrow",
+"from": [
+215,
+128
+],
+"to": [
+110,
+197
+]
+},
+{
+"type": "arrow",
+"from": [
+320,
+128
+],
+"to": [
+320,
+197
+]
+},
+{
+"type": "arrow",
+"from": [
+425,
+128
+],
+"to": [
+425,
+197
+]
+},
+{
+"type": "arrow",
+"from": [
+215,
+233
+],
+"to": [
+320,
+302
+]
+},
+{
+"type": "arrow",
+"from": [
+320,
+233
+],
+"to": [
+215,
+302
+]
+},
+{
+"type": "arrow",
+"from": [
+110,
+233
+],
+"to": [
+110,
+302
+]
+},
+{
+"type": "arrow",
+"from": [
+425,
+233
+],
+"to": [
+425,
+302
+]
+},
+{
+"type": "arrow",
+"from": [
+110,
+338
+],
+"to": [
+215,
+407
+]
+},
+{
+"type": "arrow",
+"from": [
+215,
+338
+],
+"to": [
+110,
+407
+]
+},
+{
+"type": "arrow",
+"from": [
+320,
+338
+],
+"to": [
+320,
+407
+]
+},
+{
+"type": "arrow",
+"from": [
+425,
+338
+],
+"to": [
+425,
+407
+]
+},
+{
+"type": "text",
+"x": 268,
+"y": 400,
+"text": "近傍",
+"size": 22,
+"muted": true
+},
+{
+"type": "text",
+"x": 215,
+"y": 160,
+"text": "候補",
+"size": 20,
+"muted": true
+},
+{
+"type": "icon",
+"icon": "ds_constrained_opt",
+"x": 820,
+"y": 160,
+"size": 110,
+"highlight": true,
+"label": "近傍のみ厳密に解く",
+"sub": "小さいので短時間で解ける"
+},
+{
+"type": "arrow",
+"from": [
+372,
+180
+],
+"to": [
+735,
+165
+],
+"label": "切り出す"
+},
+{
+"type": "arrow",
+"points": [
+[
+820,
+350
+],
+[
+820,
+540
+],
+[
+268,
+540
+],
+[
+268,
+482
+]
+],
+"label": "交差が増えない順番に置き換える"
+},
+{
+"type": "icon",
+"icon": "clock",
+"x": 1090,
+"y": 160,
+"size": 70,
+"label": "制限時間まで",
+"sub": [
+"候補を変えて",
+"繰り返す"
+]
+}
+]
+}

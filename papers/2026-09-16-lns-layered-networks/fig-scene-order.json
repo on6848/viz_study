@@ -1,0 +1,500 @@
+{
+"w": 1200,
+"h": 580,
+"items": [
+{
+"type": "box",
+"x": 20,
+"y": 20,
+"w": 560,
+"h": 540,
+"label": "A　交差が多い順番",
+"highlight": false
+},
+{
+"type": "box",
+"x": 130,
+"y": 99,
+"w": 60,
+"h": 42,
+"highlight": false
+},
+{
+"type": "text",
+"x": 160,
+"y": 129,
+"text": "A",
+"size": 24
+},
+{
+"type": "box",
+"x": 270,
+"y": 99,
+"w": 60,
+"h": 42,
+"highlight": false
+},
+{
+"type": "text",
+"x": 300,
+"y": 129,
+"text": "B",
+"size": 24
+},
+{
+"type": "box",
+"x": 410,
+"y": 99,
+"w": 60,
+"h": 42,
+"highlight": false
+},
+{
+"type": "text",
+"x": 440,
+"y": 129,
+"text": "C",
+"size": 24
+},
+{
+"type": "box",
+"x": 130,
+"y": 239,
+"w": 60,
+"h": 42,
+"highlight": false
+},
+{
+"type": "text",
+"x": 160,
+"y": 269,
+"text": "F",
+"size": 24
+},
+{
+"type": "box",
+"x": 270,
+"y": 239,
+"w": 60,
+"h": 42,
+"highlight": false
+},
+{
+"type": "text",
+"x": 300,
+"y": 269,
+"text": "D",
+"size": 24
+},
+{
+"type": "box",
+"x": 410,
+"y": 239,
+"w": 60,
+"h": 42,
+"highlight": false
+},
+{
+"type": "text",
+"x": 440,
+"y": 269,
+"text": "E",
+"size": 24
+},
+{
+"type": "box",
+"x": 130,
+"y": 379,
+"w": 60,
+"h": 42,
+"highlight": false
+},
+{
+"type": "text",
+"x": 160,
+"y": 409,
+"text": "H",
+"size": 24
+},
+{
+"type": "box",
+"x": 270,
+"y": 379,
+"w": 60,
+"h": 42,
+"highlight": false
+},
+{
+"type": "text",
+"x": 300,
+"y": 409,
+"text": "I",
+"size": 24
+},
+{
+"type": "box",
+"x": 410,
+"y": 379,
+"w": 60,
+"h": 42,
+"highlight": false
+},
+{
+"type": "text",
+"x": 440,
+"y": 409,
+"text": "G",
+"size": 24
+},
+{
+"type": "arrow",
+"from": [
+160,
+141
+],
+"to": [
+300,
+239
+]
+},
+{
+"type": "arrow",
+"from": [
+160,
+141
+],
+"to": [
+440,
+239
+]
+},
+{
+"type": "arrow",
+"from": [
+300,
+141
+],
+"to": [
+440,
+239
+]
+},
+{
+"type": "arrow",
+"from": [
+440,
+141
+],
+"to": [
+160,
+239
+]
+},
+{
+"type": "arrow",
+"from": [
+300,
+281
+],
+"to": [
+440,
+379
+]
+},
+{
+"type": "arrow",
+"from": [
+440,
+281
+],
+"to": [
+160,
+379
+]
+},
+{
+"type": "arrow",
+"from": [
+160,
+281
+],
+"to": [
+160,
+379
+]
+},
+{
+"type": "arrow",
+"from": [
+160,
+281
+],
+"to": [
+300,
+379
+]
+},
+{
+"type": "mark",
+"kind": "ng",
+"x": 210,
+"y": 490,
+"size": 50
+},
+{
+"type": "text",
+"x": 250,
+"y": 500,
+"text": "辺の交差　5 か所",
+"size": 26,
+"anchor": "start"
+},
+{
+"type": "box",
+"x": 620,
+"y": 20,
+"w": 560,
+"h": 540,
+"label": "B　層内の順番を入れ替える",
+"highlight": true
+},
+{
+"type": "box",
+"x": 730,
+"y": 99,
+"w": 60,
+"h": 42,
+"highlight": false
+},
+{
+"type": "text",
+"x": 760,
+"y": 129,
+"text": "A",
+"size": 24
+},
+{
+"type": "box",
+"x": 870,
+"y": 99,
+"w": 60,
+"h": 42,
+"highlight": false
+},
+{
+"type": "text",
+"x": 900,
+"y": 129,
+"text": "B",
+"size": 24
+},
+{
+"type": "box",
+"x": 1010,
+"y": 99,
+"w": 60,
+"h": 42,
+"highlight": false
+},
+{
+"type": "text",
+"x": 1040,
+"y": 129,
+"text": "C",
+"size": 24
+},
+{
+"type": "box",
+"x": 730,
+"y": 239,
+"w": 60,
+"h": 42,
+"highlight": false
+},
+{
+"type": "text",
+"x": 760,
+"y": 269,
+"text": "D",
+"size": 24
+},
+{
+"type": "box",
+"x": 870,
+"y": 239,
+"w": 60,
+"h": 42,
+"highlight": false
+},
+{
+"type": "text",
+"x": 900,
+"y": 269,
+"text": "E",
+"size": 24
+},
+{
+"type": "box",
+"x": 1010,
+"y": 239,
+"w": 60,
+"h": 42,
+"highlight": false
+},
+{
+"type": "text",
+"x": 1040,
+"y": 269,
+"text": "F",
+"size": 24
+},
+{
+"type": "box",
+"x": 730,
+"y": 379,
+"w": 60,
+"h": 42,
+"highlight": false
+},
+{
+"type": "text",
+"x": 760,
+"y": 409,
+"text": "G",
+"size": 24
+},
+{
+"type": "box",
+"x": 870,
+"y": 379,
+"w": 60,
+"h": 42,
+"highlight": false
+},
+{
+"type": "text",
+"x": 900,
+"y": 409,
+"text": "H",
+"size": 24
+},
+{
+"type": "box",
+"x": 1010,
+"y": 379,
+"w": 60,
+"h": 42,
+"highlight": false
+},
+{
+"type": "text",
+"x": 1040,
+"y": 409,
+"text": "I",
+"size": 24
+},
+{
+"type": "arrow",
+"from": [
+760,
+141
+],
+"to": [
+760,
+239
+]
+},
+{
+"type": "arrow",
+"from": [
+760,
+141
+],
+"to": [
+900,
+239
+]
+},
+{
+"type": "arrow",
+"from": [
+900,
+141
+],
+"to": [
+900,
+239
+]
+},
+{
+"type": "arrow",
+"from": [
+1040,
+141
+],
+"to": [
+1040,
+239
+]
+},
+{
+"type": "arrow",
+"from": [
+760,
+281
+],
+"to": [
+760,
+379
+]
+},
+{
+"type": "arrow",
+"from": [
+900,
+281
+],
+"to": [
+900,
+379
+]
+},
+{
+"type": "arrow",
+"from": [
+1040,
+281
+],
+"to": [
+900,
+379
+]
+},
+{
+"type": "arrow",
+"from": [
+1040,
+281
+],
+"to": [
+1040,
+379
+]
+},
+{
+"type": "mark",
+"kind": "ok",
+"x": 810,
+"y": 490,
+"size": 50
+},
+{
+"type": "text",
+"x": 850,
+"y": 500,
+"text": "辺の交差　0 か所",
+"size": 26,
+"anchor": "start"
+}
+]
+}

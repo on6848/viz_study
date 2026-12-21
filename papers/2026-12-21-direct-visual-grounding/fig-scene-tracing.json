@@ -1,0 +1,165 @@
+{
+ "w": 1200,
+ "h": 470,
+ "items": [
+  {
+   "type": "icon",
+   "icon": "graph_theory",
+   "x": 150,
+   "y": 170,
+   "size": 110,
+   "label": "線の追跡の問題",
+   "sub": "2 点は線でつながっているか"
+  },
+  {
+   "type": "text",
+   "x": 150,
+   "y": 350,
+   "text": [
+    "答えは「はい」か",
+    "「いいえ」"
+   ],
+   "size": 20,
+   "muted": true
+  },
+  {
+   "type": "text",
+   "x": 560,
+   "y": 40,
+   "text": [
+    "正答率（%）"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 560,
+   "y": 90,
+   "w": 280,
+   "h": 60,
+   "highlight": false,
+   "dashed": true
+  },
+  {
+   "type": "text",
+   "x": 540,
+   "y": 130,
+   "text": [
+    "偶然に当たる"
+   ],
+   "size": 22,
+   "anchor": "end"
+  },
+  {
+   "type": "text",
+   "x": 855,
+   "y": 130,
+   "text": [
+    "50"
+   ],
+   "size": 22,
+   "anchor": "start"
+  },
+  {
+   "type": "box",
+   "x": 560,
+   "y": 200,
+   "w": 310,
+   "h": 60,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 540,
+   "y": 240,
+   "text": [
+    "GPT-4o"
+   ],
+   "size": 22,
+   "anchor": "end"
+  },
+  {
+   "type": "text",
+   "x": 885,
+   "y": 240,
+   "text": [
+    "55.34"
+   ],
+   "size": 22,
+   "anchor": "start"
+  },
+  {
+   "type": "box",
+   "x": 560,
+   "y": 310,
+   "w": 332,
+   "h": 60,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 540,
+   "y": 350,
+   "text": [
+    "Gemini-2.0 Flash"
+   ],
+   "size": 22,
+   "anchor": "end"
+  },
+  {
+   "type": "text",
+   "x": 907,
+   "y": 350,
+   "text": [
+    "59.25"
+   ],
+   "size": 22,
+   "anchor": "start"
+  },
+  {
+   "type": "text",
+   "x": 560.0,
+   "y": 440,
+   "text": [
+    "0"
+   ],
+   "size": 18,
+   "muted": true
+  },
+  {
+   "type": "text",
+   "x": 840.0,
+   "y": 440,
+   "text": [
+    "50"
+   ],
+   "size": 18,
+   "muted": true
+  },
+  {
+   "type": "text",
+   "x": 1120.0,
+   "y": 440,
+   "text": [
+    "100"
+   ],
+   "size": 18,
+   "muted": true
+  },
+  {
+   "type": "arrow",
+   "from": [
+    560,
+    410
+   ],
+   "to": [
+    1140.0,
+    410
+   ]
+  }
+ ]
+}

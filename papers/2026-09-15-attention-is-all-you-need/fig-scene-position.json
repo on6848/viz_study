@@ -1,0 +1,271 @@
+{
+ "w": 1200,
+ "h": 480,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 560,
+   "h": 440,
+   "label": "A　語だけを渡す",
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 80,
+   "y": 100,
+   "w": 120,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 140.0,
+   "y": 135.35,
+   "text": [
+    "The"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "arrow",
+   "from": [
+    140,
+    210
+   ],
+   "to": [
+    300,
+    288
+   ]
+  },
+  {
+   "type": "box",
+   "x": 240,
+   "y": 100,
+   "w": 120,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 300.0,
+   "y": 135.35,
+   "text": [
+    "cat"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "arrow",
+   "from": [
+    300,
+    210
+   ],
+   "to": [
+    300,
+    288
+   ]
+  },
+  {
+   "type": "box",
+   "x": 400,
+   "y": 100,
+   "w": 120,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 460.0,
+   "y": 135.35,
+   "text": [
+    "sat"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "arrow",
+   "from": [
+    460,
+    210
+   ],
+   "to": [
+    300,
+    288
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "ai_brain",
+   "x": 300,
+   "y": 340,
+   "size": 80
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 420,
+   "y": 340,
+   "size": 48
+  },
+  {
+   "type": "text",
+   "x": 300,
+   "y": 425,
+   "text": [
+    "語の順番が分からない"
+   ],
+   "size": 22
+  },
+  {
+   "type": "box",
+   "x": 620,
+   "y": 20,
+   "w": 560,
+   "h": 440,
+   "label": "B　位置の値を足して渡す",
+   "highlight": true
+  },
+  {
+   "type": "box",
+   "x": 680,
+   "y": 100,
+   "w": 120,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 740.0,
+   "y": 135.35,
+   "text": [
+    "The"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "text",
+   "x": 740,
+   "y": 190,
+   "text": [
+    "＋1 番目"
+   ],
+   "size": 20
+  },
+  {
+   "type": "arrow",
+   "from": [
+    740,
+    210
+   ],
+   "to": [
+    900,
+    288
+   ]
+  },
+  {
+   "type": "box",
+   "x": 840,
+   "y": 100,
+   "w": 120,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 900.0,
+   "y": 135.35,
+   "text": [
+    "cat"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "text",
+   "x": 900,
+   "y": 190,
+   "text": [
+    "＋2 番目"
+   ],
+   "size": 20
+  },
+  {
+   "type": "arrow",
+   "from": [
+    900,
+    210
+   ],
+   "to": [
+    900,
+    288
+   ]
+  },
+  {
+   "type": "box",
+   "x": 1000,
+   "y": 100,
+   "w": 120,
+   "h": 56,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 1060.0,
+   "y": 135.35,
+   "text": [
+    "sat"
+   ],
+   "size": 21,
+   "weight": 500
+  },
+  {
+   "type": "text",
+   "x": 1060,
+   "y": 190,
+   "text": [
+    "＋3 番目"
+   ],
+   "size": 20
+  },
+  {
+   "type": "arrow",
+   "from": [
+    1060,
+    210
+   ],
+   "to": [
+    900,
+    288
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "ai_brain",
+   "x": 900,
+   "y": 340,
+   "size": 80
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 1020,
+   "y": 340,
+   "size": 48
+  },
+  {
+   "type": "text",
+   "x": 900,
+   "y": 425,
+   "text": [
+    "cat は 2 番目と分かる"
+   ],
+   "size": 22
+  }
+ ]
+}

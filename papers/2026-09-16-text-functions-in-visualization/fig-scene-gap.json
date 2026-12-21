@@ -1,0 +1,130 @@
+{
+ "w": 1200,
+ "h": 580,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 560,
+   "h": 540,
+   "label": "A　図形の使い方"
+  },
+  {
+   "type": "icon",
+   "icon": "ds_line_chart",
+   "x": 160,
+   "y": 180,
+   "size": 110,
+   "label": "色・形・位置"
+  },
+  {
+   "type": "icon",
+   "icon": "book",
+   "x": 430,
+   "y": 180,
+   "size": 110,
+   "label": "設計の指針"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    355,
+    180
+   ],
+   "to": [
+    235,
+    180
+   ],
+   "label": "従う"
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 130,
+   "y": 490,
+   "size": 54
+  },
+  {
+   "type": "text",
+   "x": 170,
+   "y": 483,
+   "text": [
+    "良し悪しを指針の",
+    "言葉で議論できる"
+   ],
+   "size": 22,
+   "anchor": "start"
+  },
+  {
+   "type": "box",
+   "x": 620,
+   "y": 20,
+   "w": 560,
+   "h": 540,
+   "label": "B　文字の使い方",
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "text_document",
+   "x": 760,
+   "y": 180,
+   "size": 110,
+   "label": "タイトル・注釈"
+  },
+  {
+   "type": "icon",
+   "icon": "people",
+   "x": 1030,
+   "y": 180,
+   "size": 110,
+   "label": "作る人"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    955,
+    180
+   ],
+   "to": [
+    835,
+    180
+   ],
+   "label": "経験と慣習",
+   "dashed": true
+  },
+  {
+   "type": "bubble",
+   "x": 880,
+   "y": 335,
+   "w": 270,
+   "text": [
+    "このタイトルは",
+    "何をしている？"
+   ],
+   "tail": [
+    985,
+    298
+   ]
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 670,
+   "y": 490,
+   "size": 54
+  },
+  {
+   "type": "text",
+   "x": 710,
+   "y": 483,
+   "text": [
+    "説明する共通の",
+    "言葉がない"
+   ],
+   "size": 22,
+   "anchor": "start"
+  }
+ ]
+}

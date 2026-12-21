@@ -1,0 +1,424 @@
+{
+ "w": 1200,
+ "h": 590,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 560,
+   "h": 520,
+   "label": "A　NTP",
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 80,
+   "y": 100,
+   "w": 54,
+   "h": 54,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 140,
+   "y": 100,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 200,
+   "y": 100,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 260,
+   "y": 100,
+   "w": 54,
+   "h": 54,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 80,
+   "y": 160,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 140,
+   "y": 160,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": true
+  },
+  {
+   "type": "box",
+   "x": 200,
+   "y": 160,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": true
+  },
+  {
+   "type": "box",
+   "x": 260,
+   "y": 160,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 80,
+   "y": 220,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 140,
+   "y": 220,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 200,
+   "y": 220,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 260,
+   "y": 220,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 80,
+   "y": 280,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 140,
+   "y": 280,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 200,
+   "y": 280,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 260,
+   "y": 280,
+   "w": 54,
+   "h": 54,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 350,
+   "y": 140,
+   "text": [
+    "交点の区画への",
+    "注意 ÷ 全区画の",
+    "平均の注意"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "type": "text",
+   "x": 350,
+   "y": 250,
+   "text": [
+    "1 未満"
+   ],
+   "size": 30,
+   "anchor": "start"
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 400,
+   "y": 315,
+   "size": 44
+  },
+  {
+   "type": "text",
+   "x": 80,
+   "y": 400,
+   "text": [
+    "線の交差の正答率（Qwen2.5-VL）"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "type": "text",
+   "x": 80,
+   "y": 450,
+   "text": [
+    "62.64 %"
+   ],
+   "size": 32,
+   "anchor": "start"
+  },
+  {
+   "type": "box",
+   "x": 620,
+   "y": 20,
+   "w": 560,
+   "h": 520,
+   "label": "B　NTP＋KLAL",
+   "highlight": true
+  },
+  {
+   "type": "box",
+   "x": 680,
+   "y": 100,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 740,
+   "y": 100,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 800,
+   "y": 100,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 860,
+   "y": 100,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 680,
+   "y": 160,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 740,
+   "y": 160,
+   "w": 54,
+   "h": 54,
+   "highlight": true,
+   "dashed": true
+  },
+  {
+   "type": "box",
+   "x": 800,
+   "y": 160,
+   "w": 54,
+   "h": 54,
+   "highlight": true,
+   "dashed": true
+  },
+  {
+   "type": "box",
+   "x": 860,
+   "y": 160,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 680,
+   "y": 220,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 740,
+   "y": 220,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 800,
+   "y": 220,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 860,
+   "y": 220,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 680,
+   "y": 280,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 740,
+   "y": 280,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 800,
+   "y": 280,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 860,
+   "y": 280,
+   "w": 54,
+   "h": 54,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 950,
+   "y": 140,
+   "text": [
+    "交点の区画への",
+    "注意 ÷ 全区画の",
+    "平均の注意"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "type": "text",
+   "x": 950,
+   "y": 250,
+   "text": [
+    "1 を超える"
+   ],
+   "size": 30,
+   "anchor": "start"
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 1000,
+   "y": 315,
+   "size": 44
+  },
+  {
+   "type": "text",
+   "x": 680,
+   "y": 400,
+   "text": [
+    "線の交差の正答率（Qwen2.5-VL）"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "type": "text",
+   "x": 680,
+   "y": 450,
+   "text": [
+    "70.23 %"
+   ],
+   "size": 32,
+   "anchor": "start"
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 570,
+   "text": [
+    "破線の区画：交点の区画　濃い区画：注意が向いた区画"
+   ],
+   "size": 20,
+   "muted": true
+  }
+ ]
+}

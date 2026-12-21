@@ -1,0 +1,138 @@
+{
+ "w": 1200,
+ "h": 570,
+ "items": [
+  {
+   "type": "box",
+   "x": 10,
+   "y": 20,
+   "w": 224,
+   "h": 530,
+   "label": "示す"
+  },
+  {
+   "type": "icon",
+   "icon": "rs_legend",
+   "x": 122,
+   "y": 125,
+   "size": 70,
+   "label": "対応関係"
+  },
+  {
+   "type": "icon",
+   "icon": "map_pin",
+   "x": 122,
+   "y": 275,
+   "size": 70,
+   "label": "値"
+  },
+  {
+   "type": "box",
+   "x": 248,
+   "y": 20,
+   "w": 224,
+   "h": 530,
+   "label": "提示する"
+  },
+  {
+   "type": "icon",
+   "icon": "document",
+   "x": 360,
+   "y": 125,
+   "size": 70,
+   "label": "出典など"
+  },
+  {
+   "type": "icon",
+   "icon": "internet_globe",
+   "x": 360,
+   "y": 275,
+   "size": 70,
+   "label": "背景"
+  },
+  {
+   "type": "icon",
+   "icon": "chat",
+   "x": 360,
+   "y": 425,
+   "size": 70,
+   "label": "感情・評価"
+  },
+  {
+   "type": "box",
+   "x": 486,
+   "y": 20,
+   "w": 224,
+   "h": 530,
+   "label": "代わる",
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "rs_annotation",
+   "x": 598,
+   "y": 125,
+   "size": 70,
+   "label": "軸・凡例"
+  },
+  {
+   "type": "text",
+   "x": 598,
+   "y": 280,
+   "text": [
+    "従来の分類に",
+    "ほぼない役割"
+   ],
+   "size": 20,
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 724,
+   "y": 20,
+   "w": 224,
+   "h": 530,
+   "label": "比べる"
+  },
+  {
+   "type": "icon",
+   "icon": "book",
+   "x": 836,
+   "y": 125,
+   "size": 70,
+   "label": "対応の言い換え"
+  },
+  {
+   "type": "icon",
+   "icon": "scale",
+   "x": 836,
+   "y": 275,
+   "size": 70,
+   "label": "値どうし"
+  },
+  {
+   "type": "box",
+   "x": 962,
+   "y": 20,
+   "w": 224,
+   "h": 530,
+   "label": "まとめる"
+  },
+  {
+   "type": "icon",
+   "icon": "ds_mean",
+   "x": 1074,
+   "y": 125,
+   "size": 70,
+   "label": "値（平均など）"
+  },
+  {
+   "type": "icon",
+   "icon": "ds_summary_stats",
+   "x": 1074,
+   "y": 275,
+   "size": 70,
+   "label": "図の要点"
+  }
+ ]
+}

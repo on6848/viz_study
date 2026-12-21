@@ -1,0 +1,282 @@
+{
+ "w": 1200,
+ "h": 560,
+ "items": [
+  {
+   "type": "icon",
+   "icon": "rs_line_cross",
+   "x": 110,
+   "y": 200,
+   "size": 90,
+   "label": "画像",
+   "sub": "2 本の線"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    165,
+    200
+   ],
+   "to": [
+    250,
+    200
+   ]
+  },
+  {
+   "type": "box",
+   "x": 270,
+   "y": 110,
+   "w": 56,
+   "h": 56,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 332,
+   "y": 110,
+   "w": 56,
+   "h": 56,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 394,
+   "y": 110,
+   "w": 56,
+   "h": 56,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 456,
+   "y": 110,
+   "w": 56,
+   "h": 56,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 270,
+   "y": 172,
+   "w": 56,
+   "h": 56,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 332,
+   "y": 172,
+   "w": 56,
+   "h": 56,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 394,
+   "y": 172,
+   "w": 56,
+   "h": 56,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 456,
+   "y": 172,
+   "w": 56,
+   "h": 56,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 270,
+   "y": 234,
+   "w": 56,
+   "h": 56,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 332,
+   "y": 234,
+   "w": 56,
+   "h": 56,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 394,
+   "y": 234,
+   "w": 56,
+   "h": 56,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 456,
+   "y": 234,
+   "w": 56,
+   "h": 56,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 270,
+   "y": 296,
+   "w": 56,
+   "h": 56,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 332,
+   "y": 296,
+   "w": 56,
+   "h": 56,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 394,
+   "y": 296,
+   "w": 56,
+   "h": 56,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 456,
+   "y": 296,
+   "w": 56,
+   "h": 56,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 392,
+   "y": 398,
+   "text": [
+    "区画（パッチ）ごとに",
+    "視覚トークンにする"
+   ],
+   "size": 20,
+   "muted": true
+  },
+  {
+   "type": "arrow",
+   "from": [
+    528,
+    200
+   ],
+   "to": [
+    640,
+    200
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm",
+   "x": 730,
+   "y": 200,
+   "size": 110,
+   "label": "言語モデル",
+   "sub": "質問の文と一緒に読む"
+  },
+  {
+   "type": "bubble",
+   "x": 600,
+   "y": 20,
+   "w": 260,
+   "text": [
+    "質問「線は何回交わるか」"
+   ],
+   "tail": [
+    700,
+    130
+   ]
+  },
+  {
+   "type": "arrow",
+   "from": [
+    810,
+    200
+   ],
+   "to": [
+    930,
+    200
+   ]
+  },
+  {
+   "type": "bubble",
+   "x": 940,
+   "y": 160,
+   "w": 200,
+   "text": [
+    "答えの単語"
+   ],
+   "tail": [
+    940,
+    200
+   ]
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     1040,
+     230
+    ],
+    [
+     1040,
+     470
+    ],
+    [
+     400,
+     470
+    ],
+    [
+     400,
+     433
+    ]
+   ],
+   "label": "注意：どの区画をどれだけ見るか"
+  },
+  {
+   "type": "text",
+   "x": 1020,
+   "y": 330,
+   "text": [
+    "見る重みの",
+    "合計は 1"
+   ],
+   "size": 20,
+   "anchor": "end",
+   "muted": true
+  },
+  {
+   "type": "text",
+   "x": 250,
+   "y": 85,
+   "text": [
+    "注意の地図　濃い区画＝強く見た区画"
+   ],
+   "size": 20,
+   "anchor": "start"
+  }
+ ]
+}
