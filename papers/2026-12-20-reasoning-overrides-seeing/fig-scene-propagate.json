@@ -1,0 +1,270 @@
+{
+ "w": 1200,
+ "h": 540,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 1160,
+   "h": 240,
+   "label": "観察を誤った文章",
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "eye",
+   "x": 200,
+   "y": 150,
+   "size": 80,
+   "label": "観察"
+  },
+  {
+   "type": "icon",
+   "icon": "list_view",
+   "x": 380,
+   "y": 150,
+   "size": 80,
+   "label": "候補"
+  },
+  {
+   "type": "icon",
+   "icon": "relationship",
+   "x": 560,
+   "y": 150,
+   "size": 80,
+   "label": "関係"
+  },
+  {
+   "type": "icon",
+   "icon": "target",
+   "x": 740,
+   "y": 150,
+   "size": 80,
+   "label": "答え"
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 245,
+   "y": 105,
+   "size": 38
+  },
+  {
+   "type": "arrow",
+   "from": [
+    252,
+    150
+   ],
+   "to": [
+    328,
+    150
+   ]
+  },
+  {
+   "type": "arrow",
+   "from": [
+    432,
+    150
+   ],
+   "to": [
+    508,
+    150
+   ]
+  },
+  {
+   "type": "arrow",
+   "from": [
+    612,
+    150
+   ],
+   "to": [
+    688,
+    150
+   ]
+  },
+  {
+   "type": "text",
+   "x": 470,
+   "y": 92,
+   "text": [
+    "誤りが後の段階に一貫して伝わる"
+   ],
+   "size": 20,
+   "muted": true
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 930,
+   "y": 150,
+   "size": 80,
+   "label": "判定役"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    792,
+    150
+   ],
+   "to": [
+    878,
+    150
+   ]
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 1075,
+   "y": 140,
+   "size": 50
+  },
+  {
+   "type": "text",
+   "x": 1075,
+   "y": 205,
+   "text": [
+    "前の段階と食い違わず",
+    "見抜けない"
+   ],
+   "size": 20
+  },
+  {
+   "type": "box",
+   "x": 20,
+   "y": 280,
+   "w": 1160,
+   "h": 240,
+   "label": "最終の判断だけを誤った文章"
+  },
+  {
+   "type": "icon",
+   "icon": "eye",
+   "x": 200,
+   "y": 410,
+   "size": 80,
+   "label": "観察"
+  },
+  {
+   "type": "icon",
+   "icon": "list_view",
+   "x": 380,
+   "y": 410,
+   "size": 80,
+   "label": "候補"
+  },
+  {
+   "type": "icon",
+   "icon": "relationship",
+   "x": 560,
+   "y": 410,
+   "size": 80,
+   "label": "関係"
+  },
+  {
+   "type": "icon",
+   "icon": "target",
+   "x": 740,
+   "y": 410,
+   "size": 80,
+   "label": "答え"
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 245,
+   "y": 365,
+   "size": 38
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 425,
+   "y": 365,
+   "size": 38
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 605,
+   "y": 365,
+   "size": 38
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 785,
+   "y": 365,
+   "size": 38
+  },
+  {
+   "type": "arrow",
+   "from": [
+    252,
+    410
+   ],
+   "to": [
+    328,
+    410
+   ]
+  },
+  {
+   "type": "arrow",
+   "from": [
+    432,
+    410
+   ],
+   "to": [
+    508,
+    410
+   ]
+  },
+  {
+   "type": "arrow",
+   "from": [
+    612,
+    410
+   ],
+   "to": [
+    688,
+    410
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 930,
+   "y": 410,
+   "size": 80,
+   "label": "判定役"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    792,
+    410
+   ],
+   "to": [
+    878,
+    410
+   ]
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 1075,
+   "y": 400,
+   "size": 50
+  },
+  {
+   "type": "text",
+   "x": 1075,
+   "y": 465,
+   "text": [
+    "前の段階と食い違う",
+    "ため見抜ける"
+   ],
+   "size": 20
+  }
+ ]
+}

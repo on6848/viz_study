@@ -1,0 +1,19 @@
+{"w": 1200, "h": 600, "items": [
+ {"type": "box", "x": 20, "y": 20, "w": 560, "h": 560, "label": "A　解答だけを渡す"},
+ {"type": "icon", "icon": "image", "x": 140, "y": 190, "size": 90, "label": "画像", "sub": "立方体は 3 個"},
+ {"type": "bubble", "x": 60, "y": 360, "w": 200, "text": ["解答「4 個」"], "tail": [370, 240]},
+ {"type": "icon", "icon": "rs_vlm_judge", "x": 430, "y": 190, "size": 100, "label": "判定役の AI"},
+ {"type": "arrow", "from": [205, 190], "to": [355, 190], "label": "見比べる"},
+ {"type": "mark", "kind": "ok", "x": 340, "y": 470, "size": 54},
+ {"type": "text", "x": 375, "y": 462, "text": ["3 個と 4 個が", "合わず、却下する"], "size": 22, "anchor": "start"},
+ {"type": "text", "x": 300, "y": 555, "text": ["誤答を却下した割合　45.9 %"], "size": 24},
+
+ {"type": "box", "x": 620, "y": 20, "w": 560, "h": 560, "label": "B　誤った推論の文章も渡す", "highlight": true},
+ {"type": "icon", "icon": "image", "x": 740, "y": 190, "size": 90, "label": "画像", "sub": "立方体は 3 個"},
+ {"type": "bubble", "x": 650, "y": 330, "w": 300, "text": ["推論「円柱の右に", "立方体が 4 個ある」", "解答「4 個」"], "tail": [970, 245]},
+ {"type": "icon", "icon": "rs_vlm_judge", "x": 1030, "y": 190, "size": 100, "label": "判定役の AI"},
+ {"type": "arrow", "from": [805, 190], "to": [955, 190], "dashed": true},
+ {"type": "mark", "kind": "ng", "x": 985, "y": 400, "size": 54},
+ {"type": "text", "x": 1030, "y": 470, "text": ["文章に合わせて", "受け入れる"], "size": 22},
+ {"type": "text", "x": 900, "y": 555, "text": ["誤答を却下した割合　18.4 %"], "size": 24}
+]}

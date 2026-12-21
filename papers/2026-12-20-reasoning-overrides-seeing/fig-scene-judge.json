@@ -1,0 +1,10 @@
+{"w": 1200, "h": 400, "items": [
+ {"type": "icon", "icon": "image", "x": 150, "y": 140, "size": 110, "label": "画像と質問", "sub": "立方体はいくつ？"},
+ {"type": "icon", "icon": "rs_vlm", "x": 520, "y": 140, "size": 110, "label": "解答する AI", "sub": "推論の文章と解答を書く"},
+ {"type": "icon", "icon": "rs_vlm_judge", "x": 900, "y": 140, "size": 110, "highlight": true, "label": "判定役の AI", "sub": "解答が正しいかを判定"},
+ {"type": "arrow", "from": [225, 140], "to": [440, 140], "label": "質問する"},
+ {"type": "arrow", "from": [595, 140], "to": [820, 140], "label": "推論＋解答"},
+ {"type": "arrow", "points": [[150, 320], [150, 360], [900, 360], [900, 325]], "label": "同じ画像も渡す"},
+ {"type": "arrow", "from": [975, 140], "to": [1080, 140]},
+ {"type": "text", "x": 1130, "y": 135, "text": ["Yes", "No"], "size": 26}
+]}
