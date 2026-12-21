@@ -21,6 +21,26 @@
 
 ## 使った技術
 
+```mermaid
+flowchart LR
+  subgraph pc["手元の PC"]
+    timer["systemd のタイマー<br>毎日 1 回"] --> daily["daily.py<br>Python"]
+    daily -- "論文を渡す" --> cc["Claude Code<br>claude -p"]
+    cc -- "図説の生成" --> fig["scene.py・inline_figs.py<br>Python"]
+    cc -- "有料の論文" --> lock["lock.py<br>AES-256-GCM で暗号化"]
+  end
+  subgraph gh["GitHub Pages"]
+    site["記事の HTML・CSS"]
+  end
+  subgraph br["ブラウザ（JavaScript）"]
+    demo["可視化デモ<br>SVG"]
+    katex["数式<br>KaTeX"]
+    dec["パスワードで復号<br>Web Crypto API"]
+  end
+  daily -- "検査に合格したら push" --> site
+  site --> demo & katex & dec
+```
+
 | 技術 | 使い道 |
 |---|---|
 | HTML・CSS・JavaScript | 静的サイト、読み方とテーマの切り替え、SVG で描く可視化デモ（ライブラリなし） |
