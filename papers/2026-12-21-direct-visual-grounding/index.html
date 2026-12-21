@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direct Visual Grounding by Directing Attention of Visual Tokens — viz_study</title>
+<meta name="description" content="画像を読む AI が答えを書くとき、画像のどの区画に注意を向けるべきかを正解の地図で直接教える損失関数 KLAL を提案した論文。線の交差・線の追跡・位置の指示で正答率が上がった。">
+<link rel="stylesheet" href="../../assets/css/style.css?v=20261220e">
+<style>
+  .dg-controls { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 8px; align-items: flex-end; }
+  .dg-ctrl-label { display: block; font-size: 0.74rem; color: var(--text-muted); margin-bottom: 4px; }
+  .dg-tabs { display: flex; gap: 5px; flex-wrap: wrap; }
+  .dg-tab {
+    background: var(--surface-page); border: 1px solid var(--border); border-radius: 999px;
+    font-size: 0.76rem; padding: 4px 10px; cursor: pointer; color: var(--text-secondary);
+  }
+  .dg-tab[aria-pressed="true"] { background: var(--series-1); border-color: var(--series-1); color: #fff; }
+  .dg-head {
+    display: inline-block; margin: 6px 0 4px; padding: 6px 12px; border-radius: 8px; font-size: 0.86rem; font-weight: 600;
+    color: var(--text-primary); background: color-mix(in srgb, var(--series-1) 12%, var(--surface-1));
+  }
+  .dg-svg { width: 100%; height: auto; display: block; }
+  .dg-svg:focus { outline: 2px solid var(--series-1); outline-offset: 2px; }
+  .dg-legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.78rem; color: var(--text-secondary); margin: 4px 0 8px; }
+  .dg-sw { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
+  .dg-note { font-size: 0.84rem; color: var(--text-secondary); margin: 4px 0; }
+  .demo-panel details { margin-top: 6px; font-size: 0.85rem; }
+  .demo-panel td.num, .demo-panel th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .demo-panel h3 { margin-top: 4px; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand"><a href="../../" style="color:inherit">viz<span>_</span>study</a></div>
+    <nav>
+      <a class="back-link" href="../../">← 一覧に戻る</a>
+      <button class="theme-toggle" data-theme-toggle type="button"></button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Direct Visual Grounding by Directing Attention of Visual Tokens</h1>
+  <div class="meta">
+    Parsa Esmaeilkhani, Longin Jan Latecki（2025） ・
+    <a href="https://arxiv.org/abs/2511.12738" target="_blank" rel="noopener">arXiv:2511.12738</a>
+  </div>
+  <div>
+    <span class="tag">Vision-Language Models</span>
+    <span class="tag">Attention</span>
+    <span class="tag">Visual Grounding</span>
+  </div>
+
+  <div data-for="beginner">
+  <p class="lead">画像を読む AI は、答えを書くときに画像の大事な箇所をあまり見ていないことがある。この記事では、答えを書くときに画像のどこを見るべきかを「注意の正解の地図」で AI に直接教え、線の交差を数える問題などの正答率を上げた研究を紹介する。</p>
+  <div class="points">
+    <h4>この記事でわかること</h4>
+    <ul>
+      <li>画像を読む AI が、画像のどこを見て答えているかを表す「注意」の仕組み</li>
+      <li>注意の正解の地図を既存の注釈から作り、学習に使う方法</li>
+      <li>注意を直接教えたときの正答率と注意の地図の変化</li>
+    </ul>
+  </div>
+
+  <h2>画像を読む AI と注意</h2>
+  <p>画像と文章の両方を扱う AI を、VLM（Vision-Language Model：画像と言語を扱うモデル）と呼ぶ。VLM は、画像を小さな正方形の区画（パッチ）に分け、区画ごとに数値の列に変換する。この数値の列を「視覚トークン」と呼ぶ。視覚トークンは、質問の文章を単語ごとに変換した言語のトークンと一緒に、言語モデルに入力される。図1は、この処理の流れを示す。</p>
+  <figure class="zusetsu">
+    <svg data-fig="fig-flow.svg" aria-label="画像を区画ごとに数値の列に変換し、視覚トークンとして質問の文と一緒に言語モデルに入れ、答えを出す流れ" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2034 351" role="img"><rect x="40" y="40" width="300" height="257.9" rx="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(148.0 78.8) scale(0.840)"><rect x="10" y="18" width="80" height="64" rx="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="33" cy="39" r="8" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M10 74 L37 50 L54 64 L67 53 L90 72" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><text x="190.0" y="205" text-anchor="middle" font-family="inherit" font-weight="700" font-size="30" fill="var(--text-primary)">画像</text><text x="190.0" y="254" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">例：赤と青の線の図</text><path d="M354 168.95 H432" fill="none" stroke="var(--text-secondary)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M444 168.95 l-18 -10 v20 Z" fill="var(--text-primary)"/><rect x="450" y="40" width="300" height="257.9" rx="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(558.0 64.0) scale(0.840)"><rect x="14" y="14" width="32" height="32" rx="4" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="54" y="14" width="32" height="32" rx="4" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="14" y="54" width="32" height="32" rx="4" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="54" y="54" width="32" height="32" rx="4" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><text x="600.0" y="190" text-anchor="middle" font-family="inherit" font-weight="700" font-size="30" fill="var(--text-primary)">画像の符号化</text><text x="600.0" y="239" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">小さな区画ごとに数値の</text><text x="600.0" y="269" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">列へ</text><path d="M764 168.95 H842" fill="none" stroke="var(--text-secondary)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M854 168.95 l-18 -10 v20 Z" fill="var(--text-primary)"/><rect x="860" y="40" width="300" height="257.9" rx="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(968.0 64.0) scale(0.840)"><path d="M30 68 V12 M24 20 L30 12 L36 20 M30 68 H90 M82 62 L90 68 L82 74 M30 68 L12 86" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M30 68 L73 30" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="46" cy="32" r="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="62" cy="58" r="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="80" cy="50" r="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="50" cy="80" r="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="79" cy="25" r="8" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><text x="1010.0" y="190" text-anchor="middle" font-family="inherit" font-weight="700" font-size="30" fill="var(--text-primary)">視覚トークン</text><text x="1010.0" y="239" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">言語のトークンと同じ</text><text x="1010.0" y="269" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">形に変換</text><path d="M1174 168.95 H1252" fill="none" stroke="var(--text-secondary)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M1264 168.95 l-18 -10 v20 Z" fill="var(--text-primary)"/><rect x="1270" y="40" width="300" height="257.9" rx="6" fill="color-mix(in srgb, var(--series-1) 14%, var(--surface-1))" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(1378.0 64.0) scale(0.840)"><path d="M26 50 L74 14 M26 50 L74 86" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M26 50 L74 34.0 V42.0 Z" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M26 50 L74 52.0 V72.0 Z" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="18" cy="50" r="10" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="80" cy="14" r="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="80" cy="38" r="7" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="80" cy="62" r="10" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="80" cy="86" r="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><text x="1420.0" y="190" text-anchor="middle" font-family="inherit" font-weight="700" font-size="30" fill="var(--text-primary)">言語モデル</text><text x="1420.0" y="239" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">視覚トークンと質問の</text><text x="1420.0" y="269" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">文を混ぜて処理</text><path d="M1584 168.95 H1662" fill="none" stroke="var(--text-secondary)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M1674 168.95 l-18 -10 v20 Z" fill="var(--text-primary)"/><rect x="1680" y="40" width="300" height="257.9" rx="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(1788.0 78.8) scale(0.840)"><path d="M10 16 H90 V66 H46 L27 84 V66 H10 Z" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="33" cy="41" r="4" fill="var(--text-primary)" stroke="none"/><circle cx="50" cy="41" r="4" fill="var(--text-primary)" stroke="none"/><circle cx="67" cy="41" r="4" fill="var(--text-primary)" stroke="none"/></g><text x="1830.0" y="205" text-anchor="middle" font-family="inherit" font-weight="700" font-size="30" fill="var(--text-primary)">答え</text><text x="1830.0" y="254" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">例：交点は3個</text></svg>
+    <figcaption>図1　VLM が画像から答えを出すまでの流れ</figcaption>
+  </figure>
+  <p>言語モデルは、答えの単語を 1 つずつ書く。単語を 1 つ書くたびに、入力された全てのトークンのうちどれをどの程度参照するかを、合計が 1 になる重みで決める。この重みを「注意（attention）」と呼ぶ。視覚トークンへの注意を画像の区画の上に色の濃さで描くと、AI が画像のどこを見て答えたかを地図のように確かめられる。</p>
+  <p class="term"><strong>注意の地図</strong>：答えの単語から各区画の視覚トークンへの注意の重みを、画像の上に色の濃さで描いた図。濃い区画ほど、答えを書くときに強く参照された区画である。</p>
+
+  <h2>答えを書くときに画像を見ていない課題</h2>
+  <p>現在、VLM が答えを書くときに、答えに関係する区画へ注意をほとんど向けていないという課題がある。著者らが「青と赤の線は何回交わるか」という問題で調べたところ、調整前の VLM でも、答えの文字列のみで追加の学習をした VLM でも、交点を含む区画への注意の平均は、全ての区画への注意の平均より小さかった。</p>
+  <p>原因は、VLM の通常の学習方法にあると著者らは考えている。通常の学習では、次に来る単語を当てる問題（NTP：next-token prediction）のみを解かせる。この学習は正しい答えの文字列を教えるが、答えを書くときに画像のどこを見るべきかは教えない。そのため、言語モデルは視覚トークンの役割を区別できず、画像を見ずに言葉の傾向から答える場合がある。</p>
+  <p>この課題は、人には簡単な問題でも生じる。著者らが作った「2 つの点が線でつながっているか」を「はい」か「いいえ」で答える問題では、偶然に当たる正答率が 50% であるのに対し、市販の VLM の GPT-4o の正答率は 55.34%、Gemini-2.0 Flash は 59.25% にとどまった。</p>
+
+  <h2>注意の正解の地図で直接教える仕組み</h2>
+  <p>著者らは、答えを書くときの注意が向かうべき区画を示した「注意の正解の地図」を用意し、モデルの注意の地図がこの地図に近づくように学習させた。正解の地図は、新たに人手で注釈を付けずに、データにすでにある情報から自動で作る。図2は、正解の地図を作って学習に使うまでの流れを示す。</p>
+  <figure class="zusetsu">
+    <svg data-fig="fig-target.svg" aria-label="既存の注釈から対象の区画に印を付け、周りをぼかし、合計を1にそろえて正解の地図を作り、モデルの注意とKLダイバージェンスで比べる流れ" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2034 392" role="img"><rect x="40" y="40" width="300" height="298.4" rx="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(148.0 99.1) scale(0.840)"><path d="M22 10 H90 V50 H63 L56 64 L49 50 H22 Z" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M32 24 H80 M32 37 H64" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M14 78 L92 78" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="14" cy="78" r="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="56" cy="78" r="7" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><text x="190.0" y="226" text-anchor="middle" font-family="inherit" font-weight="700" font-size="30" fill="var(--text-primary)">既存の注釈</text><text x="190.0" y="274" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">交点・点・囲み枠など</text><path d="M354 189.2 H432" fill="none" stroke="var(--text-secondary)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M444 189.2 l-18 -10 v20 Z" fill="var(--text-primary)"/><rect x="450" y="40" width="300" height="298.4" rx="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(558.0 99.1) scale(0.840)"><rect x="14" y="14" width="32" height="32" rx="4" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="54" y="14" width="32" height="32" rx="4" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="14" y="54" width="32" height="32" rx="4" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="54" y="54" width="32" height="32" rx="4" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><text x="600.0" y="226" text-anchor="middle" font-family="inherit" font-weight="700" font-size="30" fill="var(--text-primary)">対象の区画に印</text><text x="600.0" y="274" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">該当する区画を1、他を0</text><path d="M764 189.2 H842" fill="none" stroke="var(--text-secondary)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M854 189.2 l-18 -10 v20 Z" fill="var(--text-primary)"/><rect x="860" y="40" width="300" height="298.4" rx="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(968.0 84.2) scale(0.840)"><path d="M8 50 L12 36 L16 62 L20 40 L24 66 L28 34 L32 58 L36 44 L40 50" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="42" y="14" width="16" height="72" rx="3" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M42 32 H58 M42 50 H58 M42 68 H58" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M60 50 Q68 26 76 50 T92 50" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><text x="1010.0" y="211" text-anchor="middle" font-family="inherit" font-weight="700" font-size="30" fill="var(--text-primary)">ぼかす</text><text x="1010.0" y="259" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">周りの区画にも少し値を</text><text x="1010.0" y="289" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">配る</text><path d="M1174 189.2 H1252" fill="none" stroke="var(--text-secondary)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M1264 189.2 l-18 -10 v20 Z" fill="var(--text-primary)"/><rect x="1270" y="40" width="300" height="298.4" rx="6" fill="color-mix(in srgb, var(--series-1) 14%, var(--surface-1))" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(1378.0 78.8) scale(0.840)"><rect x="14" y="14" width="18" height="18" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="32" y="14" width="18" height="18" fill="color-mix(in srgb, var(--series-1) 14%, var(--surface-1))" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="50" y="14" width="18" height="18" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="68" y="14" width="18" height="18" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="14" y="32" width="18" height="18" fill="color-mix(in srgb, var(--series-1) 14%, var(--surface-1))" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="32" y="32" width="18" height="18" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="50" y="32" width="18" height="18" fill="color-mix(in srgb, var(--series-1) 14%, var(--surface-1))" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="68" y="32" width="18" height="18" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="14" y="50" width="18" height="18" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="32" y="50" width="18" height="18" fill="color-mix(in srgb, var(--series-1) 14%, var(--surface-1))" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="50" y="50" width="18" height="18" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="68" y="50" width="18" height="18" fill="color-mix(in srgb, var(--series-1) 14%, var(--surface-1))" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="14" y="68" width="18" height="18" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="32" y="68" width="18" height="18" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="50" y="68" width="18" height="18" fill="color-mix(in srgb, var(--series-1) 14%, var(--surface-1))" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="68" y="68" width="18" height="18" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><text x="1420.0" y="205" text-anchor="middle" font-family="inherit" font-weight="700" font-size="30" fill="var(--text-primary)">合計を</text><text x="1420.0" y="246" text-anchor="middle" font-family="inherit" font-weight="700" font-size="30" fill="var(--text-primary)">1にそろえる</text><text x="1420.0" y="294" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">注意の正解の地図</text><path d="M1584 189.2 H1662" fill="none" stroke="var(--text-secondary)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M1674 189.2 l-18 -10 v20 Z" fill="var(--text-primary)"/><rect x="1680" y="40" width="300" height="298.4" rx="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="2.4"/><g transform="translate(1788.0 64.0) scale(0.840)"><path d="M14 10 V86 H90" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><rect x="16" y="46" width="76" height="9" rx="4.5" transform="rotate(-34 54 50)" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M30 80 V66 M46 34 V55 M62 64 V45 M78 18 V34" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="30" cy="80" r="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="46" cy="34" r="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="62" cy="64" r="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="78" cy="18" r="6" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><text x="1830.0" y="190" text-anchor="middle" font-family="inherit" font-weight="700" font-size="30" fill="var(--text-primary)">モデルの注意と</text><text x="1830.0" y="231" text-anchor="middle" font-family="inherit" font-weight="700" font-size="30" fill="var(--text-primary)">比べる</text><text x="1830.0" y="280" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">KLダイバージェンスで</text><text x="1830.0" y="309" text-anchor="middle" font-family="inherit" font-weight="500" font-size="22" fill="var(--text-secondary)">差を測る</text></svg>
+    <figcaption>図2　注意の正解の地図を作り、学習に使う流れ</figcaption>
+  </figure>
+  <p>対象の区画は、問題の種類ごとに以下のように決める。</p>
+  <ul>
+    <li>線の交差を数える問題：交点を含む区画</li>
+    <li>2 点がつながっているかを答える問題：2 点を結ぶ線が通る区画</li>
+    <li>物の位置を指す問題：物の中心に付けられた点を含む区画</li>
+    <li>言葉で示された物を探す問題：物を囲む枠の中心線が通る区画</li>
+  </ul>
+  <p>モデルの注意と正解の地図の違いは、KL ダイバージェンスで測る。</p>
+  <p class="term"><strong>KL ダイバージェンス</strong>：2 つの確率分布の違いを 1 つの数で表す量。2 つの分布が一致するとき 0 になり、違いが大きいほど大きくなる。</p>
+  <p>著者らは、この違いを損失（学習で小さくする量）として、通常の次の単語を当てる損失に足した。この損失を KLAL（KL Attention Loss）と呼ぶ。図3は、通常の学習と KLAL を加えた学習を比べた図である。</p>
+  <figure class="zusetsu">
+    <svg data-fig="fig-compare.svg" aria-label="次の語の予測のみの学習は画像のどこを見るかを指示しない。KLALを加えると、答えを書くときに見る区画を直接指示し、交点の区画への注意が平均を上回り、4つの課題で正答率が上がる" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1394 484" role="img"><rect x="40" y="40" width="620" height="390.40000000000003" rx="10" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="2.4"/><path d="M40 124 H660" stroke="var(--text-secondary)" stroke-width="2.4"/><path d="M41.2 122.8 V50 a8.8 8.8 0 0 1 8.8 -8.8 H650 a8.8 8.8 0 0 1 8.8 8.8 V122.8 Z" fill="var(--surface-page)"/><g transform="translate(56.0 52.0) scale(0.600)"><path d="M10 16 H90 V66 H46 L27 84 V66 H10 Z" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="33" cy="41" r="4" fill="var(--text-primary)" stroke="none"/><circle cx="50" cy="41" r="4" fill="var(--text-primary)" stroke="none"/><circle cx="67" cy="41" r="4" fill="var(--text-primary)" stroke="none"/></g><text x="380.0" y="92" text-anchor="middle" font-family="inherit" font-weight="700" font-size="28" fill="var(--text-primary)">次の語の予測のみ（NTP）</text><rect x="70" y="153" width="13" height="13" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="98" y="166" text-anchor="start" font-family="inherit" font-weight="500" font-size="24" fill="var(--text-primary)">正解の答えの文字列のみで学習する</text><rect x="70" y="203" width="13" height="13" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="98" y="216" text-anchor="start" font-family="inherit" font-weight="500" font-size="24" fill="var(--text-primary)">画像のどこを見るかは指示しない</text><rect x="70" y="254" width="13" height="13" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="98" y="267" text-anchor="start" font-family="inherit" font-weight="500" font-size="24" fill="var(--text-primary)">答えを書くとき、交点の区画への注意が全体の</text><text x="98" y="299" text-anchor="start" font-family="inherit" font-weight="500" font-size="24" fill="var(--text-primary)">平均より小さいまま</text><rect x="70" y="336" width="13" height="13" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="98" y="350" text-anchor="start" font-family="inherit" font-weight="500" font-size="24" fill="var(--text-primary)">言語の傾向に頼った答えが残る</text><rect x="720" y="40" width="620" height="390.40000000000003" rx="10" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="2.4"/><path d="M720 124 H1340" stroke="var(--text-secondary)" stroke-width="2.4"/><path d="M721.2 122.8 V50 a8.8 8.8 0 0 1 8.8 -8.8 H1330 a8.8 8.8 0 0 1 8.8 8.8 V122.8 Z" fill="color-mix(in srgb, var(--series-1) 14%, var(--surface-1))"/><g transform="translate(736.0 52.0) scale(0.600)"><circle cx="50" cy="50" r="38" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="50" cy="50" r="26" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="50" cy="50" r="13" fill="var(--surface-1)" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="50" cy="50" r="4" fill="var(--text-primary)" stroke="none"/></g><text x="1060.0" y="92" text-anchor="middle" font-family="inherit" font-weight="700" font-size="28" fill="var(--text-primary)">NTP＋注意の損失（KLAL）</text><rect x="750" y="153" width="13" height="13" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="778" y="166" text-anchor="start" font-family="inherit" font-weight="500" font-size="24" fill="var(--text-primary)">答えの文字列に加えて、注意の正解の地図でも</text><text x="778" y="198" text-anchor="start" font-family="inherit" font-weight="500" font-size="24" fill="var(--text-primary)">学習する</text><rect x="750" y="236" width="13" height="13" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="778" y="249" text-anchor="start" font-family="inherit" font-weight="500" font-size="24" fill="var(--text-primary)">答えを書くとき、画像のどこを見るかを</text><text x="778" y="281" text-anchor="start" font-family="inherit" font-weight="500" font-size="24" fill="var(--text-primary)">直接指示する</text><rect x="750" y="318" width="13" height="13" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="778" y="332" text-anchor="start" font-family="inherit" font-weight="500" font-size="24" fill="var(--text-primary)">交点の区画への注意が全体の平均を上回る</text><rect x="750" y="369" width="13" height="13" fill="var(--series-1)" stroke="var(--text-secondary)" stroke-width="1.6"/><text x="778" y="382" text-anchor="start" font-family="inherit" font-weight="500" font-size="24" fill="var(--text-primary)">4つの課題の全てで正答率が上がる</text></svg>
+    <figcaption>図3　通常の学習（NTP）と、注意の損失を加えた学習（NTP＋KLAL）の比較</figcaption>
+  </figure>
+  <p>図3の右の列が示すとおり、KLAL はモデルの構造を変えず、物の位置を出力する部品も追加しない。そのため、既存の VLM の追加学習にそのまま組み込める。</p>
+  </div>
+
+  <div data-for="expert">
+  <h2>一言でいうと</h2>
+  <p>
+    VLM の言語モデル部で、答えのトークンから視覚トークンへの注意の分布を、タスクの幾何や既存の注釈（点・バウンディングボックス）から自動で作った正解の注意マップに
+    KL ダイバージェンスで近づける補助損失 <strong>KLAL</strong> を提案し、NTP 損失に加えて追加学習すると、線の交差・線の追跡・位置の指示・RefCOCO で正答率が上がることを示した論文である。
+  </p>
+
+  <h2>解きたかった問題</h2>
+  <p>
+    VLM の言語モデル部では、視覚トークンと言語トークンが同じ注意層で区別なく混ぜられる。著者らは、答えのトークンが視覚トークンに向ける注意が小さく、
+    特に質問に関係する視覚トークンへの注意が最終層付近でほとんどないことを問題とし、これを「視覚トークンへの注意の問題」と呼んだ。
+    根拠として、空の画像に対して説明を生成する幻覚や、視覚トークンの半分を除いても性能が落ちないという先行研究を挙げている。
+    また、2 本の線が交わるか、2 つの図形が重なるかといった低次の視覚課題で VLM が失敗することも知られている。
+    著者らの仮説は、「標準の NTP 損失は視覚トークンへの注意を導く信号として弱く間接的であり、答えのトークンから対応する視覚トークンへの注意を直接教師付けすれば視覚課題の性能が上がる」というものである。
+  </p>
+
+  <h2>提案手法の核心</h2>
+  <p>
+    学習サンプル \(S\) について、層 \(l\)・ヘッド \(h\) の注意行列のうち、<strong>最後の答えトークン</strong>の行から視覚トークンの列 \(I_V\) を切り出し、
+    和が 1 になるよう正規化した \(\alpha^{(l,h)}\) をヘッドで平均して、層ごとの分布 \(Q^{(l)}_i(S) = \frac{1}{H}\sum_h \alpha^{(l,h)}_i(S)\) を得る。
+    正解の分布は、対象パッチの集合 \(I_P \subseteq I_V\) の指示関数をガウスなどで平滑化し、正規化した \(P(S) = \mathrm{Normalize}(\mathrm{Smooth}(\mathbf{1}(I_P)))\) とする。
+    損失は全層の KL の平均
+    \(\mathcal{L}_{\text{KLAL}} = \frac{1}{L}\sum_{l} D_{KL}(P(S)\,\|\,Q^{(l)}(S))\) であり、
+    \(\mathcal{L}_{\text{total}} = \mathcal{L}_{\text{NTP}} + \lambda\,\mathcal{L}_{\text{KLAL}}\)（\(\lambda = 1\)）で学習する。
+  </p>
+  <p>対象パッチ \(I_P\) はタスクごとに自動で決める。</p>
+  <ul>
+    <li>線の交差：交点を含むパッチ。</li>
+    <li>線の追跡：問われた 2 ノードを結ぶ折れ線が通るパッチ。</li>
+    <li>点の注釈（PixMo-Points）：点を含むパッチと、その周りの弱い平滑化。</li>
+    <li>バウンディングボックス（RefCOCO）：枠の縦長・横長に応じた中心線が通るパッチ。</li>
+  </ul>
+  <p>
+    新しい注釈は不要で、モデルの構造も変えず、位置を出力するヘッドも追加しない。注釈のない複雑なタスクでは、弱教師ありのグラウンディング手法の擬似ラベルを正解マップに使えると著者らは述べている。
+    実装では、視覚エンコーダを凍結し、射影層のみを学習し、言語モデル部に LoRA を適用した（LLaVA-v1.5 はランク 16、Qwen2.5-VL はランク 8）。
+  </p>
+  <p>
+    付録のアブレーション（Qwen2.5-VL、線の交差）では、全層にヘッド平均で損失を掛ける設計が 70.23% で最も高く、最終層のみ（65.43%）、中間の 13〜16 層のみ（63.00%）、
+    上位 5 ヘッドのみ（64.84%）は下がった。\(\lambda\) は 0.25〜1.5 で 67.03〜70.23% に収まり、1.0 で最大であった。
+  </p>
+  <p>
+    評価には以下の 5 つのデータセットを使った。著者らが作った線の追跡（Line Tracing）は、中心ノードと 3〜6 個のラベル付きノードからなり、2〜3 本の互いに交わらない折れ線で 2 ノードずつを結ぶ
+    1,064 枚・5,360 問の Yes/No の問題である。線の交差（Line Intersection）は、既存の 0〜2 個の交点の問題を 3〜5 個に拡張した 1,200 枚である。
+    位置の指示は、24×24 の格子で赤い区画の座標を答える Grid Patch と、実写の PixMo-Points の 1,500 枚（150 カテゴリ）である。指示表現の理解には RefCOCO を使った。
+  </p>
+  </div>
+
+  <h2>デモ：注意の正解の地図と正答率</h2>
+  <p data-for="expert" style="color:var(--text-secondary);font-size:0.92rem;margin-bottom:10px">
+    前半では、16×16 のパッチの合成画像で、正解マップ \(P\) の作り方（指示関数→平滑化→正規化）と、\(Q\) を \(P\) に近づけたときの
+    \(D_{KL}(P\|Q)\) と「対象パッチの平均注意 ÷ 全視覚パッチの平均注意」（論文の Fig. 4 の指標）の変化を確かめられる。
+    後半では、論文の Table 1・2・4 の正答率を、調整なし・NTP・NTP＋KLAL の 3 条件で同じ軸に並べる。
+  </p>
+  <div class="callout note-source">
+    ※ 前半の「注意の地図」は説明用の合成データである。画像、学習前の注意、スライダーによる注意の変化は、論文の実験の値ではない。
+    学習前の注意は、論文の Fig. 4 が示す傾向（対象の区画への注意が全区画の平均より小さい）を再現するように作った。
+    正解の地図の作り方と KL ダイバージェンスの式は、論文の式 (4)(5) に従う。後半の正答率は、論文の Table 1・2・4 の値をそのまま使用している。
+  </div>
+  <p data-for="beginner">前半の「注意の地図」では、左に正解の地図、右にモデルの注意を同じ色の濃さの基準で並べている。破線の枠が、正解の地図で対象とした区画である。スライダーが 0% のとき、右の地図の濃い区画は線と関係のない四隅などに集まっており、対象の区画への注意は全区画の平均より小さい。スライダーを右に動かすと、右の地図が左の地図に近づき、棒が「1 倍」の線を越える。後半の正答率では、「見せ方」を切り替えて 2 つの表示を比べられる。<strong>NTP＋KLAL の値のみでは効果が分からず、3 条件を並べると全ての課題で改善が見える</strong>。</p>
+  <div class="demo-panel">
+    <h3>注意の地図（合成データ）</h3>
+    <div id="dg-map"></div>
+  </div>
+  <div class="demo-panel">
+    <h3>3 つの学習条件の正答率（論文の値）</h3>
+    <div id="dg-acc"></div>
+    <p class="dg-note">※ 正答率の母数は各データセットのテスト用の 20%（RefCOCO は標準の検証用データ）。位置を指す課題は、予測した座標と正解の距離が 3 以内のとき正答とする。RefCOCO は枠の重なり（IoU）0.5 以上を正答とする。偶然に当たる正答率は論文に記載がある 3 つの課題のみ示した。</p>
+  </div>
+
+  <div data-for="beginner">
+  <h2>成果と残る課題</h2>
+  <p>著者らは、LLaVA-v1.5-7B と Qwen2.5-VL-7B の 2 つの VLM を、通常の学習（NTP）と、KLAL を加えた学習（NTP＋KLAL）で追加学習して比べた。線の交差・線の追跡・格子での位置の指示・実写での位置の指示の 4 つの課題の全てで、NTP＋KLAL は NTP のみより正答率が高かった。たとえば Qwen2.5-VL の線の追跡では、NTP のみの 53.82% に対して、NTP＋KLAL は 62.21% であった。</p>
+  <p>正答率に加えて、注意の地図も変わった。KLAL を加えた後に限り、交点を含む区画への注意の平均が、全区画への注意の平均を上回った。注意の地図が交点に集まるため、AI が画像のどこを根拠に答えたかを人が確かめやすくなる。</p>
+  <p>一方で、残る課題もある。線の追跡は「はい」か「いいえ」で答える問題であり、偶然に当たる正答率は 50% である。KLAL を加えても正答率は 62.21% にとどまる。また、正解の地図を作るには、交点・点・枠などの位置の情報がデータに必要である。位置の情報がない問題への適用は、著者らが今後の方向として述べるにとどまり、検証されていない。</p>
+
+  <h2 class="nonum">まとめ</h2>
+  <div class="summary">
+    <ul>
+      <li>画像を読む AI は、答えを書くときに、答えに関係する画像の区画をあまり見ていないことがある。</li>
+      <li>著者らは、見るべき区画を示す正解の地図を既存の注釈から作り、AI の注意をその地図に近づける損失 KLAL を提案した。</li>
+      <li>KLAL を加えると、線の交差・線の追跡・位置の指示の正答率が上がり、注意の地図も答えの根拠の区画に集まった。</li>
+    </ul>
+  </div>
+  </div>
+
+  <div data-for="expert">
+  <h2>結果・インパクト</h2>
+  <ul>
+    <li><strong>幾何の課題（Table 1）</strong>：Qwen2.5-VL では、線の交差が 47.62%（調整なし）→ 62.64%（NTP）→ 70.23%（NTP＋KLAL）、線の追跡が 49.62% → 53.82% → 62.21% であった。
+      LLaVA-v1.5 の線の追跡は NTP で 46.76% と調整なしの 50.00% より下がったが、NTP＋KLAL で 53.52% になった。著者らは、LLaVA-v1.5 の「Yes」と答える強い偏りを原因に挙げている。
+      比較対象の Gemini-2.0 Flash は 56.41% と 59.25%、GPT-4o は 42.12% と 55.34% であり、NTP＋KLAL の Qwen2.5-VL より低かった。</li>
+    <li><strong>位置の指示（Table 2）</strong>：Grid Patch では Qwen2.5-VL が 6.12% → 28.57% → 44.90%、LLaVA-v1.5 が 10.42% → 20.41% → 40.82% であった。
+      PixMo-Points では Qwen2.5-VL が 35.77% に達し、同じデータの上位集合で座標の教師付き学習を受けた Molmo-7B-D（21.53%）を上回った。</li>
+    <li><strong>データセット間の転移（Table 3、Qwen2.5-VL）</strong>：Grid Patch で学習して PixMo-Points で評価すると、NTP は 16.05% で調整なしの 16.79% を下回った。NTP＋KLAL は 21.98% であった。逆向きでは 6.12% → 11.16% → 19.29% であった。</li>
+    <li><strong>RefCOCO（Table 4、IoU 0.5）</strong>：val 90.05% → 90.65% → 91.45%、testA 93.75% → 94.05% → 94.65%、testB 86.70% → 86.90% → 87.50% であった。すでに高い精度の設定でも上積みがあった。</li>
+    <li><strong>注意と埋め込み</strong>：線の交差のテスト画像で、「対象パッチの平均注意 ÷ 全視覚パッチの平均注意」は、調整なしと NTP では 1 未満、NTP＋KLAL のみ 1 を超えた（Fig. 4）。
+      対象パッチの視覚トークンの埋め込みのノルムは、調整なしに対して NTP で 1.05 倍（LLaVA）・0.96 倍（Qwen）、NTP＋KLAL で 1.19 倍・1.06 倍になった（Table 5）。注意のみでなく、視覚トークンの表現自体も変わったことを示す。</li>
+  </ul>
+  <p>
+    注意マップを「説明のための可視化」としてのみ使わず、学習の教師信号に変えた点が大きい。正解マップは既存の注釈から自動で作れ、構造の変更も不要なため、グラウンディングの注釈がある任意の VLM の追加学習に組み込める。
+    著者らが作った線の追跡のデータセットは、市販の VLM の連結性の知覚の弱さを測るベンチマークとしても使える。
+  </p>
+
+  <h2>限界・批判点</h2>
+  <ul>
+    <li>評価の大半は合成の幾何の課題であり、実写の課題は PixMo-Points の 1,500 枚と RefCOCO に限られる。RefCOCO での改善は 0.6〜0.8 ポイントであり、試行間のばらつきは報告されていない。</li>
+    <li>GPT-4o と Gemini-2.0 Flash は追加学習なしで評価しており、課題のデータで追加学習した 7B のモデルとの比較は同じ条件ではない。</li>
+    <li>正解マップには位置の注釈が必要である。注釈のない課題で弱教師ありの擬似ラベルを使う案は述べられているが、検証されていない。</li>
+    <li>注意を合わせる対象は最後の答えトークンのみであり、複数の物や手順を順に参照する答えで、トークンごとに異なる区画を見るべき場合の扱いは論じられていない。</li>
+    <li>注意の重みがモデルの判断の根拠をどこまで表すかには議論がある。注意マップが正解マップに近づいたことは、判断の根拠が正しくなったことを直接には保証しない。</li>
+  </ul>
+
+  <h2>学び・所感</h2>
+  <p>
+    注意の地図は、これまで主にモデルの判断を事後に説明する可視化として使われてきた。この論文は、同じ地図を学習の目標として与え、可視化で見えた問題（答えが対象の区画を見ていない）をそのまま損失に変えている。
+    デモで確かめたとおり、注意の地図は 1 枚のみでは濃淡の意味を判断しにくく、正解の地図と同じ色の基準で並べ、対象の区画への注意を平均と比べる比率に要約すると、問題と改善の大きさが読み取れる。
+    正答率も、NTP＋KLAL の値のみを見ると改善の幅が分からず、調整なし・NTP と同じ軸に並べて初めて、KLAL が NTP に上乗せした効果が見える。
+  </p>
+  </div>
+
+  <div class="callout">
+    改善提案・指摘があれば
+    <a href="https://github.com/on6848/viz_study/issues" target="_blank" rel="noopener">Issues</a> へどうぞ。
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">viz_study — a daily paper reading log with runnable visual demos.</div>
+</footer>
+
+<div id="tooltip" role="tooltip" style="position:fixed;pointer-events:none;opacity:0"></div>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<script src="../../assets/js/site.js?v=20261220e"></script>
+<script src="demo.js?v=1"></script>
+</body>
+</html>

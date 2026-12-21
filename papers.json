@@ -61,5 +61,14 @@
     "arxivUrl": "https://arxiv.org/abs/2612.16726",
     "oneLiner": "判定役の VLM に誤った推論の文章を渡すと、解答のみなら却下できた誤答を受け入れるようになり、特に画像の観察の誤りが強く判定を誤らせることを示した論文。",
     "tags": ["Vision-Language Models", "LLM-as-a-Judge", "Evaluation"]
+  },
+  {
+    "slug": "2026-12-21-direct-visual-grounding",
+    "date": "2026-12-21",
+    "title": "Direct Visual Grounding by Directing Attention of Visual Tokens",
+    "authors": "Esmaeilkhani & Latecki, 2025",
+    "arxivUrl": "https://arxiv.org/abs/2511.12738",
+    "oneLiner": "答えのトークンから視覚トークンへの注意を、既存の注釈から作った正解の注意マップに KL ダイバージェンスで近づける損失 KLAL を加え、線の交差・線の追跡・位置の指示の正答率を上げた論文。",
+    "tags": ["Vision-Language Models", "Attention", "Visual Grounding"]
   }
 ]
