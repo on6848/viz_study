@@ -5,7 +5,7 @@
 **公開ページとリンク**
 
 <!-- readme-links:start -->
-- サイト：[https://on6848.github.io/viz_study/](https://on6848.github.io/viz_study/)
+- サイト：[viz_study — 見せ方で、データは変わる](https://on6848.github.io/viz_study/)
 <!-- readme-links:end -->
 
 ![トップページ：論文カードの一覧](og.png)
