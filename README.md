@@ -2,6 +2,12 @@
 
 可視化の研究論文を 1 日 1 本選び、要約・図説・操作できるデモの記事にして公開する静的サイトである。
 
+**公開ページとリンク**
+
+<!-- readme-links:start -->
+- サイト：[https://on6848.github.io/viz_study/](https://on6848.github.io/viz_study/)
+<!-- readme-links:end -->
+
 ![トップページ：論文カードの一覧](og.png)
 
 **公開サイト：https://on6848.github.io/viz_study/**
