@@ -1,0 +1,144 @@
+{
+ "w": 1200,
+ "h": 560,
+ "items": [
+  {
+   "type": "icon",
+   "icon": "rs_legend",
+   "x": 120,
+   "y": 190,
+   "size": 110,
+   "label": "凡例の画像"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    200,
+    190
+   ],
+   "to": [
+    330,
+    190
+   ]
+  },
+  {
+   "type": "box",
+   "x": 340,
+   "y": 60,
+   "w": 470,
+   "h": 330,
+   "label": "VLM の内部",
+   "highlight": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_neural_network",
+   "x": 470,
+   "y": 200,
+   "size": 110,
+   "label": "内部状態"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    550,
+    200
+   ],
+   "to": [
+    655,
+    200
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "chat",
+   "x": 720,
+   "y": 200,
+   "size": 90,
+   "label": "回答を作る"
+  },
+  {
+   "type": "text",
+   "x": 575,
+   "y": 370,
+   "text": [
+    "内部状態の A は回答に使われるのか"
+   ],
+   "size": 20,
+   "muted": true
+  },
+  {
+   "type": "arrow",
+   "from": [
+    820,
+    200
+   ],
+   "to": [
+    960,
+    200
+   ]
+  },
+  {
+   "type": "text",
+   "x": 1040,
+   "y": 212,
+   "text": [
+    "回答「A」"
+   ],
+   "size": 28
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     470,
+     400
+    ],
+    [
+     470,
+     480
+    ],
+    [
+     570,
+     480
+    ]
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "microscope",
+   "x": 630,
+   "y": 480,
+   "size": 80
+  },
+  {
+   "type": "text",
+   "x": 700,
+   "y": 472,
+   "text": [
+    "プローブ：内部状態から"
+   ],
+   "size": 22,
+   "anchor": "start"
+  },
+  {
+   "type": "text",
+   "x": 700,
+   "y": 504,
+   "text": [
+    "情報を読み取る小さなモデル"
+   ],
+   "size": 22,
+   "anchor": "start"
+  },
+  {
+   "type": "text",
+   "x": 1105,
+   "y": 488,
+   "text": [
+    "→「A」と読める"
+   ],
+   "size": 22
+  }
+ ]
+}

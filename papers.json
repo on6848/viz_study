@@ -70,5 +70,14 @@
     "arxivUrl": "https://arxiv.org/abs/2511.12738",
     "oneLiner": "答えのトークンから視覚トークンへの注意を、既存の注釈から作った正解の注意マップに KL ダイバージェンスで近づける損失 KLAL を加え、線の交差・線の追跡・位置の指示の正答率を上げた論文。",
     "tags": ["Vision-Language Models", "Attention", "Visual Grounding"]
+  },
+  {
+    "slug": "2026-12-22-sightline",
+    "date": "2026-12-22",
+    "title": "SightLine: What a Vision–Language Model Reads From an Image Is Not What It Answers From",
+    "authors": "Xia, Cheng, Bao, Jiang & Liu, 2026",
+    "arxivUrl": "https://arxiv.org/abs/2612.28565",
+    "oneLiner": "凡例の記号の位置からラベルを完全に読み取れても、VLM はその値を上書きし、印字されたラベルに従って回答することを、内部状態を書き換える検査で示した論文。",
+    "tags": ["Vision-Language Models", "Interpretability", "Chart Legends"]
   }
 ]
