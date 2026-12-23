@@ -1,0 +1,233 @@
+{
+ "w": 1200,
+ "h": 570,
+ "items": [
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 80,
+   "y": 170,
+   "size": 100,
+   "highlight": false,
+   "circle": true,
+   "label": "画像"
+  },
+  {
+   "type": "box",
+   "x": 180,
+   "y": 20,
+   "w": 800,
+   "h": 310,
+   "highlight": false,
+   "dashed": false,
+   "label": "判定役の AI の内部"
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     148,
+     170
+    ],
+    [
+     245,
+     170
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "icon",
+   "icon": "eye",
+   "x": 310,
+   "y": 170,
+   "size": 100,
+   "highlight": true,
+   "circle": true,
+   "label": "主張の語",
+   "sub": "中ほどの層で画像を読む"
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     378,
+     170
+    ],
+    [
+     510,
+     170
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "icon",
+   "icon": "document",
+   "x": 575,
+   "y": 170,
+   "size": 100,
+   "highlight": false,
+   "circle": true,
+   "label": "定型の語",
+   "sub": "情報を受け継ぐ"
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     643,
+     170
+    ],
+    [
+     775,
+     170
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "icon",
+   "icon": "pencil",
+   "x": 840,
+   "y": 170,
+   "size": 100,
+   "highlight": false,
+   "circle": true,
+   "label": "最後の位置",
+   "sub": "終わりの層で点数を書く"
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     908,
+     170
+    ],
+    [
+     1050,
+     170
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 1115,
+   "y": 165,
+   "text": [
+    "点数"
+   ],
+   "size": 28,
+   "anchor": "middle",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 1115,
+   "y": 198,
+   "text": [
+    "誤りが多い"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true,
+   "weight": 700
+  },
+  {
+   "type": "icon",
+   "icon": "microscope",
+   "x": 310,
+   "y": 470,
+   "size": 90,
+   "highlight": false,
+   "circle": true
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     310,
+     345
+    ],
+    [
+     310,
+     410
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 385,
+   "y": 462,
+   "text": [
+    "ここで読み取ると、正しい文を"
+   ],
+   "size": 22,
+   "anchor": "start",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 385,
+   "y": 494,
+   "text": [
+    "より多くの組で見分けられる"
+   ],
+   "size": 22,
+   "anchor": "start",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "icon",
+   "icon": "chat",
+   "x": 840,
+   "y": 470,
+   "size": 90,
+   "highlight": false,
+   "circle": true
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     840,
+     410
+    ],
+    [
+     840,
+     345
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 915,
+   "y": 462,
+   "text": [
+    "文への好みも、"
+   ],
+   "size": 22,
+   "anchor": "start",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 915,
+   "y": 494,
+   "text": [
+    "同じ部品が書き込む"
+   ],
+   "size": 22,
+   "anchor": "start",
+   "muted": false,
+   "weight": 700
+  }
+ ]
+}

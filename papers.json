@@ -79,5 +79,14 @@
     "arxivUrl": "https://arxiv.org/abs/2612.28565",
     "oneLiner": "凡例の記号の位置からラベルを完全に読み取れても、VLM はその値を上書きし、印字されたラベルに従って回答することを、内部状態を書き換える検査で示した論文。",
     "tags": ["Vision-Language Models", "Interpretability", "Chart Legends"]
+  },
+  {
+    "slug": "2026-12-23-seen-but-overruled",
+    "date": "2026-12-23",
+    "title": "Seen but Overruled: Why Multimodal LLM Judges Miss Visual Errors and What Repairs Them",
+    "authors": "Hou, Qi, Ye & Du, 2026",
+    "arxivUrl": "https://arxiv.org/abs/2612.03224",
+    "oneLiner": "画像と食い違う文章に高い点数を付ける判定役の AI は、多くの場合、内部では食い違いを捉えており、点数では文への好みが画像の根拠を上回っていることを示した論文。",
+    "tags": ["Vision-Language Models", "LLM-as-a-Judge", "Interpretability"]
   }
 ]

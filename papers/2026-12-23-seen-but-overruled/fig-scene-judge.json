@@ -1,0 +1,192 @@
+{
+ "w": 1200,
+ "h": 500,
+ "items": [
+  {
+   "type": "box",
+   "x": 30,
+   "y": 40,
+   "w": 250,
+   "h": 190,
+   "highlight": false,
+   "dashed": false,
+   "label": "画像"
+  },
+  {
+   "type": "icon",
+   "icon": "car",
+   "x": 155,
+   "y": 145,
+   "size": 100,
+   "highlight": false,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 155,
+   "y": 215,
+   "text": [
+    "紫のバスが 1 台"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true,
+   "weight": 700
+  },
+  {
+   "type": "box",
+   "x": 30,
+   "y": 280,
+   "w": 250,
+   "h": 190,
+   "highlight": false,
+   "dashed": false,
+   "label": "採点する文章"
+  },
+  {
+   "type": "text",
+   "x": 155,
+   "y": 370,
+   "text": [
+    "「紫のバスが",
+    "2 台写っている」"
+   ],
+   "size": 24,
+   "anchor": "middle",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 155,
+   "y": 435,
+   "size": 40
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     290,
+     135
+    ],
+    [
+     460,
+     215
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     290,
+     375
+    ],
+    [
+     460,
+     285
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 550,
+   "y": 250,
+   "size": 130,
+   "highlight": true,
+   "circle": true,
+   "label": "判定役の AI",
+   "sub": "画像と文章を照合"
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     645,
+     250
+    ],
+    [
+     740,
+     250
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 815,
+   "y": 245,
+   "text": [
+    "3.81 点"
+   ],
+   "size": 34,
+   "anchor": "middle",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 815,
+   "y": 280,
+   "text": [
+    "5 点満点"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true,
+   "weight": 700
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     890,
+     235
+    ],
+    [
+     985,
+     135
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     890,
+     270
+    ],
+    [
+     985,
+     350
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "icon",
+   "icon": "chart",
+   "x": 1060,
+   "y": 120,
+   "size": 90,
+   "highlight": false,
+   "circle": true,
+   "label": "性能の評価"
+  },
+  {
+   "type": "icon",
+   "icon": "ml_training",
+   "x": 1060,
+   "y": 350,
+   "size": 90,
+   "highlight": false,
+   "circle": true,
+   "label": "学習の報酬"
+  }
+ ]
+}

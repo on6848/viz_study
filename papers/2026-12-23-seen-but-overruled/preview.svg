@@ -1,0 +1,11 @@
+<svg viewBox="0 0 260 84" preserveAspectRatio="xMidYMid meet" role="presentation" aria-hidden="true">
+  <!-- As in demo.js. Left: diverging bars, true minus false score per image (Figure 1). Right: dumbbells, verdict vs read-out for five judges (Table S12). -->
+  <g stroke="var(--gridline)" stroke-width="1"><line x1="70" y1="8" x2="70" y2="76"></line><line x1="108" y1="8" x2="108" y2="76"></line></g>
+  <rect x="20" y="18" width="12" height="18" rx="2" fill="var(--series-2)"></rect>
+  <rect x="32" y="48" width="69" height="18" rx="2" fill="var(--series-1)"></rect>
+  <line x1="32" y1="6" x2="32" y2="78" stroke="var(--baseline)" stroke-width="1.5"></line>
+  <g stroke="var(--gridline)" stroke-width="1"><line x1="140" y1="6" x2="140" y2="78"></line><line x1="194" y1="6" x2="194" y2="78"></line><line x1="248" y1="6" x2="248" y2="78"></line></g>
+  <g stroke="var(--text-muted)" stroke-width="2"><line x1="210" y1="12" x2="217" y2="12"></line><line x1="202" y1="27" x2="220" y2="27"></line><line x1="192" y1="42" x2="213" y2="42"></line><line x1="168" y1="57" x2="213" y2="57"></line><line x1="167" y1="72" x2="201" y2="72"></line></g>
+  <g stroke="var(--surface-1)" stroke-width="1"><g fill="var(--series-2)"><circle cx="210" cy="12" r="4"></circle><circle cx="202" cy="27" r="4"></circle><circle cx="192" cy="42" r="4"></circle><circle cx="168" cy="57" r="4"></circle><circle cx="167" cy="72" r="4"></circle></g>
+  <g fill="var(--series-1)"><circle cx="217" cy="12" r="4"></circle><circle cx="220" cy="27" r="4"></circle><circle cx="213" cy="42" r="4"></circle><circle cx="213" cy="57" r="4"></circle><circle cx="201" cy="72" r="4"></circle></g></g>
+</svg>

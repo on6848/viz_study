@@ -1,0 +1,208 @@
+{
+ "w": 1200,
+ "h": 490,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 560,
+   "h": 450,
+   "highlight": false,
+   "dashed": false,
+   "label": "根拠が好みを上回る"
+  },
+  {
+   "type": "icon",
+   "icon": "eye",
+   "x": 100,
+   "y": 140,
+   "size": 80,
+   "highlight": false,
+   "circle": true
+  },
+  {
+   "type": "text",
+   "x": 170,
+   "y": 115,
+   "text": [
+    "画像の根拠"
+   ],
+   "size": 22,
+   "anchor": "start",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "box",
+   "x": 170,
+   "y": 130,
+   "w": 350,
+   "h": 34,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "icon",
+   "icon": "chat",
+   "x": 100,
+   "y": 270,
+   "size": 80,
+   "highlight": false,
+   "circle": true
+  },
+  {
+   "type": "text",
+   "x": 170,
+   "y": 245,
+   "text": [
+    "文への好み"
+   ],
+   "size": 22,
+   "anchor": "start",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "box",
+   "x": 170,
+   "y": 260,
+   "w": 150,
+   "h": 34,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 100,
+   "y": 395,
+   "size": 56
+  },
+  {
+   "type": "text",
+   "x": 150,
+   "y": 388,
+   "text": [
+    "どちらの画像でも正しい"
+   ],
+   "size": 24,
+   "anchor": "start",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 150,
+   "y": 422,
+   "text": [
+    "画像が変わると、点数の高い文も変わる"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "muted": true,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 620,
+   "y": 20,
+   "w": 560,
+   "h": 450,
+   "highlight": false,
+   "dashed": false,
+   "label": "好みが根拠を上回る"
+  },
+  {
+   "type": "icon",
+   "icon": "eye",
+   "x": 700,
+   "y": 140,
+   "size": 80,
+   "highlight": false,
+   "circle": true
+  },
+  {
+   "type": "text",
+   "x": 770,
+   "y": 115,
+   "text": [
+    "画像の根拠"
+   ],
+   "size": 22,
+   "anchor": "start",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "box",
+   "x": 770,
+   "y": 130,
+   "w": 150,
+   "h": 34,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "icon",
+   "icon": "chat",
+   "x": 700,
+   "y": 270,
+   "size": 80,
+   "highlight": false,
+   "circle": true
+  },
+  {
+   "type": "text",
+   "x": 770,
+   "y": 245,
+   "text": [
+    "文への好み"
+   ],
+   "size": 22,
+   "anchor": "start",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "box",
+   "x": 770,
+   "y": 260,
+   "w": 350,
+   "h": 34,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 700,
+   "y": 395,
+   "size": 56
+  },
+  {
+   "type": "text",
+   "x": 750,
+   "y": 388,
+   "text": [
+    "一方の画像で誤る"
+   ],
+   "size": 24,
+   "anchor": "start",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 750,
+   "y": 422,
+   "text": [
+    "画像が変わっても、好みの文の点数が高い"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "muted": true,
+   "weight": 500
+  }
+ ]
+}

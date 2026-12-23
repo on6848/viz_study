@@ -1,0 +1,271 @@
+{
+ "w": 1200,
+ "h": 440,
+ "items": [
+  {
+   "type": "text",
+   "x": 505,
+   "y": 45,
+   "text": [
+    "文 1「バスが 1 台」"
+   ],
+   "size": 24,
+   "anchor": "middle",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 785,
+   "y": 45,
+   "text": [
+    "文 2「バスが 2 台」"
+   ],
+   "size": 24,
+   "anchor": "middle",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "box",
+   "x": 40,
+   "y": 80,
+   "w": 290,
+   "h": 130,
+   "highlight": false,
+   "dashed": false,
+   "label": "画像 1"
+  },
+  {
+   "type": "icon",
+   "icon": "car",
+   "x": 185,
+   "y": 150,
+   "size": 80,
+   "highlight": false,
+   "circle": false
+  },
+  {
+   "type": "box",
+   "x": 40,
+   "y": 280,
+   "w": 290,
+   "h": 130,
+   "highlight": false,
+   "dashed": false,
+   "label": "画像 2"
+  },
+  {
+   "type": "icon",
+   "icon": "car",
+   "x": 140,
+   "y": 350,
+   "size": 80,
+   "highlight": false,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "car",
+   "x": 235,
+   "y": 350,
+   "size": 80,
+   "highlight": false,
+   "circle": false
+  },
+  {
+   "type": "box",
+   "x": 380,
+   "y": 80,
+   "w": 250,
+   "h": 130,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 505,
+   "y": 148,
+   "text": [
+    "3.77"
+   ],
+   "size": 36,
+   "anchor": "middle",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 505,
+   "y": 186,
+   "text": [
+    "正しい文"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true,
+   "weight": 700
+  },
+  {
+   "type": "box",
+   "x": 660,
+   "y": 80,
+   "w": 250,
+   "h": 130,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 785,
+   "y": 148,
+   "text": [
+    "3.81"
+   ],
+   "size": 36,
+   "anchor": "middle",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 785,
+   "y": 186,
+   "text": [
+    "誤った文"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true,
+   "weight": 700
+  },
+  {
+   "type": "box",
+   "x": 380,
+   "y": 280,
+   "w": 250,
+   "h": 130,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 505,
+   "y": 348,
+   "text": [
+    "3.56"
+   ],
+   "size": 36,
+   "anchor": "middle",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 505,
+   "y": 386,
+   "text": [
+    "誤った文"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true,
+   "weight": 700
+  },
+  {
+   "type": "box",
+   "x": 660,
+   "y": 280,
+   "w": 250,
+   "h": 130,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 785,
+   "y": 348,
+   "text": [
+    "3.79"
+   ],
+   "size": 36,
+   "anchor": "middle",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 785,
+   "y": 386,
+   "text": [
+    "正しい文"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true,
+   "weight": 700
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 970,
+   "y": 145,
+   "size": 56
+  },
+  {
+   "type": "text",
+   "x": 1010,
+   "y": 140,
+   "text": [
+    "誤った文の"
+   ],
+   "size": 22,
+   "anchor": "start",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 1010,
+   "y": 170,
+   "text": [
+    "点数が高い"
+   ],
+   "size": 22,
+   "anchor": "start",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 970,
+   "y": 345,
+   "size": 56
+  },
+  {
+   "type": "text",
+   "x": 1010,
+   "y": 340,
+   "text": [
+    "正しい文の"
+   ],
+   "size": 22,
+   "anchor": "start",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 1010,
+   "y": 370,
+   "text": [
+    "点数が高い"
+   ],
+   "size": 22,
+   "anchor": "start",
+   "muted": false,
+   "weight": 700
+  }
+ ]
+}

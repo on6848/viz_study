@@ -1,0 +1,217 @@
+{
+ "w": 1200,
+ "h": 470,
+ "items": [
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 100,
+   "y": 220,
+   "size": 110,
+   "highlight": false,
+   "circle": true,
+   "label": "判定"
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     175,
+     220
+    ],
+    [
+     290,
+     220
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "icon",
+   "icon": "microscope",
+   "x": 370,
+   "y": 220,
+   "size": 110,
+   "highlight": true,
+   "circle": true,
+   "label": "誤りの予測",
+   "sub": "内部の信号を読む"
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     445,
+     195
+    ],
+    [
+     610,
+     110
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 500,
+   "y": 115,
+   "text": [
+    "確信が高い"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     445,
+     245
+    ],
+    [
+     610,
+     330
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 590,
+   "y": 265,
+   "text": [
+    "確信が低い"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "icon",
+   "icon": "check",
+   "x": 680,
+   "y": 95,
+   "size": 90,
+   "highlight": false,
+   "circle": true,
+   "label": "判定を採用"
+  },
+  {
+   "type": "icon",
+   "icon": "rs_judge_pending",
+   "x": 680,
+   "y": 335,
+   "size": 90,
+   "highlight": false,
+   "circle": true,
+   "label": "判定を保留"
+  },
+  {
+   "type": "box",
+   "x": 840,
+   "y": 20,
+   "w": 345,
+   "h": 190,
+   "highlight": false,
+   "dashed": false,
+   "label": "作り方が同じ誤り"
+  },
+  {
+   "type": "text",
+   "x": 860,
+   "y": 100,
+   "text": [
+    "誤ったまま採用した割合"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "muted": true,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 860,
+   "y": 120,
+   "w": 80,
+   "h": 30,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 950,
+   "y": 142,
+   "text": [
+    "上限の 10%"
+   ],
+   "size": 22,
+   "anchor": "start",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "box",
+   "x": 940,
+   "y": 113,
+   "w": 1,
+   "h": 44,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 840,
+   "y": 250,
+   "w": 345,
+   "h": 190,
+   "highlight": false,
+   "dashed": false,
+   "label": "自然に生じた誤り"
+  },
+  {
+   "type": "text",
+   "x": 860,
+   "y": 330,
+   "text": [
+    "誤ったまま採用した割合"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "muted": true,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 860,
+   "y": 350,
+   "w": 272,
+   "h": 30,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 860,
+   "y": 415,
+   "text": [
+    "最大 34%"
+   ],
+   "size": 22,
+   "anchor": "start",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "box",
+   "x": 940,
+   "y": 343,
+   "w": 1,
+   "h": 44,
+   "highlight": false,
+   "dashed": false
+  }
+ ]
+}

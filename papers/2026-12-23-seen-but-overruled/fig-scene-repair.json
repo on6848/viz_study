@@ -1,0 +1,367 @@
+{
+ "w": 1200,
+ "h": 520,
+ "items": [
+  {
+   "type": "box",
+   "x": 15,
+   "y": 20,
+   "w": 370,
+   "h": 480,
+   "highlight": false,
+   "dashed": false,
+   "label": "もっと見させる"
+  },
+  {
+   "type": "icon",
+   "icon": "eye",
+   "x": 100,
+   "y": 135,
+   "size": 80,
+   "highlight": false,
+   "circle": true
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 290,
+   "y": 135,
+   "size": 80,
+   "highlight": false,
+   "circle": true
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     155,
+     135
+    ],
+    [
+     235,
+     135
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 200,
+   "y": 225,
+   "text": [
+    "画像をよく見るように指示する、",
+    "画像への注意を強める"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": false,
+   "weight": 500
+  },
+  {
+   "type": "text",
+   "x": 200,
+   "y": 315,
+   "text": [
+    "−1.2〜+4.0 ポイント"
+   ],
+   "size": 22,
+   "anchor": "middle",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "box",
+   "x": 74.74285714285713,
+   "y": 345,
+   "w": 47.542857142857144,
+   "h": 30,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 85.71428571428571,
+   "y": 325,
+   "w": 1,
+   "h": 70,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 85.71428571428571,
+   "y": 420,
+   "text": [
+    "0"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 352.0,
+   "y": 420,
+   "text": [
+    "+30"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 200,
+   "y": 470,
+   "text": [
+    "6 つの全てで改善は 4 以下"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 415,
+   "y": 20,
+   "w": 370,
+   "h": 480,
+   "highlight": false,
+   "dashed": false,
+   "label": "内部の信号を強める"
+  },
+  {
+   "type": "icon",
+   "icon": "ds_neural_network",
+   "x": 500,
+   "y": 135,
+   "size": 80,
+   "highlight": false,
+   "circle": true
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 690,
+   "y": 135,
+   "size": 80,
+   "highlight": false,
+   "circle": true
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     555,
+     135
+    ],
+    [
+     635,
+     135
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 225,
+   "text": [
+    "点数へ向かう信号を",
+    "大きくする"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": false,
+   "weight": 500
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 315,
+   "text": [
+    "−1.3〜+16.7 ポイント"
+   ],
+   "size": 22,
+   "anchor": "middle",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "box",
+   "x": 473.8285714285714,
+   "y": 345,
+   "w": 164.57142857142856,
+   "h": 30,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 485.7142857142857,
+   "y": 325,
+   "w": 1,
+   "h": 70,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 485.7142857142857,
+   "y": 420,
+   "text": [
+    "0"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 752.0,
+   "y": 420,
+   "text": [
+    "+30"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 470,
+   "text": [
+    "改善の中心は同点の解消"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 815,
+   "y": 20,
+   "w": 370,
+   "h": 480,
+   "highlight": false,
+   "dashed": false,
+   "label": "内部を読み直す"
+  },
+  {
+   "type": "icon",
+   "icon": "microscope",
+   "x": 900,
+   "y": 135,
+   "size": 80,
+   "highlight": true,
+   "circle": true
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 1090,
+   "y": 135,
+   "size": 80,
+   "highlight": false,
+   "circle": true
+  },
+  {
+   "type": "text",
+   "x": 995,
+   "y": 147,
+   "text": [
+    "＋"
+   ],
+   "size": 36,
+   "anchor": "middle",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 1000,
+   "y": 225,
+   "text": [
+    "内部から読み取った値を",
+    "判定の点数に足す"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": false,
+   "weight": 500
+  },
+  {
+   "type": "text",
+   "x": 1000,
+   "y": 315,
+   "text": [
+    "+5.5〜+29.1 ポイント"
+   ],
+   "size": 22,
+   "anchor": "middle",
+   "muted": false,
+   "weight": 700
+  },
+  {
+   "type": "box",
+   "x": 936.0,
+   "y": 345,
+   "w": 215.77142857142871,
+   "h": 30,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 885.7142857142857,
+   "y": 325,
+   "w": 1,
+   "h": 70,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 885.7142857142857,
+   "y": 420,
+   "text": [
+    "0"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 1152.0,
+   "y": 420,
+   "text": [
+    "+30"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true,
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 1000,
+   "y": 470,
+   "text": [
+    "6 つの全てで改善"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true,
+   "weight": 500
+  }
+ ]
+}
