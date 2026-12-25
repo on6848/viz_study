@@ -1,0 +1,132 @@
+{
+ "w": 1200,
+ "h": 520,
+ "items": [
+  {
+   "type": "icon",
+   "icon": "document",
+   "x": 110,
+   "y": 230,
+   "size": 110,
+   "circle": true,
+   "highlight": false,
+   "label": "要約",
+   "sub": "複数の AI が書いた文章"
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     185,
+     200
+    ],
+    [
+     330,
+     120
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     185,
+     260
+    ],
+    [
+     330,
+     370
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "icon",
+   "icon": "people",
+   "x": 410,
+   "y": 105,
+   "size": 110,
+   "circle": true,
+   "highlight": false,
+   "label": "人の専門家",
+   "sub": "1〜5 点を付ける"
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 410,
+   "y": 370,
+   "size": 110,
+   "circle": true,
+   "highlight": true,
+   "label": "判定役の AI",
+   "sub": "1〜5 点を付ける"
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     490,
+     120
+    ],
+    [
+     690,
+     200
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     490,
+     370
+    ],
+    [
+     690,
+     260
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "icon",
+   "icon": "correlation",
+   "x": 770,
+   "y": 230,
+   "size": 110,
+   "circle": true,
+   "highlight": false,
+   "label": "相関係数",
+   "sub": "点数の上がり下がりの一致"
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     850,
+     230
+    ],
+    [
+     1000,
+     230
+    ]
+   ],
+   "dashed": false,
+   "label": "高ければ"
+  },
+  {
+   "type": "icon",
+   "icon": "check",
+   "x": 1080,
+   "y": 230,
+   "size": 100,
+   "circle": true,
+   "highlight": false,
+   "label": "人の代わりに",
+   "sub": "使ってよいと判断"
+  }
+ ]
+}

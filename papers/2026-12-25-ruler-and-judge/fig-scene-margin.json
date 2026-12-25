@@ -1,0 +1,413 @@
+{
+ "w": 1200,
+ "h": 520,
+ "items": [
+  {
+   "type": "text",
+   "x": 590,
+   "y": 35,
+   "text": [
+    "← 点数が低い　　　　　　　文章を書いた AI（A〜D）の位置　　　　　　　点数が高い →"
+   ],
+   "size": 19,
+   "anchor": "middle",
+   "weight": 500,
+   "muted": true
+  },
+  {
+   "type": "icon",
+   "icon": "people",
+   "x": 110,
+   "y": 102,
+   "size": 78,
+   "circle": true,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 110,
+   "y": 172,
+   "text": [
+    "人の採点"
+   ],
+   "size": 19,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "box",
+   "x": 270,
+   "y": 110,
+   "w": 640,
+   "h": 1,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 311,
+   "y": 88,
+   "w": 38,
+   "h": 44,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 330,
+   "y": 118,
+   "text": [
+    "A"
+   ],
+   "size": 22,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "box",
+   "x": 541,
+   "y": 88,
+   "w": 38,
+   "h": 44,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 560,
+   "y": 118,
+   "text": [
+    "B"
+   ],
+   "size": 22,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "box",
+   "x": 591,
+   "y": 88,
+   "w": 38,
+   "h": 44,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 610,
+   "y": 118,
+   "text": [
+    "C"
+   ],
+   "size": 22,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "box",
+   "x": 831,
+   "y": 88,
+   "w": 38,
+   "h": 44,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 850,
+   "y": 118,
+   "text": [
+    "D"
+   ],
+   "size": 22,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "text",
+   "x": 935,
+   "y": 104,
+   "text": [
+    "B と C の差は",
+    "小さく、確かでない"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 110,
+   "y": 262,
+   "size": 78,
+   "circle": true,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 110,
+   "y": 332,
+   "text": [
+    "差を縮める判定役"
+   ],
+   "size": 19,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "box",
+   "x": 270,
+   "y": 270,
+   "w": 640,
+   "h": 1,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 451,
+   "y": 248,
+   "w": 38,
+   "h": 44,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 470,
+   "y": 278,
+   "text": [
+    "A"
+   ],
+   "size": 22,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "box",
+   "x": 531,
+   "y": 248,
+   "w": 38,
+   "h": 44,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 550,
+   "y": 278,
+   "text": [
+    "B"
+   ],
+   "size": 22,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "box",
+   "x": 581,
+   "y": 248,
+   "w": 38,
+   "h": 44,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 278,
+   "text": [
+    "C"
+   ],
+   "size": 22,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "box",
+   "x": 661,
+   "y": 248,
+   "w": 38,
+   "h": 44,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 680,
+   "y": 278,
+   "text": [
+    "D"
+   ],
+   "size": 22,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 955,
+   "y": 270,
+   "size": 44
+  },
+  {
+   "type": "text",
+   "x": 990,
+   "y": 264,
+   "text": [
+    "人には見える差が",
+    "ほとんど消える"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 110,
+   "y": 422,
+   "size": 78,
+   "circle": true,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 110,
+   "y": 492,
+   "text": [
+    "近い組を離す判定役"
+   ],
+   "size": 19,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "box",
+   "x": 270,
+   "y": 430,
+   "w": 640,
+   "h": 1,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 311,
+   "y": 408,
+   "w": 38,
+   "h": 44,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 330,
+   "y": 438,
+   "text": [
+    "A"
+   ],
+   "size": 22,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "box",
+   "x": 461,
+   "y": 408,
+   "w": 38,
+   "h": 44,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 480,
+   "y": 438,
+   "text": [
+    "B"
+   ],
+   "size": 22,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "box",
+   "x": 711,
+   "y": 408,
+   "w": 38,
+   "h": 44,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 730,
+   "y": 438,
+   "text": [
+    "C"
+   ],
+   "size": 22,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "box",
+   "x": 831,
+   "y": 408,
+   "w": 38,
+   "h": 44,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 850,
+   "y": 438,
+   "text": [
+    "D"
+   ],
+   "size": 22,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 955,
+   "y": 430,
+   "size": 44
+  },
+  {
+   "type": "text",
+   "x": 990,
+   "y": 424,
+   "text": [
+    "人には区別できない",
+    "B と C を引き離す"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 700,
+   "muted": false
+  }
+ ]
+}

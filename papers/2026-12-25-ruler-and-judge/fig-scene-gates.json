@@ -1,0 +1,195 @@
+{
+ "w": 1240,
+ "h": 530,
+ "items": [
+  {
+   "type": "icon",
+   "icon": "people",
+   "x": 130,
+   "y": 110,
+   "size": 110,
+   "circle": true,
+   "highlight": true,
+   "label": "① 物差しの点検",
+   "sub": "人の採点は十分に細かいか"
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 470,
+   "y": 110,
+   "size": 110,
+   "circle": true,
+   "highlight": true,
+   "label": "② 判定役の点検",
+   "sub": "点の付け方に筋が通るか"
+  },
+  {
+   "type": "icon",
+   "icon": "goal",
+   "x": 810,
+   "y": 110,
+   "size": 110,
+   "circle": true,
+   "highlight": true,
+   "label": "③ 目的との照合",
+   "sub": "使う目的の条件を満たすか"
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     210,
+     110
+    ],
+    [
+     385,
+     110
+    ]
+   ],
+   "dashed": false,
+   "label": "合格"
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     550,
+     110
+    ],
+    [
+     725,
+     110
+    ]
+   ],
+   "dashed": false,
+   "label": "合格"
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     890,
+     110
+    ],
+    [
+     1020,
+     110
+    ]
+   ],
+   "dashed": false,
+   "label": "合格"
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     130,
+     262
+    ],
+    [
+     130,
+     336
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     470,
+     262
+    ],
+    [
+     470,
+     336
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     810,
+     262
+    ],
+    [
+     810,
+     336
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "icon",
+   "icon": "stop",
+   "x": 130,
+   "y": 390,
+   "size": 84,
+   "circle": true,
+   "highlight": false,
+   "label": "拒否",
+   "sub": "比べる根拠がない"
+  },
+  {
+   "type": "icon",
+   "icon": "stop",
+   "x": 470,
+   "y": 390,
+   "size": 84,
+   "circle": true,
+   "highlight": false,
+   "label": "拒否",
+   "sub": "合格した判定役がいない"
+  },
+  {
+   "type": "icon",
+   "icon": "rs_judge_pending",
+   "x": 810,
+   "y": 390,
+   "size": 84,
+   "circle": true,
+   "highlight": false,
+   "label": "棄権",
+   "sub": "条件に合う判定役がいない"
+  },
+  {
+   "type": "icon",
+   "icon": "check",
+   "x": 1100,
+   "y": 110,
+   "size": 110,
+   "circle": true,
+   "highlight": false,
+   "label": "選択",
+   "sub": "判定役を 1 つ選ぶ"
+  },
+  {
+   "type": "icon",
+   "icon": "warning",
+   "x": 1100,
+   "y": 390,
+   "size": 84,
+   "circle": true,
+   "highlight": false,
+   "label": "警告",
+   "sub": "物差しが粗い場合に添える"
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     1100,
+     336
+    ],
+    [
+     1100,
+     262
+    ]
+   ],
+   "dashed": true
+  }
+ ]
+}

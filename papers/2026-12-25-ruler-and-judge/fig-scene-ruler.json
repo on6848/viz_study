@@ -1,0 +1,268 @@
+{
+ "w": 1200,
+ "h": 465,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 560,
+   "h": 425,
+   "highlight": false,
+   "dashed": false,
+   "label": "要約の一貫性（SummEval）"
+  },
+  {
+   "type": "text",
+   "x": 54,
+   "y": 115,
+   "text": [
+    "比べる AI の点数の広がり"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 500,
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 54,
+   "y": 130,
+   "w": 440,
+   "h": 40,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 54,
+   "y": 220,
+   "text": [
+    "区別に必要な点数の差"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 500,
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 54,
+   "y": 235,
+   "w": 48,
+   "h": 40,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 116,
+   "y": 263,
+   "text": [
+    "広がりの 11%"
+   ],
+   "size": 22,
+   "anchor": "start",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "box",
+   "x": 102,
+   "y": 130,
+   "w": 1,
+   "h": 40,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 151,
+   "y": 130,
+   "w": 1,
+   "h": 40,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 199,
+   "y": 130,
+   "w": 1,
+   "h": 40,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 248,
+   "y": 130,
+   "w": 1,
+   "h": 40,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 296,
+   "y": 130,
+   "w": 1,
+   "h": 40,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 344,
+   "y": 130,
+   "w": 1,
+   "h": 40,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 393,
+   "y": 130,
+   "w": 1,
+   "h": 40,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "box",
+   "x": 441,
+   "y": 130,
+   "w": 1,
+   "h": 40,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 78,
+   "y": 385,
+   "size": 54
+  },
+  {
+   "type": "text",
+   "x": 120,
+   "y": 378,
+   "text": [
+    "細かい差まで比べられる"
+   ],
+   "size": 24,
+   "anchor": "start",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "text",
+   "x": 120,
+   "y": 415,
+   "text": [
+    "順序を確かめられた組：87.5%"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 500,
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 620,
+   "y": 20,
+   "w": 560,
+   "h": 425,
+   "highlight": false,
+   "dashed": false,
+   "label": "文の流暢さ（HiTZ-BASSE）"
+  },
+  {
+   "type": "text",
+   "x": 654,
+   "y": 115,
+   "text": [
+    "比べる AI の点数の広がり"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 500,
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 654,
+   "y": 130,
+   "w": 440,
+   "h": 40,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 654,
+   "y": 220,
+   "text": [
+    "区別に必要な点数の差"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 500,
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 654,
+   "y": 235,
+   "w": 492,
+   "h": 40,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 654,
+   "y": 305,
+   "text": [
+    "広がりの 112%"
+   ],
+   "size": 22,
+   "anchor": "start",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 678,
+   "y": 385,
+   "size": 54
+  },
+  {
+   "type": "text",
+   "x": 720,
+   "y": 378,
+   "text": [
+    "順位を付ける根拠が足りない"
+   ],
+   "size": 24,
+   "anchor": "start",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "text",
+   "x": 720,
+   "y": 415,
+   "text": [
+    "順序を確かめられた組：48.6%"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 500,
+   "muted": true
+  }
+ ]
+}

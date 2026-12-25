@@ -1,0 +1,214 @@
+{
+ "w": 1428,
+ "h": 220,
+ "items": [
+  {
+   "type": "icon",
+   "icon": "check",
+   "x": 60,
+   "y": 70,
+   "size": 58,
+   "circle": true,
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "check",
+   "x": 146,
+   "y": 70,
+   "size": 58,
+   "circle": true,
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "check",
+   "x": 232,
+   "y": 70,
+   "size": 58,
+   "circle": true,
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "check",
+   "x": 318,
+   "y": 70,
+   "size": 58,
+   "circle": true,
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "check",
+   "x": 404,
+   "y": 70,
+   "size": 58,
+   "circle": true,
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "check",
+   "x": 490,
+   "y": 70,
+   "size": 58,
+   "circle": true,
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "check",
+   "x": 576,
+   "y": 70,
+   "size": 58,
+   "circle": true,
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "check",
+   "x": 662,
+   "y": 70,
+   "size": 58,
+   "circle": true,
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "check",
+   "x": 748,
+   "y": 70,
+   "size": 58,
+   "circle": true,
+   "highlight": true
+  },
+  {
+   "type": "text",
+   "x": 404.0,
+   "y": 145,
+   "text": [
+    "選択 9 件"
+   ],
+   "size": 24,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "text",
+   "x": 404.0,
+   "y": 178,
+   "text": [
+    "判定役を 1 つ選べた"
+   ],
+   "size": 19,
+   "anchor": "middle",
+   "weight": 500,
+   "muted": true
+  },
+  {
+   "type": "icon",
+   "icon": "rs_judge_pending",
+   "x": 880,
+   "y": 70,
+   "size": 58,
+   "circle": true,
+   "highlight": false
+  },
+  {
+   "type": "icon",
+   "icon": "rs_judge_pending",
+   "x": 966,
+   "y": 70,
+   "size": 58,
+   "circle": true,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 923.0,
+   "y": 145,
+   "text": [
+    "棄権 2 件"
+   ],
+   "size": 24,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "text",
+   "x": 923.0,
+   "y": 178,
+   "text": [
+    "条件に合う",
+    "判定役がいない"
+   ],
+   "size": 19,
+   "anchor": "middle",
+   "weight": 500,
+   "muted": true
+  },
+  {
+   "type": "icon",
+   "icon": "stop",
+   "x": 1098,
+   "y": 70,
+   "size": 58,
+   "circle": true,
+   "highlight": false
+  },
+  {
+   "type": "icon",
+   "icon": "stop",
+   "x": 1184,
+   "y": 70,
+   "size": 58,
+   "circle": true,
+   "highlight": false
+  },
+  {
+   "type": "icon",
+   "icon": "stop",
+   "x": 1270,
+   "y": 70,
+   "size": 58,
+   "circle": true,
+   "highlight": false
+  },
+  {
+   "type": "icon",
+   "icon": "stop",
+   "x": 1356,
+   "y": 70,
+   "size": 58,
+   "circle": true,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 1227.0,
+   "y": 145,
+   "text": [
+    "拒否 4 件"
+   ],
+   "size": 24,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "text",
+   "x": 1227.0,
+   "y": 178,
+   "text": [
+    "点検に合格しない"
+   ],
+   "size": 19,
+   "anchor": "middle",
+   "weight": 500,
+   "muted": true
+  }
+ ]
+}

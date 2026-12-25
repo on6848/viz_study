@@ -88,5 +88,14 @@
     "arxivUrl": "https://arxiv.org/abs/2612.03224",
     "oneLiner": "画像と食い違う文章に高い点数を付ける判定役の AI は、多くの場合、内部では食い違いを捉えており、点数では文への好みが画像の根拠を上回っていることを示した論文。",
     "tags": ["Vision-Language Models", "LLM-as-a-Judge", "Interpretability"]
+  },
+  {
+    "slug": "2026-12-25-ruler-and-judge",
+    "date": "2026-12-25",
+    "title": "The Ruler and the Judge: Benchmark-Conditional Evaluation of LLM-as-a-Judge",
+    "authors": "Ghajari, Benito-Santos & Fresno, 2026",
+    "arxivUrl": "https://arxiv.org/abs/2612.34382",
+    "oneLiner": "文章を採点する AI を人の採点との相関係数のみで選ぶと、点の差の付け方の誤りを見落とすことを示し、人の採点の細かさ・AI の点の付け方・使う目的の順に点検して、選べない場合は選ばない手順を提案した論文。",
+    "tags": ["LLM-as-a-Judge", "Evaluation", "Psychometrics"]
   }
 ]

@@ -1,0 +1,28 @@
+<svg viewBox="0 0 260 84" preserveAspectRatio="xMidYMid meet" role="presentation" aria-hidden="true">
+  <!-- Aligned dot plots, as in demo.js: correlation, nSMF and FSR of seven synthetic judges (Table 1). Blue: high correlation, low nSMF. -->
+  <g stroke="var(--gridline)" stroke-width="1"><line x1="16" y1="5" x2="16" y2="79"></line><line x1="82" y1="5" x2="82" y2="79"></line></g>
+  <g stroke="var(--gridline)" stroke-width="1"><line x1="98" y1="5" x2="98" y2="79"></line><line x1="164" y1="5" x2="164" y2="79"></line></g>
+  <line x1="120.0" y1="5" x2="120.0" y2="79" stroke="var(--text-muted)" stroke-width="1"></line>
+  <g stroke="var(--gridline)" stroke-width="1"><line x1="180" y1="5" x2="180" y2="79"></line><line x1="246" y1="5" x2="246" y2="79"></line></g>
+  <line x1="16.0" y1="10.0" x2="80.7" y2="10.0" stroke="var(--text-muted)" stroke-width="1.5"></line><circle cx="80.7" cy="10.0" r="3.6" fill="var(--text-muted)"></circle>
+  <line x1="120.0" y1="10.0" x2="163.3" y2="10.0" stroke="var(--text-muted)" stroke-width="1.5"></line><circle cx="163.3" cy="10.0" r="3.6" fill="var(--text-muted)"></circle>
+  <line x1="180.0" y1="10.0" x2="187.8" y2="10.0" stroke="var(--text-muted)" stroke-width="1.5"></line><circle cx="187.8" cy="10.0" r="3.6" fill="var(--text-muted)"></circle>
+  <line x1="16.0" y1="20.7" x2="79.8" y2="20.7" stroke="var(--text-muted)" stroke-width="1.5"></line><circle cx="79.8" cy="20.7" r="3.6" fill="var(--text-muted)"></circle>
+  <line x1="120.0" y1="20.7" x2="162.2" y2="20.7" stroke="var(--text-muted)" stroke-width="1.5"></line><circle cx="162.2" cy="20.7" r="3.6" fill="var(--text-muted)"></circle>
+  <line x1="180.0" y1="20.7" x2="183.9" y2="20.7" stroke="var(--text-muted)" stroke-width="1.5"></line><circle cx="183.9" cy="20.7" r="3.6" fill="var(--text-muted)"></circle>
+  <line x1="16.0" y1="31.4" x2="80.3" y2="31.4" stroke="var(--text-muted)" stroke-width="1.5"></line><circle cx="80.3" cy="31.4" r="3.6" fill="var(--text-muted)"></circle>
+  <line x1="120.0" y1="31.4" x2="162.3" y2="31.4" stroke="var(--text-muted)" stroke-width="1.5"></line><circle cx="162.3" cy="31.4" r="3.6" fill="var(--text-muted)"></circle>
+  <line x1="180.0" y1="31.4" x2="203.3" y2="31.4" stroke="var(--text-muted)" stroke-width="1.5"></line><circle cx="203.3" cy="31.4" r="3.6" fill="var(--text-muted)"></circle>
+  <line x1="16.0" y1="42.1" x2="73.8" y2="42.1" stroke="var(--series-1)" stroke-width="1.5"></line><circle cx="73.8" cy="42.1" r="3.6" fill="var(--series-1)"></circle>
+  <line x1="120.0" y1="42.1" x2="133.6" y2="42.1" stroke="var(--series-1)" stroke-width="1.5"></line><circle cx="133.6" cy="42.1" r="3.6" fill="var(--series-1)"></circle>
+  <line x1="180.0" y1="42.1" x2="180.0" y2="42.1" stroke="var(--series-1)" stroke-width="1.5"></line><circle cx="180.0" cy="42.1" r="3.6" fill="var(--series-1)"></circle>
+  <line x1="16.0" y1="52.8" x2="77.6" y2="52.8" stroke="var(--text-muted)" stroke-width="1.5"></line><circle cx="77.6" cy="52.8" r="3.6" fill="var(--text-muted)"></circle>
+  <line x1="120.0" y1="52.8" x2="151.9" y2="52.8" stroke="var(--text-muted)" stroke-width="1.5"></line><circle cx="151.9" cy="52.8" r="3.6" fill="var(--text-muted)"></circle>
+  <line x1="180.0" y1="52.8" x2="211.1" y2="52.8" stroke="var(--text-muted)" stroke-width="1.5"></line><circle cx="211.1" cy="52.8" r="3.6" fill="var(--text-muted)"></circle>
+  <line x1="16.0" y1="63.5" x2="76.2" y2="63.5" stroke="var(--series-1)" stroke-width="1.5"></line><circle cx="76.2" cy="63.5" r="3.6" fill="var(--series-1)"></circle>
+  <line x1="120.0" y1="63.5" x2="138.1" y2="63.5" stroke="var(--series-1)" stroke-width="1.5"></line><circle cx="138.1" cy="63.5" r="3.6" fill="var(--series-1)"></circle>
+  <line x1="180.0" y1="63.5" x2="246.0" y2="63.5" stroke="var(--series-1)" stroke-width="1.5"></line><circle cx="246.0" cy="63.5" r="3.6" fill="var(--series-1)"></circle>
+  <line x1="16.0" y1="74.2" x2="41.8" y2="74.2" stroke="var(--text-muted)" stroke-width="1.5"></line><circle cx="41.8" cy="74.2" r="3.6" fill="var(--text-muted)"></circle>
+  <line x1="120.0" y1="74.2" x2="103.9" y2="74.2" stroke="var(--text-muted)" stroke-width="1.5"></line><circle cx="103.9" cy="74.2" r="3.6" fill="var(--text-muted)"></circle>
+  <line x1="180.0" y1="74.2" x2="195.5" y2="74.2" stroke="var(--text-muted)" stroke-width="1.5"></line><circle cx="195.5" cy="74.2" r="3.6" fill="var(--text-muted)"></circle>
+</svg>

@@ -1,0 +1,498 @@
+{
+ "w": 1200,
+ "h": 600,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 372,
+   "h": 560,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "icon",
+   "icon": "list_view",
+   "x": 206,
+   "y": 85,
+   "size": 84,
+   "circle": true,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 206,
+   "y": 165,
+   "text": [
+    "順位をそろえたい"
+   ],
+   "size": 23,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     206,
+     180
+    ],
+    [
+     206,
+     225
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 110,
+   "y": 275,
+   "size": 76,
+   "circle": true,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 178,
+   "y": 283,
+   "text": [
+    "Qwen3-14B"
+   ],
+   "size": 24,
+   "anchor": "start",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "text",
+   "x": 50,
+   "y": 350,
+   "text": [
+    "順位の一致"
+   ],
+   "size": 19,
+   "anchor": "start",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "box",
+   "x": 50,
+   "y": 360,
+   "w": 194,
+   "h": 26,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 254,
+   "y": 380,
+   "text": [
+    "0.809"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "text",
+   "x": 50,
+   "y": 426,
+   "text": [
+    "差の大きさの一致"
+   ],
+   "size": 19,
+   "anchor": "start",
+   "weight": 500,
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 50,
+   "y": 436,
+   "w": 169,
+   "h": 26,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 229,
+   "y": 456,
+   "text": [
+    "0.705"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 500,
+   "muted": false
+  },
+  {
+   "type": "text",
+   "x": 50,
+   "y": 502,
+   "text": [
+    "根拠のない差を付けた割合"
+   ],
+   "size": 19,
+   "anchor": "start",
+   "weight": 500,
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 50,
+   "y": 512,
+   "w": 174,
+   "h": 26,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 234,
+   "y": 532,
+   "text": [
+    "0.727"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 500,
+   "muted": false
+  },
+  {
+   "type": "box",
+   "x": 414,
+   "y": 20,
+   "w": 372,
+   "h": 560,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "icon",
+   "icon": "scale",
+   "x": 600,
+   "y": 85,
+   "size": 84,
+   "circle": true,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 165,
+   "text": [
+    "差の大きさも保ちたい"
+   ],
+   "size": 23,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     600,
+     180
+    ],
+    [
+     600,
+     225
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 504,
+   "y": 275,
+   "size": 76,
+   "circle": true,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 572,
+   "y": 283,
+   "text": [
+    "Gemma-3-4B"
+   ],
+   "size": 24,
+   "anchor": "start",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "text",
+   "x": 444,
+   "y": 350,
+   "text": [
+    "順位の一致"
+   ],
+   "size": 19,
+   "anchor": "start",
+   "weight": 500,
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 444,
+   "y": 360,
+   "w": 183,
+   "h": 26,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 637,
+   "y": 380,
+   "text": [
+    "0.764"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 500,
+   "muted": false
+  },
+  {
+   "type": "text",
+   "x": 444,
+   "y": 426,
+   "text": [
+    "差の大きさの一致"
+   ],
+   "size": 19,
+   "anchor": "start",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "box",
+   "x": 444,
+   "y": 436,
+   "w": 174,
+   "h": 26,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 628,
+   "y": 456,
+   "text": [
+    "0.723"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "text",
+   "x": 444,
+   "y": 502,
+   "text": [
+    "根拠のない差を付けた割合"
+   ],
+   "size": 19,
+   "anchor": "start",
+   "weight": 500,
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 444,
+   "y": 512,
+   "w": 153,
+   "h": 26,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 607,
+   "y": 532,
+   "text": [
+    "0.636"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 500,
+   "muted": false
+  },
+  {
+   "type": "box",
+   "x": 808,
+   "y": 20,
+   "w": 372,
+   "h": 560,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "icon",
+   "icon": "quality_shield",
+   "x": 994,
+   "y": 85,
+   "size": 84,
+   "circle": true,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 994,
+   "y": 165,
+   "text": [
+    "根拠のない差を避けたい"
+   ],
+   "size": 23,
+   "anchor": "middle",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     994,
+     180
+    ],
+    [
+     994,
+     225
+    ]
+   ],
+   "dashed": false
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 898,
+   "y": 275,
+   "size": 76,
+   "circle": true,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 966,
+   "y": 283,
+   "text": [
+    "DeepSeek-v3.2"
+   ],
+   "size": 24,
+   "anchor": "start",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "text",
+   "x": 838,
+   "y": 350,
+   "text": [
+    "順位の一致"
+   ],
+   "size": 19,
+   "anchor": "start",
+   "weight": 500,
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 838,
+   "y": 360,
+   "w": 192,
+   "h": 26,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 1040,
+   "y": 380,
+   "text": [
+    "0.800"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 500,
+   "muted": false
+  },
+  {
+   "type": "text",
+   "x": 838,
+   "y": 426,
+   "text": [
+    "差の大きさの一致"
+   ],
+   "size": 19,
+   "anchor": "start",
+   "weight": 500,
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 838,
+   "y": 436,
+   "w": 138,
+   "h": 26,
+   "highlight": false,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 986,
+   "y": 456,
+   "text": [
+    "0.576"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 500,
+   "muted": false
+  },
+  {
+   "type": "text",
+   "x": 838,
+   "y": 502,
+   "text": [
+    "根拠のない差を付けた割合"
+   ],
+   "size": 19,
+   "anchor": "start",
+   "weight": 700,
+   "muted": false
+  },
+  {
+   "type": "box",
+   "x": 838,
+   "y": 512,
+   "w": 44,
+   "h": 26,
+   "highlight": true,
+   "dashed": false
+  },
+  {
+   "type": "text",
+   "x": 892,
+   "y": 532,
+   "text": [
+    "0.182"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 700,
+   "muted": false
+  }
+ ]
+}
