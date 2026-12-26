@@ -1,0 +1,435 @@
+{
+ "w": 1200,
+ "h": 580,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 560,
+   "h": 540,
+   "highlight": false,
+   "label": "A　答えの文字で選ぶ"
+  },
+  {
+   "type": "box",
+   "x": 40,
+   "y": 79,
+   "w": 520,
+   "h": 236,
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 90,
+   "y": 115,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 138,
+   "y": 123,
+   "text": [
+    "C1"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 190,
+   "y": 115,
+   "size": 36
+  },
+  {
+   "type": "text",
+   "x": 300,
+   "y": 123,
+   "text": [
+    "「はい」"
+   ],
+   "size": 26,
+   "anchor": "middle"
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 90,
+   "y": 197,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 138,
+   "y": 205,
+   "text": [
+    "C2"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 190,
+   "y": 197,
+   "size": 36
+  },
+  {
+   "type": "text",
+   "x": 300,
+   "y": 205,
+   "text": [
+    "「はい」"
+   ],
+   "size": 26,
+   "anchor": "middle"
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 90,
+   "y": 279,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 138,
+   "y": 287,
+   "text": [
+    "C3"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 190,
+   "y": 279,
+   "size": 36
+  },
+  {
+   "type": "text",
+   "x": 300,
+   "y": 287,
+   "text": [
+    "「はい」"
+   ],
+   "size": 26,
+   "anchor": "middle"
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 90,
+   "y": 361,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 138,
+   "y": 369,
+   "text": [
+    "C4"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 190,
+   "y": 361,
+   "size": 36
+  },
+  {
+   "type": "text",
+   "x": 300,
+   "y": 369,
+   "text": [
+    "「いいえ」"
+   ],
+   "size": 26,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 550,
+   "y": 205,
+   "text": [
+    "3 枚が",
+    "同点"
+   ],
+   "size": 24,
+   "anchor": "end"
+  },
+  {
+   "type": "text",
+   "x": 300,
+   "y": 480,
+   "text": [
+    "3 枚から無作為に 1 枚を選ぶ"
+   ],
+   "size": 26,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 300,
+   "y": 522,
+   "text": [
+    "正しい画像が残るのは 3 回に 2 回"
+   ],
+   "size": 22,
+   "anchor": "middle",
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 620,
+   "y": 20,
+   "w": 560,
+   "h": 540,
+   "highlight": false,
+   "label": "B　「はい」の確率で選ぶ"
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 690,
+   "y": 115,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 738,
+   "y": 123,
+   "text": [
+    "C1"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 790,
+   "y": 115,
+   "size": 36
+  },
+  {
+   "type": "box",
+   "x": 825,
+   "y": 101,
+   "w": 172,
+   "h": 28
+  },
+  {
+   "type": "box",
+   "x": 825,
+   "y": 101,
+   "w": 172.0,
+   "h": 28,
+   "highlight": true
+  },
+  {
+   "type": "text",
+   "x": 1110,
+   "y": 123,
+   "text": [
+    "100.0 %"
+   ],
+   "size": 22,
+   "anchor": "end"
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 690,
+   "y": 197,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 738,
+   "y": 205,
+   "text": [
+    "C2"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 790,
+   "y": 197,
+   "size": 36
+  },
+  {
+   "type": "box",
+   "x": 825,
+   "y": 183,
+   "w": 172,
+   "h": 28
+  },
+  {
+   "type": "box",
+   "x": 825,
+   "y": 183,
+   "w": 168.904,
+   "h": 28,
+   "highlight": true
+  },
+  {
+   "type": "text",
+   "x": 1110,
+   "y": 205,
+   "text": [
+    "98.2 %"
+   ],
+   "size": 22,
+   "anchor": "end"
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 690,
+   "y": 279,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 738,
+   "y": 287,
+   "text": [
+    "C3"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 790,
+   "y": 279,
+   "size": 36
+  },
+  {
+   "type": "box",
+   "x": 825,
+   "y": 265,
+   "w": 172,
+   "h": 28
+  },
+  {
+   "type": "box",
+   "x": 825,
+   "y": 265,
+   "w": 116.78800000000001,
+   "h": 28,
+   "highlight": true
+  },
+  {
+   "type": "text",
+   "x": 1110,
+   "y": 287,
+   "text": [
+    "67.9 %"
+   ],
+   "size": 22,
+   "anchor": "end"
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 690,
+   "y": 361,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 738,
+   "y": 369,
+   "text": [
+    "C4"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 790,
+   "y": 361,
+   "size": 36
+  },
+  {
+   "type": "box",
+   "x": 825,
+   "y": 347,
+   "w": 172,
+   "h": 28
+  },
+  {
+   "type": "box",
+   "x": 825,
+   "y": 347,
+   "w": 5,
+   "h": 28,
+   "highlight": true
+  },
+  {
+   "type": "text",
+   "x": 1110,
+   "y": 369,
+   "text": [
+    "1.4 %"
+   ],
+   "size": 22,
+   "anchor": "end"
+  },
+  {
+   "type": "text",
+   "x": 1168,
+   "y": 123,
+   "text": [
+    "1 位"
+   ],
+   "size": 22,
+   "anchor": "end"
+  },
+  {
+   "type": "text",
+   "x": 900,
+   "y": 480,
+   "text": [
+    "確率が最も高い C1 を選ぶ"
+   ],
+   "size": 26,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 900,
+   "y": 522,
+   "text": [
+    "正しい画像が残る"
+   ],
+   "size": 22,
+   "anchor": "middle",
+   "muted": true
+  }
+ ]
+}

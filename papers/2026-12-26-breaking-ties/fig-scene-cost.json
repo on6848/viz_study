@@ -1,0 +1,184 @@
+{
+ "w": 1200,
+ "h": 460,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 370,
+   "h": 420,
+   "highlight": true,
+   "label": "全体を 1 回尋ねる"
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 205,
+   "y": 140,
+   "size": 100
+  },
+  {
+   "type": "text",
+   "x": 205,
+   "y": 250,
+   "text": [
+    "「お題を示しているか」"
+   ],
+   "size": 20,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 205,
+   "y": 300,
+   "text": [
+    "1 枚につき 1 回"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 205,
+   "y": 355,
+   "text": [
+    "到達度　0.587"
+   ],
+   "size": 28,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 205,
+   "y": 405,
+   "text": [
+    "基準"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 415,
+   "y": 20,
+   "w": 370,
+   "h": 420,
+   "highlight": false,
+   "label": "要素ごとに尋ねる"
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 600,
+   "y": 140,
+   "size": 100
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 250,
+   "text": [
+    "「鉢植えがあるか」「ソファは下か」"
+   ],
+   "size": 20,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 300,
+   "text": [
+    "1 枚につき平均 2.44 回"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 355,
+   "text": [
+    "到達度　0.616"
+   ],
+   "size": 28,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 405,
+   "text": [
+    "差は確かめられない"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 810,
+   "y": 20,
+   "w": 370,
+   "h": 420,
+   "highlight": false,
+   "label": "別の判定役と平均する"
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 920,
+   "y": 140,
+   "size": 100
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 1070,
+   "y": 140,
+   "size": 100
+  },
+  {
+   "type": "text",
+   "x": 995,
+   "y": 250,
+   "text": [
+    "同じ質問を 2 つの判定役に"
+   ],
+   "size": 20,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 995,
+   "y": 300,
+   "text": [
+    "1 枚につき 2 回"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 995,
+   "y": 355,
+   "text": [
+    "到達度　0.576"
+   ],
+   "size": 28,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 995,
+   "y": 405,
+   "text": [
+    "差は −0.010 で、同等とみなせる"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true
+  }
+ ]
+}

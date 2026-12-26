@@ -1,0 +1,235 @@
+{
+ "w": 1200,
+ "h": 450,
+ "items": [
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 90,
+   "y": 120,
+   "size": 80,
+   "circle": false,
+   "label": "C2"
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 90,
+   "y": 340,
+   "size": 80,
+   "circle": false,
+   "label": "C3"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    150,
+    120
+   ],
+   "to": [
+    250,
+    120
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 320,
+   "y": 120,
+   "size": 90
+  },
+  {
+   "type": "arrow",
+   "from": [
+    385,
+    120
+   ],
+   "to": [
+    475,
+    120
+   ]
+  },
+  {
+   "type": "box",
+   "x": 490,
+   "y": 98,
+   "w": 300,
+   "h": 44
+  },
+  {
+   "type": "box",
+   "x": 490,
+   "y": 98,
+   "w": 294.6,
+   "h": 44,
+   "highlight": true
+  },
+  {
+   "type": "text",
+   "x": 637.3,
+   "y": 128,
+   "text": [
+    "はい　98.2 %"
+   ],
+   "size": 22,
+   "anchor": "middle"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    800,
+    120
+   ],
+   "to": [
+    910,
+    120
+   ]
+  },
+  {
+   "type": "bubble",
+   "x": 930,
+   "y": 88,
+   "w": 200,
+   "text": [
+    "「はい」"
+   ]
+  },
+  {
+   "type": "arrow",
+   "from": [
+    150,
+    340
+   ],
+   "to": [
+    250,
+    340
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 320,
+   "y": 340,
+   "size": 90
+  },
+  {
+   "type": "arrow",
+   "from": [
+    385,
+    340
+   ],
+   "to": [
+    475,
+    340
+   ]
+  },
+  {
+   "type": "box",
+   "x": 490,
+   "y": 318,
+   "w": 300,
+   "h": 44
+  },
+  {
+   "type": "box",
+   "x": 490,
+   "y": 318,
+   "w": 203.7,
+   "h": 44,
+   "highlight": true
+  },
+  {
+   "type": "text",
+   "x": 591.85,
+   "y": 348,
+   "text": [
+    "はい　67.9 %"
+   ],
+   "size": 22,
+   "anchor": "middle"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    800,
+    340
+   ],
+   "to": [
+    910,
+    340
+   ]
+  },
+  {
+   "type": "bubble",
+   "x": 930,
+   "y": 308,
+   "w": 200,
+   "text": [
+    "「はい」"
+   ]
+  },
+  {
+   "type": "text",
+   "x": 320,
+   "y": 30,
+   "text": [
+    "判定役の AI"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 640,
+   "y": 30,
+   "text": [
+    "「はい」の確率"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 1030,
+   "y": 30,
+   "text": [
+    "答えの文字"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 640,
+   "y": 250,
+   "text": [
+    "境目は 50 %"
+   ],
+   "size": 22,
+   "anchor": "middle",
+   "muted": true
+  },
+  {
+   "type": "arrow",
+   "from": [
+    640,
+    262
+   ],
+   "to": [
+    640,
+    314
+   ]
+  },
+  {
+   "type": "text",
+   "x": 1030,
+   "y": 215,
+   "text": [
+    "確率の差が",
+    "文字では消える"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  }
+ ]
+}

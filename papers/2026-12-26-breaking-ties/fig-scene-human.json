@@ -1,0 +1,165 @@
+{
+ "w": 1200,
+ "h": 470,
+ "items": [
+  {
+   "type": "icon",
+   "icon": "camera",
+   "x": 110,
+   "y": 130,
+   "size": 84,
+   "label": "物体検出器"
+  },
+  {
+   "type": "box",
+   "x": 300,
+   "y": 100,
+   "w": 731,
+   "h": 80,
+   "highlight": true
+  },
+  {
+   "type": "text",
+   "x": 665.5,
+   "y": 149,
+   "text": [
+    "43 組"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  },
+  {
+   "type": "box",
+   "x": 1031,
+   "y": 100,
+   "w": 119,
+   "h": 80,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 1090.5,
+   "y": 149,
+   "text": [
+    "7 組"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 665.5,
+   "y": 70,
+   "text": [
+    "確率で選んだ画像のほうが良い"
+   ],
+   "size": 22,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 1090.5,
+   "y": 45,
+   "text": [
+    "同点の別の",
+    "画像のほうが良い"
+   ],
+   "size": 20,
+   "anchor": "middle"
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 110,
+   "y": 320,
+   "size": 84,
+   "label": "人（著者の 1 人）"
+  },
+  {
+   "type": "box",
+   "x": 300,
+   "y": 290,
+   "w": 170,
+   "h": 80,
+   "highlight": true
+  },
+  {
+   "type": "text",
+   "x": 385.0,
+   "y": 339,
+   "text": [
+    "10 組"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  },
+  {
+   "type": "box",
+   "x": 470,
+   "y": 290,
+   "w": 663,
+   "h": 80,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 801.5,
+   "y": 339,
+   "text": [
+    "39 組"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  },
+  {
+   "type": "box",
+   "x": 1133,
+   "y": 290,
+   "w": 17,
+   "h": 80,
+   "highlight": false
+  },
+  {
+   "type": "text",
+   "x": 1141.5,
+   "y": 339,
+   "text": [
+    "1"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 385,
+   "y": 418,
+   "text": [
+    "確率で選んだ",
+    "画像のほうが良い"
+   ],
+   "size": 20,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 801.5,
+   "y": 418,
+   "text": [
+    "2 枚とも同じ判定"
+   ],
+   "size": 22,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 1100,
+   "y": 418,
+   "text": [
+    "同点の別の",
+    "画像のほうが良い"
+   ],
+   "size": 20,
+   "anchor": "middle"
+  }
+ ]
+}

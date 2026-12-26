@@ -97,5 +97,14 @@
     "arxivUrl": "https://arxiv.org/abs/2612.34382",
     "oneLiner": "文章を採点する AI を人の採点との相関係数のみで選ぶと、点の差の付け方の誤りを見落とすことを示し、人の採点の細かさ・AI の点の付け方・使う目的の順に点検して、選べない場合は選ばない手順を提案した論文。",
     "tags": ["LLM-as-a-Judge", "Evaluation", "Psychometrics"]
+  },
+  {
+    "slug": "2026-12-26-breaking-ties",
+    "date": "2026-12-26",
+    "title": "Breaking Ties for Free: Probability Read-Outs of Open Multimodal Judges for Best-of-N Text-to-Image Selection",
+    "authors": "Thai & Le, 2026",
+    "arxivUrl": "https://arxiv.org/abs/2612.31920",
+    "oneLiner": "複数の生成画像から 1 枚を選ぶ判定役の AI について、答えの文字の代わりに「はい」の確率を読むと、追加の判定なしで同点が解消し、正解の割合が 3.2〜4.0 ポイント上がることを測定した論文。",
+    "tags": ["Vision-Language Models", "LLM-as-a-Judge", "Text-to-Image"]
   }
 ]

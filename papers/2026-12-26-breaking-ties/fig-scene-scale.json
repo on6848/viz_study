@@ -1,0 +1,206 @@
+{
+ "w": 1200,
+ "h": 420,
+ "items": [
+  {
+   "type": "box",
+   "x": 564,
+   "y": 205,
+   "w": 128,
+   "h": 50,
+   "highlight": true
+  },
+  {
+   "type": "arrow",
+   "from": [
+    70,
+    300
+   ],
+   "to": [
+    1150,
+    300
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "question",
+   "x": 236,
+   "y": 120,
+   "size": 64,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 236,
+   "y": 30,
+   "text": [
+    "無作為に",
+    "選ぶ"
+   ],
+   "size": 21,
+   "anchor": "middle"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    236,
+    165
+   ],
+   "to": [
+    236,
+    298
+   ]
+  },
+  {
+   "type": "text",
+   "x": 236,
+   "y": 340,
+   "text": [
+    "58.4 %"
+   ],
+   "size": 26,
+   "anchor": "middle"
+  },
+  {
+   "type": "icon",
+   "icon": "chat",
+   "x": 564,
+   "y": 120,
+   "size": 64,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 564,
+   "y": 30,
+   "text": [
+    "答えの文字",
+    "で選ぶ"
+   ],
+   "size": 21,
+   "anchor": "middle"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    564,
+    165
+   ],
+   "to": [
+    564,
+    298
+   ]
+  },
+  {
+   "type": "text",
+   "x": 564,
+   "y": 340,
+   "text": [
+    "66.6 %"
+   ],
+   "size": 26,
+   "anchor": "middle"
+  },
+  {
+   "type": "icon",
+   "icon": "ds_probability_dist",
+   "x": 692,
+   "y": 120,
+   "size": 64,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 692,
+   "y": 30,
+   "text": [
+    "確率で",
+    "選ぶ"
+   ],
+   "size": 21,
+   "anchor": "middle"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    692,
+    165
+   ],
+   "to": [
+    692,
+    298
+   ]
+  },
+  {
+   "type": "text",
+   "x": 692,
+   "y": 340,
+   "text": [
+    "69.8 %"
+   ],
+   "size": 26,
+   "anchor": "middle"
+  },
+  {
+   "type": "icon",
+   "icon": "check",
+   "x": 1024,
+   "y": 120,
+   "size": 64,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 1024,
+   "y": 30,
+   "text": [
+    "正解を知る者",
+    "が選ぶ"
+   ],
+   "size": 21,
+   "anchor": "middle"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    1024,
+    165
+   ],
+   "to": [
+    1024,
+    298
+   ]
+  },
+  {
+   "type": "text",
+   "x": 1024,
+   "y": 340,
+   "text": [
+    "78.1 %"
+   ],
+   "size": 26,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 610,
+   "y": 395,
+   "text": [
+    "選んだ画像がお題どおりである割合（横軸は 55〜80 % の範囲を表示）"
+   ],
+   "size": 22,
+   "anchor": "middle",
+   "muted": true
+  },
+  {
+   "type": "text",
+   "x": 628,
+   "y": 238,
+   "text": [
+    "＋3.2"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "w": 1200,
+ "h": 400,
+ "items": [
+  {
+   "type": "icon",
+   "icon": "generative_ai",
+   "x": 110,
+   "y": 230,
+   "size": 110,
+   "label": "画像を作る AI"
+  },
+  {
+   "type": "bubble",
+   "x": 20,
+   "y": 30,
+   "w": 300,
+   "text": [
+    "お題「鉢植えの下に",
+    "あるソファの写真」"
+   ],
+   "tail": [
+    110,
+    155
+   ]
+  },
+  {
+   "type": "arrow",
+   "from": [
+    190,
+    230
+   ],
+   "to": [
+    330,
+    230
+   ],
+   "label": "4 枚作る"
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 400,
+   "y": 170,
+   "size": 80,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 520,
+   "y": 170,
+   "size": 80,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 400,
+   "y": 300,
+   "size": 80,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 520,
+   "y": 300,
+   "size": 80,
+   "circle": false
+  },
+  {
+   "type": "box",
+   "x": 340,
+   "y": 100,
+   "w": 240,
+   "h": 270,
+   "dashed": true
+  },
+  {
+   "type": "arrow",
+   "from": [
+    590,
+    230
+   ],
+   "to": [
+    740,
+    230
+   ],
+   "label": "1 枚ずつ"
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 820,
+   "y": 230,
+   "size": 120,
+   "label": "判定役の AI"
+  },
+  {
+   "type": "bubble",
+   "x": 690,
+   "y": 30,
+   "w": 300,
+   "text": [
+    "この画像はお題を",
+    "示しているか"
+   ],
+   "tail": [
+    820,
+    150
+   ]
+  },
+  {
+   "type": "arrow",
+   "from": [
+    905,
+    230
+   ],
+   "to": [
+    1010,
+    230
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 1090,
+   "y": 230,
+   "size": 110,
+   "highlight": true,
+   "label": "残す 1 枚"
+  }
+ ]
+}
