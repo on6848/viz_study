@@ -1,0 +1,232 @@
+{
+ "w": 1200,
+ "h": 480,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 15,
+   "w": 1160,
+   "h": 222,
+   "label": "訓練前の AI が助言",
+   "highlight": false
+  },
+  {
+   "type": "icon",
+   "icon": "generative_ai",
+   "x": 130,
+   "y": 130,
+   "size": 80
+  },
+  {
+   "type": "arrow",
+   "from": [
+    190,
+    125
+   ],
+   "to": [
+    350,
+    125
+   ],
+   "label": "図"
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 420,
+   "y": 130,
+   "size": 80
+  },
+  {
+   "type": "arrow",
+   "from": [
+    350,
+    160
+   ],
+   "to": [
+    190,
+    160
+   ]
+  },
+  {
+   "type": "text",
+   "x": 270,
+   "y": 195,
+   "text": [
+    "助言"
+   ],
+   "size": 20,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 130,
+   "y": 210,
+   "text": [
+    "図を作る AI"
+   ],
+   "size": 20,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 420,
+   "y": 210,
+   "text": [
+    "助言する AI"
+   ],
+   "size": 20,
+   "anchor": "middle"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    490,
+    140
+   ],
+   "to": [
+    640,
+    140
+   ],
+   "label": "作り直す"
+  },
+  {
+   "type": "icon",
+   "icon": "bar_chart",
+   "x": 710,
+   "y": 140,
+   "size": 80
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 810,
+   "y": 140,
+   "size": 46
+  },
+  {
+   "type": "text",
+   "x": 1000,
+   "y": 137,
+   "text": [
+    "図の点数が",
+    "平均 2.39 点下がる"
+   ],
+   "size": 26,
+   "anchor": "middle"
+  },
+  {
+   "type": "box",
+   "x": 20,
+   "y": 250,
+   "w": 1160,
+   "h": 222,
+   "label": "訓練後の AI（VisJudge）が助言",
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "generative_ai",
+   "x": 130,
+   "y": 365,
+   "size": 80
+  },
+  {
+   "type": "arrow",
+   "from": [
+    190,
+    360
+   ],
+   "to": [
+    350,
+    360
+   ],
+   "label": "図"
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 420,
+   "y": 365,
+   "size": 80
+  },
+  {
+   "type": "arrow",
+   "from": [
+    350,
+    395
+   ],
+   "to": [
+    190,
+    395
+   ]
+  },
+  {
+   "type": "text",
+   "x": 270,
+   "y": 430,
+   "text": [
+    "助言"
+   ],
+   "size": 20,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 130,
+   "y": 445,
+   "text": [
+    "図を作る AI"
+   ],
+   "size": 20,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 420,
+   "y": 445,
+   "text": [
+    "助言する AI"
+   ],
+   "size": 20,
+   "anchor": "middle"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    490,
+    375
+   ],
+   "to": [
+    640,
+    375
+   ],
+   "label": "作り直す"
+  },
+  {
+   "type": "icon",
+   "icon": "bar_chart",
+   "x": 710,
+   "y": 375,
+   "size": 80
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 810,
+   "y": 375,
+   "size": 46
+  },
+  {
+   "type": "text",
+   "x": 1000,
+   "y": 372,
+   "text": [
+    "図の点数が",
+    "平均 6.07 点上がる"
+   ],
+   "size": 26,
+   "anchor": "middle"
+  }
+ ]
+}

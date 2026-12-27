@@ -1,0 +1,171 @@
+{
+ "w": 1200,
+ "h": 470,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 370,
+   "h": 430,
+   "label": "忠実さ"
+  },
+  {
+   "type": "icon",
+   "icon": "scale",
+   "x": 205,
+   "y": 140,
+   "size": 100
+  },
+  {
+   "type": "text",
+   "x": 205,
+   "y": 235,
+   "text": [
+    "図の見た目は、",
+    "データの値と合っているか"
+   ],
+   "size": 22,
+   "anchor": "middle"
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 60,
+   "y": 330,
+   "size": 36
+  },
+  {
+   "type": "text",
+   "x": 220,
+   "y": 325,
+   "text": [
+    "目盛りが 0 から始まらず、",
+    "棒の差が大きく見える"
+   ],
+   "size": 20,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 205,
+   "y": 415,
+   "text": [
+    "評価項目：1 つ"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 415,
+   "y": 20,
+   "w": 370,
+   "h": 430,
+   "label": "伝わりやすさ"
+  },
+  {
+   "type": "icon",
+   "icon": "chat",
+   "x": 600,
+   "y": 140,
+   "size": 100
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 235,
+   "text": [
+    "読み手は、図の内容を",
+    "読み取れるか"
+   ],
+   "size": 22,
+   "anchor": "middle"
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 455,
+   "y": 330,
+   "size": 36
+  },
+  {
+   "type": "text",
+   "x": 615,
+   "y": 325,
+   "text": [
+    "時間の軸の名前がなく、",
+    "いつの値か分からない"
+   ],
+   "size": 20,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 415,
+   "text": [
+    "評価項目：2 つ"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true
+  },
+  {
+   "type": "box",
+   "x": 810,
+   "y": 20,
+   "w": 370,
+   "h": 430,
+   "label": "美しさ"
+  },
+  {
+   "type": "icon",
+   "icon": "eye",
+   "x": 995,
+   "y": 140,
+   "size": 100
+  },
+  {
+   "type": "text",
+   "x": 995,
+   "y": 235,
+   "text": [
+    "様式・配置・配色は",
+    "整っているか"
+   ],
+   "size": 22,
+   "anchor": "middle"
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 850,
+   "y": 330,
+   "size": 36
+  },
+  {
+   "type": "text",
+   "x": 1010,
+   "y": 325,
+   "text": [
+    "大きさの違う要素が",
+    "雑然と並ぶ"
+   ],
+   "size": 20,
+   "anchor": "middle"
+  },
+  {
+   "type": "text",
+   "x": 995,
+   "y": 415,
+   "text": [
+    "評価項目：3 つ"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "w": 1200,
+ "h": 430,
+ "items": [
+  {
+   "type": "icon",
+   "icon": "web_search",
+   "x": 110,
+   "y": 160,
+   "size": 100,
+   "label": "Web の画像",
+   "sub": "30 万枚以上"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    180,
+    160
+   ],
+   "to": [
+    300,
+    160
+   ],
+   "label": "選別"
+  },
+  {
+   "type": "icon",
+   "icon": "bar_chart",
+   "x": 380,
+   "y": 160,
+   "size": 100,
+   "label": "評価する図",
+   "sub": "3,090 枚"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    450,
+    160
+   ],
+   "to": [
+    580,
+    160
+   ],
+   "label": "採点"
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 630,
+   "y": 160,
+   "size": 70,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 700,
+   "y": 160,
+   "size": 70,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 770,
+   "y": 160,
+   "size": 70,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 700,
+   "y": 245,
+   "text": [
+    "1 枚を 3 人が採点"
+   ],
+   "size": 24,
+   "anchor": "middle",
+   "weight": 700
+  },
+  {
+   "type": "text",
+   "x": 700,
+   "y": 280,
+   "text": [
+    "6 項目、1〜5 点"
+   ],
+   "size": 20,
+   "anchor": "middle",
+   "muted": true
+  },
+  {
+   "type": "arrow",
+   "from": [
+    820,
+    160
+   ],
+   "to": [
+    930,
+    160
+   ],
+   "label": "点検"
+  },
+  {
+   "type": "icon",
+   "icon": "rs_human_check",
+   "x": 1030,
+   "y": 160,
+   "size": 110,
+   "highlight": true,
+   "label": "専門家 3 人",
+   "sub": "点を確定する"
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 390,
+   "text": [
+    "人の点を基準にして、AI の点とのずれを測る"
+   ],
+   "size": 24,
+   "anchor": "middle"
+  }
+ ]
+}

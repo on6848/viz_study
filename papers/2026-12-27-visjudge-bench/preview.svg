@@ -1,0 +1,8 @@
+<svg viewBox="0 0 260 84" preserveAspectRatio="xMidYMid meet" role="presentation" aria-hidden="true">
+  <!-- Dot rows against the human score, as in demo.js: Figure 6 (left) of the paper. Axis 1-5 mapped to x 24-236. -->
+  <g stroke="var(--gridline)"><line x1="24" y1="8" x2="24" y2="76"/><line x1="77" y1="8" x2="77" y2="76"/><line x1="130" y1="8" x2="130" y2="76"/><line x1="183" y1="8" x2="183" y2="76"/><line x1="236" y1="8" x2="236" y2="76"/></g>
+  <g stroke="var(--text-muted)" stroke-width="2" opacity="0.55"><line x1="59.5" y1="15" x2="165.5" y2="15"/><line x1="59.5" y1="29" x2="147.5" y2="29"/><line x1="59.5" y1="43" x2="139" y2="43"/><line x1="59.5" y1="57" x2="134.2" y2="57"/></g>
+  <g fill="var(--text-muted)"><circle cx="165.5" cy="15" r="4.5"/><circle cx="147.5" cy="29" r="4.5"/><circle cx="139" cy="43" r="4.5"/><circle cx="134.2" cy="57" r="4.5"/></g>
+  <line x1="59.5" y1="71" x2="77" y2="71" stroke="var(--series-1)" stroke-width="2"/><circle cx="77" cy="71" r="5" fill="var(--series-1)"/>
+  <line x1="59.5" y1="6" x2="59.5" y2="78" stroke="var(--text-primary)" stroke-width="2"/>
+</svg>

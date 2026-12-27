@@ -1,0 +1,128 @@
+{
+ "w": 1200,
+ "h": 430,
+ "items": [
+  {
+   "type": "icon",
+   "icon": "bar_chart",
+   "x": 110,
+   "y": 150,
+   "size": 100,
+   "label": "図"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    180,
+    150
+   ],
+   "to": [
+    320,
+    150
+   ],
+   "label": "見せる"
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm",
+   "x": 410,
+   "y": 150,
+   "size": 110,
+   "highlight": true,
+   "label": "採点を学ぶ AI"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    485,
+    150
+   ],
+   "to": [
+    650,
+    150
+   ],
+   "label": "採点する"
+  },
+  {
+   "type": "text",
+   "x": 720,
+   "y": 160,
+   "text": [
+    "AI の点"
+   ],
+   "size": 28,
+   "anchor": "middle",
+   "weight": 700
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 1090,
+   "y": 150,
+   "size": 90,
+   "label": "人の点"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    1025,
+    150
+   ],
+   "to": [
+    960,
+    150
+   ]
+  },
+  {
+   "type": "arrow",
+   "from": [
+    790,
+    150
+   ],
+   "to": [
+    850,
+    150
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "scale",
+   "x": 905,
+   "y": 150,
+   "size": 80,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 905,
+   "y": 225,
+   "text": [
+    "差を測る"
+   ],
+   "size": 22,
+   "anchor": "middle"
+  },
+  {
+   "type": "arrow",
+   "points": [
+    [
+     905,
+     245
+    ],
+    [
+     905,
+     370
+    ],
+    [
+     410,
+     370
+    ],
+    [
+     410,
+     285
+    ]
+   ],
+   "label": "差が小さいほど、高い報酬を与える"
+  }
+ ]
+}

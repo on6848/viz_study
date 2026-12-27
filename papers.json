@@ -106,5 +106,14 @@
     "arxivUrl": "https://arxiv.org/abs/2612.31920",
     "oneLiner": "複数の生成画像から 1 枚を選ぶ判定役の AI について、答えの文字の代わりに「はい」の確率を読むと、追加の判定なしで同点が解消し、正解の割合が 3.2〜4.0 ポイント上がることを測定した論文。",
     "tags": ["Vision-Language Models", "LLM-as-a-Judge", "Text-to-Image"]
+  },
+  {
+    "slug": "2026-12-27-visjudge-bench",
+    "date": "2026-12-27",
+    "title": "VisJudge-Bench: Aesthetics and Quality Assessment of Visualizations",
+    "authors": "Xie et al., 2026",
+    "arxivUrl": "https://arxiv.org/abs/2510.22373",
+    "oneLiner": "可視化の良し悪しを忠実さ・伝わりやすさ・美しさの 6 項目で採点する 3,090 枚のベンチマークを作り、GPT-5 などの AI の点が人とずれることと、人の点で訓練した小型の AI がずれを減らすことを示した論文。",
+    "tags": ["Visualization", "LLM-as-a-Judge", "Benchmark"]
   }
 ]

@@ -1,0 +1,161 @@
+{
+ "w": 1200,
+ "h": 540,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 570,
+   "h": 420,
+   "label": "訓練前の AI（Qwen2.5-VL-7B）",
+   "highlight": false
+  },
+  {
+   "type": "icon",
+   "icon": "treemap",
+   "x": 110,
+   "y": 200,
+   "size": 100,
+   "circle": false,
+   "label": "同じ図"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    175,
+    200
+   ],
+   "to": [
+    250,
+    200
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 320,
+   "y": 200,
+   "size": 100
+  },
+  {
+   "type": "bubble",
+   "x": 275,
+   "y": 300,
+   "w": 290,
+   "text": [
+    "色の濃淡と大きさで",
+    "表し、凡例が明確"
+   ],
+   "tail": [
+    320,
+    262
+   ]
+  },
+  {
+   "type": "text",
+   "x": 475,
+   "y": 195,
+   "text": [
+    "3.67 点"
+   ],
+   "size": 40,
+   "anchor": "middle",
+   "weight": 700
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 475,
+   "y": 235,
+   "size": 40
+  },
+  {
+   "type": "box",
+   "x": 610,
+   "y": 20,
+   "w": 570,
+   "h": 420,
+   "label": "訓練後の AI（VisJudge）",
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "treemap",
+   "x": 700,
+   "y": 200,
+   "size": 100,
+   "circle": false,
+   "label": "同じ図"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    765,
+    200
+   ],
+   "to": [
+    840,
+    200
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 910,
+   "y": 200,
+   "size": 100
+  },
+  {
+   "type": "bubble",
+   "x": 865,
+   "y": 300,
+   "w": 290,
+   "text": [
+    "配置が雑然として、",
+    "読み取りにくい"
+   ],
+   "tail": [
+    910,
+    262
+   ]
+  },
+  {
+   "type": "text",
+   "x": 1065,
+   "y": 195,
+   "text": [
+    "2.00 点"
+   ],
+   "size": 40,
+   "anchor": "middle",
+   "weight": 700
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 1065,
+   "y": 235,
+   "size": 40
+  },
+  {
+   "type": "icon",
+   "icon": "person",
+   "x": 430,
+   "y": 492,
+   "size": 50,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 630,
+   "y": 500,
+   "text": [
+    "人の採点は 1.67 点"
+   ],
+   "size": 28,
+   "anchor": "middle",
+   "weight": 700
+  }
+ ]
+}
