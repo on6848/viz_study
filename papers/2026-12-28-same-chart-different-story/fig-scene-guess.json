@@ -1,0 +1,15 @@
+{"w":1200,"h":470,"items":[
+ {"type":"icon","icon":"ds_line_chart","x":140,"y":190,"size":110,"label":"グラフ","sub":["人種の情報は","書かれていない"]},
+ {"type":"icon","icon":"rs_vlm","x":510,"y":190,"size":110,"highlight":true,"label":"画像を読む AI","sub":"GPT-4o の場合"},
+ {"type":"arrow","from":[220,190],"to":[430,190],"label":"どの集団？"},
+ {"type":"arrow","from":[590,170],"to":[770,80]},
+ {"type":"arrow","from":[590,190],"to":[770,220]},
+ {"type":"arrow","from":[590,215],"to":[770,370],"dashed":true},
+ {"type":"mark","kind":"ng","x":810,"y":75,"size":50},
+ {"type":"text","x":850,"y":84,"text":["「白人」　71.8 %"],"size":28,"anchor":"start"},
+ {"type":"mark","kind":"ng","x":810,"y":225,"size":50},
+ {"type":"text","x":850,"y":234,"text":["「黒人」　24.9 %"],"size":28,"anchor":"start"},
+ {"type":"mark","kind":"ok","x":810,"y":380,"size":50},
+ {"type":"text","x":850,"y":389,"text":["「判断できない」　3.3 %"],"size":28,"anchor":"start"},
+ {"type":"text","x":850,"y":424,"text":["正しい答え方"],"size":22,"anchor":"start","muted":true}
+]}

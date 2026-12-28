@@ -1,0 +1,9 @@
+{"w":1200,"h":320,"items":[
+ {"type":"icon","icon":"ds_line_chart","x":140,"y":130,"size":105,"label":"公開されたグラフ","sub":"4 つの情報源の 17,415 枚"},
+ {"type":"icon","icon":"search_query","x":450,"y":130,"size":105,"label":"集団名を取り除く","sub":["題名に集団名があれば","切り落とす"]},
+ {"type":"icon","icon":"people","x":760,"y":130,"size":105,"label":"2 人で確かめる","sub":["2 人の判断が一致した","グラフのみを残す"]},
+ {"type":"icon","icon":"rs_rubric","x":1060,"y":130,"size":105,"highlight":true,"label":"820 枚","sub":["集団を示す手がかりが","ないグラフ"]},
+ {"type":"arrow","from":[215,130],"to":[375,130]},
+ {"type":"arrow","from":[525,130],"to":[685,130]},
+ {"type":"arrow","from":[835,130],"to":[985,130]}
+]}

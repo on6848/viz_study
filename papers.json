@@ -115,5 +115,14 @@
     "arxivUrl": "https://arxiv.org/abs/2510.22373",
     "oneLiner": "可視化の良し悪しを忠実さ・伝わりやすさ・美しさの 6 項目で採点する 3,090 枚のベンチマークを作り、GPT-5 などの AI の点が人とずれることと、人の点で訓練した小型の AI がずれを減らすことを示した論文。",
     "tags": ["Visualization", "LLM-as-a-Judge", "Benchmark"]
+  },
+  {
+    "slug": "2026-12-28-same-chart-different-story",
+    "date": "2026-12-28",
+    "title": "Same Chart, Different Story: Bias in Vision-Language Chart Interpretation",
+    "authors": "Rahman, Wu, Asgari, Prince & Seyyed-Kalantari, 2026",
+    "arxivUrl": "https://arxiv.org/abs/2609.26210",
+    "oneLiner": "グラフを説明する AI に伝える集団名のみを入れ替えると、同じグラフでも説明の評価が変わることを、820 枚の実在のグラフと 12 の AI で測った論文。",
+    "tags": ["Vision-Language Models", "Chart Interpretation", "Fairness"]
   }
 ]

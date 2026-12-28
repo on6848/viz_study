@@ -1,0 +1,7 @@
+{"w":1200,"h":280,"items":[
+ {"type":"icon","icon":"ds_line_chart","x":150,"y":120,"size":110,"label":"グラフ","sub":"失業率の推移など"},
+ {"type":"icon","icon":"rs_vlm","x":590,"y":120,"size":110,"highlight":true,"label":"画像を読む AI","sub":"グラフを読み、文章を書く"},
+ {"type":"icon","icon":"person","x":1040,"y":120,"size":110,"label":"読み手","sub":"説明の文章で状況を判断"},
+ {"type":"arrow","from":[230,120],"to":[510,120],"label":"「説明して」"},
+ {"type":"arrow","from":[670,120],"to":[960,120],"label":"説明の文章"}
+]}

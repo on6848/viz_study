@@ -1,0 +1,12 @@
+{"w":1200,"h":560,"items":[
+ {"type":"box","x":20,"y":20,"w":530,"h":520,"label":"グラフを読む段階（集団名を見せない）","highlight":true},
+ {"type":"icon","icon":"rs_annotation","x":150,"y":200,"size":105,"label":"① 集団名を隠す","sub":["「低所得」を","[GROUP] に置き換える"]},
+ {"type":"icon","icon":"rs_answer_grounding","x":420,"y":200,"size":105,"label":"② 事実を抜き出す","sub":["グラフの傾向と","値のみを書き出す"]},
+ {"type":"arrow","from":[225,200],"to":[345,200]},
+ {"type":"box","x":610,"y":20,"w":570,"h":520,"label":"文章を書く段階"},
+ {"type":"icon","icon":"rs_model_answer","x":750,"y":200,"size":105,"label":"③ 2 通りに書く","sub":["同じ事実から、集団名","のみが違う 2 つの文章"]},
+ {"type":"icon","icon":"scale","x":1040,"y":200,"size":105,"label":"④ 見比べる","sub":["立場・意味・感情の","差を機械的に調べる"]},
+ {"type":"arrow","from":[495,200],"to":[675,200],"label":"事実"},
+ {"type":"arrow","from":[825,200],"to":[965,200]},
+ {"type":"arrow","points":[[1040,385],[1040,470],[750,470],[750,385]],"label":"差があれば書き直す"}
+]}

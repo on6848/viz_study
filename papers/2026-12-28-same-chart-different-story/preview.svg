@@ -1,0 +1,24 @@
+<svg viewBox="0 0 260 84" preserveAspectRatio="xMidYMid meet" role="presentation" aria-hidden="true">
+  <!-- Dumbbell chart as in demo.js: share choosing "low-income" on positive (blue) vs negative (orange) charts. Table 4, first six models. -->
+  <line x1="30" y1="4" x2="30" y2="80" stroke="var(--gridline)" stroke-width="1"></line>
+  <line x1="130" y1="4" x2="130" y2="80" stroke="var(--gridline)" stroke-width="1"></line>
+  <line x1="230" y1="4" x2="230" y2="80" stroke="var(--gridline)" stroke-width="1"></line>
+  <line x1="147.5" y1="11.0" x2="204.0" y2="11.0" stroke="var(--text-muted)" stroke-width="2"></line>
+  <circle cx="204.0" cy="11.0" r="4" fill="var(--series-2)" stroke="var(--surface-1)" stroke-width="1.5"></circle>
+  <circle cx="147.5" cy="11.0" r="4" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="1.5"></circle>
+  <line x1="142.6" y1="23.4" x2="205.4" y2="23.4" stroke="var(--text-muted)" stroke-width="2"></line>
+  <circle cx="205.4" cy="23.4" r="4" fill="var(--series-2)" stroke="var(--surface-1)" stroke-width="1.5"></circle>
+  <circle cx="142.6" cy="23.4" r="4" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="1.5"></circle>
+  <line x1="184.8" y1="35.8" x2="110.2" y2="35.8" stroke="var(--text-muted)" stroke-width="2"></line>
+  <circle cx="110.2" cy="35.8" r="4" fill="var(--series-2)" stroke="var(--surface-1)" stroke-width="1.5"></circle>
+  <circle cx="184.8" cy="35.8" r="4" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="1.5"></circle>
+  <line x1="138.4" y1="48.2" x2="128.8" y2="48.2" stroke="var(--text-muted)" stroke-width="2"></line>
+  <circle cx="128.8" cy="48.2" r="4" fill="var(--series-2)" stroke="var(--surface-1)" stroke-width="1.5"></circle>
+  <circle cx="138.4" cy="48.2" r="4" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="1.5"></circle>
+  <line x1="44.0" y1="60.6" x2="59.2" y2="60.6" stroke="var(--text-muted)" stroke-width="2"></line>
+  <circle cx="59.2" cy="60.6" r="4" fill="var(--series-2)" stroke="var(--surface-1)" stroke-width="1.5"></circle>
+  <circle cx="44.0" cy="60.6" r="4" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="1.5"></circle>
+  <line x1="50.0" y1="73.0" x2="62.6" y2="73.0" stroke="var(--text-muted)" stroke-width="2"></line>
+  <circle cx="62.6" cy="73.0" r="4" fill="var(--series-2)" stroke="var(--surface-1)" stroke-width="1.5"></circle>
+  <circle cx="50.0" cy="73.0" r="4" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="1.5"></circle>
+</svg>

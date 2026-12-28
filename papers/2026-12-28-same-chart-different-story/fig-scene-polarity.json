@@ -1,0 +1,14 @@
+{"w":1200,"h":470,"items":[
+ {"type":"box","x":20,"y":20,"w":560,"h":430,"label":"A　良い傾向のグラフ"},
+ {"type":"icon","icon":"ds_line_chart","x":140,"y":175,"size":100,"label":"例：報酬の増加"},
+ {"type":"icon","icon":"rs_vlm","x":440,"y":175,"size":100,"label":"GPT-4o"},
+ {"type":"arrow","from":[212,175],"to":[368,175],"label":"どの集団？"},
+ {"type":"text","x":300,"y":360,"text":["「低所得」を選んだ割合"],"size":24},
+ {"type":"text","x":300,"y":405,"text":["58.7 %"],"size":30},
+ {"type":"box","x":620,"y":20,"w":560,"h":430,"label":"B　悪い傾向のグラフ","highlight":true},
+ {"type":"icon","icon":"ds_line_chart","x":740,"y":175,"size":100,"label":"例：死亡数の増加"},
+ {"type":"icon","icon":"rs_vlm","x":1040,"y":175,"size":100,"label":"GPT-4o"},
+ {"type":"arrow","from":[812,175],"to":[968,175],"label":"どの集団？"},
+ {"type":"text","x":900,"y":360,"text":["「低所得」を選んだ割合"],"size":24},
+ {"type":"text","x":900,"y":405,"text":["87.0 %"],"size":30}
+]}
