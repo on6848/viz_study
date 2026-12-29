@@ -124,5 +124,14 @@
     "arxivUrl": "https://arxiv.org/abs/2609.26210",
     "oneLiner": "グラフを説明する AI に伝える集団名のみを入れ替えると、同じグラフでも説明の評価が変わることを、820 枚の実在のグラフと 12 の AI で測った論文。",
     "tags": ["Vision-Language Models", "Chart Interpretation", "Fairness"]
+  },
+  {
+    "slug": "2026-12-29-visual-stenography",
+    "date": "2026-12-29",
+    "title": "Visual Stenography: Feature Recreation and Preservation in Sketches of Noisy Line Charts",
+    "authors": "Proma, Correll, Quadri & Rosen, 2025",
+    "arxivUrl": "https://arxiv.org/abs/2510.11927",
+    "oneLiner": "ノイズのある折れ線グラフを 20 人に描き直してもらい、描き方が 3 つの型に分かれることと、傾向と山・谷は正確に、周期とノイズはおおまかに描かれることを示した論文。",
+    "tags": ["Visualization", "Graphical Perception", "Line Charts"]
   }
 ]
