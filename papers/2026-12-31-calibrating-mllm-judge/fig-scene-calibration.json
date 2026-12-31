@@ -1,0 +1,222 @@
+{
+ "w": 1200,
+ "h": 420,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 560,
+   "h": 380,
+   "label": "自信の値が当てにならない判定役",
+   "highlight": false
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 130,
+   "y": 180,
+   "size": 100,
+   "label": "自信 90%"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    200,
+    180
+   ],
+   "to": [
+    265,
+    180
+   ]
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 305,
+   "y": 152,
+   "size": 42
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 361,
+   "y": 152,
+   "size": 42
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 417,
+   "y": 152,
+   "size": 42
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 473,
+   "y": 152,
+   "size": 42
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 529,
+   "y": 152,
+   "size": 42
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 305,
+   "y": 214,
+   "size": 42
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 361,
+   "y": 214,
+   "size": 42
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 417,
+   "y": 214,
+   "size": 42
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 473,
+   "y": 214,
+   "size": 42
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 529,
+   "y": 214,
+   "size": 42
+  },
+  {
+   "type": "text",
+   "x": 300,
+   "y": 345,
+   "text": [
+    "10 回のうち正しいのは 6 回"
+   ],
+   "size": 26,
+   "weight": 700
+  },
+  {
+   "type": "box",
+   "x": 620,
+   "y": 20,
+   "w": 560,
+   "h": 380,
+   "label": "自信の値が当てになる判定役",
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 730,
+   "y": 180,
+   "size": 100,
+   "label": "自信 90%"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    800,
+    180
+   ],
+   "to": [
+    865,
+    180
+   ]
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 905,
+   "y": 152,
+   "size": 42
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 961,
+   "y": 152,
+   "size": 42
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 1017,
+   "y": 152,
+   "size": 42
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 1073,
+   "y": 152,
+   "size": 42
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 1129,
+   "y": 152,
+   "size": 42
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 905,
+   "y": 214,
+   "size": 42
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 961,
+   "y": 214,
+   "size": 42
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 1017,
+   "y": 214,
+   "size": 42
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 1073,
+   "y": 214,
+   "size": 42
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 1129,
+   "y": 214,
+   "size": 42
+  },
+  {
+   "type": "text",
+   "x": 900,
+   "y": 345,
+   "text": [
+    "10 回のうち正しいのは 9 回"
+   ],
+   "size": 26,
+   "weight": 700
+  }
+ ]
+}

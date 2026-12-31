@@ -133,5 +133,14 @@
     "arxivUrl": "https://arxiv.org/abs/2510.11927",
     "oneLiner": "ノイズのある折れ線グラフを 20 人に描き直してもらい、描き方が 3 つの型に分かれることと、傾向と山・谷は正確に、周期とノイズはおおまかに描かれることを示した論文。",
     "tags": ["Visualization", "Graphical Perception", "Line Charts"]
+  },
+  {
+    "slug": "2026-12-31-calibrating-mllm-judge",
+    "date": "2026-12-31",
+    "title": "Calibrating MLLM-as-a-judge via Multimodal Bayesian Prompt Ensembles",
+    "authors": "Slyman, Tanjim, Kafle & Lee, 2025",
+    "arxivUrl": "https://arxiv.org/abs/2509.08777",
+    "oneLiner": "画像の良し悪しを判定する AI について、画像を似たものどうしの群に分けてプロンプトの重みを変えると、AI が答える自信と実際の正解率のずれが小さくなることを示した論文。",
+    "tags": ["LLM-as-a-Judge", "Calibration", "Text-to-Image"]
   }
 ]

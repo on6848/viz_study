@@ -1,0 +1,139 @@
+{
+ "w": 1200,
+ "h": 560,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 360,
+   "h": 520,
+   "label": "① 画像を群に分ける",
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 420,
+   "y": 20,
+   "w": 360,
+   "h": 520,
+   "label": "② 群ごとに重みを決める",
+   "highlight": true
+  },
+  {
+   "type": "box",
+   "x": 820,
+   "y": 20,
+   "w": 360,
+   "h": 520,
+   "label": "③ 新しい画像を判定する",
+   "highlight": false
+  },
+  {
+   "type": "icon",
+   "icon": "ds_image_data",
+   "x": 200,
+   "y": 130,
+   "size": 80,
+   "label": "生成画像を集める"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    200,
+    238
+   ],
+   "to": [
+    200,
+    298
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "clustering",
+   "x": 200,
+   "y": 365,
+   "size": 90,
+   "label": "似た画像を群にする",
+   "sub": "人の答えは不要"
+  },
+  {
+   "type": "icon",
+   "icon": "rs_human_check",
+   "x": 600,
+   "y": 130,
+   "size": 80,
+   "label": "人の答え付きの組"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    600,
+    238
+   ],
+   "to": [
+    600,
+    298
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "rs_weights",
+   "x": 600,
+   "y": 365,
+   "size": 90,
+   "label": "人の答えに合うプロンプトを",
+   "sub": "重くする"
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 1000,
+   "y": 130,
+   "size": 80,
+   "label": "どの群に近いかを測る"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    1000,
+    238
+   ],
+   "to": [
+    1000,
+    298
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 1000,
+   "y": 365,
+   "size": 90,
+   "label": "その群の重みで",
+   "sub": "各プロンプトの答えを混ぜる"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    384,
+    365
+   ],
+   "to": [
+    416,
+    365
+   ]
+  },
+  {
+   "type": "arrow",
+   "from": [
+    784,
+    365
+   ],
+   "to": [
+    816,
+    365
+   ]
+  }
+ ]
+}

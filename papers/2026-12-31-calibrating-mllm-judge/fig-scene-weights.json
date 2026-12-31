@@ -1,0 +1,438 @@
+{
+ "w": 1200,
+ "h": 600,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 560,
+   "h": 560,
+   "label": "BPE：どの画像にも同じ重み",
+   "highlight": false
+  },
+  {
+   "type": "icon",
+   "icon": "pencil",
+   "x": 245,
+   "y": 125,
+   "size": 64,
+   "label": "風景画家"
+  },
+  {
+   "type": "icon",
+   "icon": "computer",
+   "x": 375,
+   "y": 125,
+   "size": 64,
+   "label": "デザイナー"
+  },
+  {
+   "type": "icon",
+   "icon": "camera",
+   "x": 505,
+   "y": 125,
+   "size": 64,
+   "label": "写真家"
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 100,
+   "y": 252,
+   "size": 50
+  },
+  {
+   "type": "text",
+   "x": 100,
+   "y": 312,
+   "text": [
+    "風景の絵"
+   ],
+   "size": 20
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     197,
+     270
+    ],
+    [
+     245.0,
+     270
+    ]
+   ],
+   "color": "series-1",
+   "width": 18
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     327,
+     270
+    ],
+    [
+     351.0,
+     270
+    ]
+   ],
+   "color": "text-muted",
+   "width": 18
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     457,
+     270
+    ],
+    [
+     481.0,
+     270
+    ]
+   ],
+   "color": "text-muted",
+   "width": 18
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 100,
+   "y": 362,
+   "size": 50
+  },
+  {
+   "type": "text",
+   "x": 100,
+   "y": 422,
+   "text": [
+    "宇宙の絵"
+   ],
+   "size": 20
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     197,
+     380
+    ],
+    [
+     245.0,
+     380
+    ]
+   ],
+   "color": "series-1",
+   "width": 18
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     327,
+     380
+    ],
+    [
+     351.0,
+     380
+    ]
+   ],
+   "color": "text-muted",
+   "width": 18
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     457,
+     380
+    ],
+    [
+     481.0,
+     380
+    ]
+   ],
+   "color": "text-muted",
+   "width": 18
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 100,
+   "y": 472,
+   "size": 50
+  },
+  {
+   "type": "text",
+   "x": 100,
+   "y": 532,
+   "text": [
+    "羊の写真"
+   ],
+   "size": 20
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     197,
+     490
+    ],
+    [
+     245.0,
+     490
+    ]
+   ],
+   "color": "series-1",
+   "width": 18
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     327,
+     490
+    ],
+    [
+     351.0,
+     490
+    ]
+   ],
+   "color": "text-muted",
+   "width": 18
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     457,
+     490
+    ],
+    [
+     481.0,
+     490
+    ]
+   ],
+   "color": "text-muted",
+   "width": 18
+  },
+  {
+   "type": "box",
+   "x": 620,
+   "y": 20,
+   "w": 560,
+   "h": 560,
+   "label": "MMB：画像の群ごとに違う重み",
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "pencil",
+   "x": 845,
+   "y": 125,
+   "size": 64,
+   "label": "風景画家"
+  },
+  {
+   "type": "icon",
+   "icon": "computer",
+   "x": 975,
+   "y": 125,
+   "size": 64,
+   "label": "デザイナー"
+  },
+  {
+   "type": "icon",
+   "icon": "camera",
+   "x": 1105,
+   "y": 125,
+   "size": 64,
+   "label": "写真家"
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 700,
+   "y": 252,
+   "size": 50
+  },
+  {
+   "type": "text",
+   "x": 700,
+   "y": 312,
+   "text": [
+    "風景の絵"
+   ],
+   "size": 20
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     797,
+     270
+    ],
+    [
+     878.6,
+     270
+    ]
+   ],
+   "color": "series-1",
+   "width": 18
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     927,
+     270
+    ],
+    [
+     936.6,
+     270
+    ]
+   ],
+   "color": "text-muted",
+   "width": 18
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     1057,
+     270
+    ],
+    [
+     1066.6,
+     270
+    ]
+   ],
+   "color": "text-muted",
+   "width": 18
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 700,
+   "y": 362,
+   "size": 50
+  },
+  {
+   "type": "text",
+   "x": 700,
+   "y": 422,
+   "text": [
+    "宇宙の絵"
+   ],
+   "size": 20
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     797,
+     380
+    ],
+    [
+     806.6,
+     380
+    ]
+   ],
+   "color": "text-muted",
+   "width": 18
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     927,
+     380
+    ],
+    [
+     1008.6,
+     380
+    ]
+   ],
+   "color": "series-1",
+   "width": 18
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     1057,
+     380
+    ],
+    [
+     1066.6,
+     380
+    ]
+   ],
+   "color": "text-muted",
+   "width": 18
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 700,
+   "y": 472,
+   "size": 50
+  },
+  {
+   "type": "text",
+   "x": 700,
+   "y": 532,
+   "text": [
+    "羊の写真"
+   ],
+   "size": 20
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     797,
+     490
+    ],
+    [
+     806.6,
+     490
+    ]
+   ],
+   "color": "text-muted",
+   "width": 18
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     927,
+     490
+    ],
+    [
+     936.6,
+     490
+    ]
+   ],
+   "color": "text-muted",
+   "width": 18
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     1057,
+     490
+    ],
+    [
+     1138.6,
+     490
+    ]
+   ],
+   "color": "series-1",
+   "width": 18
+  }
+ ]
+}
