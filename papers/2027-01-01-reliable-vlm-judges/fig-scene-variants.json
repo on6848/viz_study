@@ -1,0 +1,745 @@
+{
+ "w": 1200,
+ "h": 570,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 370,
+   "h": 470,
+   "label": "元の記録",
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 105,
+   "y": 90,
+   "w": 200,
+   "h": 200
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     155.0,
+     93
+    ],
+    [
+     155.0,
+     287
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     108,
+     140.0
+    ],
+    [
+     302,
+     140.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     205.0,
+     93
+    ],
+    [
+     205.0,
+     287
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     108,
+     190.0
+    ],
+    [
+     302,
+     190.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     255.0,
+     93
+    ],
+    [
+     255.0,
+     287
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     108,
+     240.0
+    ],
+    [
+     302,
+     240.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     205.0,
+     94
+    ],
+    [
+     205.0,
+     137.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     205.0,
+     193.0
+    ],
+    [
+     205.0,
+     286
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     130,
+     265
+    ],
+    [
+     130,
+     165
+    ],
+    [
+     280,
+     165
+    ],
+    [
+     280,
+     265
+    ]
+   ],
+   "color": "series-1",
+   "width": 5
+  },
+  {
+   "type": "icon",
+   "icon": "goal",
+   "x": 280,
+   "y": 265,
+   "size": 40.0
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 205,
+   "y": 350,
+   "size": 54
+  },
+  {
+   "type": "text",
+   "x": 205,
+   "y": 410,
+   "text": [
+    "成功"
+   ],
+   "size": 28
+  },
+  {
+   "type": "text",
+   "x": 205,
+   "y": 455,
+   "text": [
+    "旗にたどり着く"
+   ],
+   "size": 22
+  },
+  {
+   "type": "box",
+   "x": 415,
+   "y": 20,
+   "w": 370,
+   "h": 470,
+   "label": "手がかりを隠した記録",
+   "highlight": false
+  },
+  {
+   "type": "box",
+   "x": 500,
+   "y": 90,
+   "w": 200,
+   "h": 200
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     550.0,
+     93
+    ],
+    [
+     550.0,
+     287
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     503,
+     140.0
+    ],
+    [
+     697,
+     140.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     600.0,
+     93
+    ],
+    [
+     600.0,
+     287
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     503,
+     190.0
+    ],
+    [
+     697,
+     190.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     650.0,
+     93
+    ],
+    [
+     650.0,
+     287
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     503,
+     240.0
+    ],
+    [
+     697,
+     240.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     525,
+     265
+    ],
+    [
+     525,
+     165
+    ],
+    [
+     675,
+     165
+    ],
+    [
+     675,
+     265
+    ]
+   ],
+   "color": "series-1",
+   "width": 5
+  },
+  {
+   "type": "icon",
+   "icon": "goal",
+   "x": 675,
+   "y": 265,
+   "size": 40.0
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     552,
+     104
+    ],
+    [
+     648,
+     104
+    ]
+   ],
+   "color": "text-muted",
+   "width": 13
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     552,
+     120
+    ],
+    [
+     648,
+     120
+    ]
+   ],
+   "color": "text-muted",
+   "width": 13
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     552,
+     136
+    ],
+    [
+     648,
+     136
+    ]
+   ],
+   "color": "text-muted",
+   "width": 13
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     552,
+     152
+    ],
+    [
+     648,
+     152
+    ]
+   ],
+   "color": "text-muted",
+   "width": 13
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     552,
+     168
+    ],
+    [
+     648,
+     168
+    ]
+   ],
+   "color": "text-muted",
+   "width": 13
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     552,
+     184
+    ],
+    [
+     648,
+     184
+    ]
+   ],
+   "color": "text-muted",
+   "width": 13
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     552,
+     200
+    ],
+    [
+     648,
+     200
+    ]
+   ],
+   "color": "text-muted",
+   "width": 13
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     552,
+     216
+    ],
+    [
+     648,
+     216
+    ]
+   ],
+   "color": "text-muted",
+   "width": 13
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     552,
+     232
+    ],
+    [
+     648,
+     232
+    ]
+   ],
+   "color": "text-muted",
+   "width": 13
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     552,
+     248
+    ],
+    [
+     648,
+     248
+    ]
+   ],
+   "color": "text-muted",
+   "width": 13
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     552,
+     264
+    ],
+    [
+     648,
+     264
+    ]
+   ],
+   "color": "text-muted",
+   "width": 13
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     552,
+     280
+    ],
+    [
+     648,
+     280
+    ]
+   ],
+   "color": "text-muted",
+   "width": 13
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 600,
+   "y": 350,
+   "size": 54
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 410,
+   "text": [
+    "成功"
+   ],
+   "size": 28
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 455,
+   "text": [
+    "見えないが、たどり着く"
+   ],
+   "size": 22
+  },
+  {
+   "type": "box",
+   "x": 810,
+   "y": 20,
+   "w": 370,
+   "h": 470,
+   "label": "旗を動かした記録",
+   "highlight": true
+  },
+  {
+   "type": "box",
+   "x": 895,
+   "y": 90,
+   "w": 200,
+   "h": 200
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     945.0,
+     93
+    ],
+    [
+     945.0,
+     287
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     898,
+     140.0
+    ],
+    [
+     1092,
+     140.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     995.0,
+     93
+    ],
+    [
+     995.0,
+     287
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     898,
+     190.0
+    ],
+    [
+     1092,
+     190.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     1045.0,
+     93
+    ],
+    [
+     1045.0,
+     287
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     898,
+     240.0
+    ],
+    [
+     1092,
+     240.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     995.0,
+     94
+    ],
+    [
+     995.0,
+     137.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     995.0,
+     193.0
+    ],
+    [
+     995.0,
+     286
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     920,
+     265
+    ],
+    [
+     920,
+     165
+    ],
+    [
+     1070,
+     165
+    ],
+    [
+     1070,
+     265
+    ]
+   ],
+   "color": "series-1",
+   "width": 5
+  },
+  {
+   "type": "icon",
+   "icon": "goal",
+   "x": 1070,
+   "y": 115,
+   "size": 40.0
+  },
+  {
+   "type": "icon",
+   "icon": "robot",
+   "x": 1070,
+   "y": 265,
+   "size": 40.0
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 995,
+   "y": 350,
+   "size": 54
+  },
+  {
+   "type": "text",
+   "x": 995,
+   "y": 410,
+   "text": [
+    "失敗"
+   ],
+   "size": 28
+  },
+  {
+   "type": "text",
+   "x": 995,
+   "y": 455,
+   "text": [
+    "たどり着かない"
+   ],
+   "size": 22
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 540,
+   "text": [
+    "ロボットに出した行動の列は 3 つとも同じ"
+   ],
+   "size": 26
+  }
+ ]
+}

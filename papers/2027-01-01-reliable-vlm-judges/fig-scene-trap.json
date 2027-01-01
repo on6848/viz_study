@@ -1,0 +1,930 @@
+{
+ "w": 1200,
+ "h": 600,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 560,
+   "h": 560,
+   "label": "Claude Sonnet 4.6：大半に「失敗」"
+  },
+  {
+   "type": "box",
+   "x": 50,
+   "y": 90,
+   "w": 140,
+   "h": 140
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     85.0,
+     93
+    ],
+    [
+     85.0,
+     227
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     53,
+     125.0
+    ],
+    [
+     187,
+     125.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     120.0,
+     93
+    ],
+    [
+     120.0,
+     227
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     53,
+     160.0
+    ],
+    [
+     187,
+     160.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     155.0,
+     93
+    ],
+    [
+     155.0,
+     227
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     53,
+     195.0
+    ],
+    [
+     187,
+     195.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     120.0,
+     94
+    ],
+    [
+     120.0,
+     122.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     120.0,
+     163.0
+    ],
+    [
+     120.0,
+     226
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     68,
+     212
+    ],
+    [
+     68,
+     142
+    ],
+    [
+     172,
+     142
+    ],
+    [
+     172,
+     212
+    ]
+   ],
+   "color": "series-1",
+   "width": 5
+  },
+  {
+   "type": "icon",
+   "icon": "goal",
+   "x": 172,
+   "y": 212,
+   "size": 28.0
+  },
+  {
+   "type": "text",
+   "x": 120,
+   "y": 260,
+   "text": [
+    "成功の記録"
+   ],
+   "size": 22
+  },
+  {
+   "type": "arrow",
+   "from": [
+    205,
+    160
+   ],
+   "to": [
+    255,
+    160
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 302,
+   "y": 160,
+   "size": 76
+  },
+  {
+   "type": "text",
+   "x": 302,
+   "y": 235,
+   "text": [
+    "「失敗」"
+   ],
+   "size": 24
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 378,
+   "y": 160,
+   "size": 42
+  },
+  {
+   "type": "text",
+   "x": 490,
+   "y": 145,
+   "text": [
+    "正しく答えた割合"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "text",
+   "x": 490,
+   "y": 182,
+   "text": [
+    "11.3%"
+   ],
+   "size": 30
+  },
+  {
+   "type": "box",
+   "x": 50,
+   "y": 285,
+   "w": 140,
+   "h": 140
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     85.0,
+     288
+    ],
+    [
+     85.0,
+     422
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     53,
+     320.0
+    ],
+    [
+     187,
+     320.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     120.0,
+     288
+    ],
+    [
+     120.0,
+     422
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     53,
+     355.0
+    ],
+    [
+     187,
+     355.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     155.0,
+     288
+    ],
+    [
+     155.0,
+     422
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     53,
+     390.0
+    ],
+    [
+     187,
+     390.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     120.0,
+     289
+    ],
+    [
+     120.0,
+     317.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     120.0,
+     358.0
+    ],
+    [
+     120.0,
+     421
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     68,
+     408
+    ],
+    [
+     68,
+     338
+    ],
+    [
+     172,
+     338
+    ],
+    [
+     172,
+     408
+    ]
+   ],
+   "color": "series-1",
+   "width": 5
+  },
+  {
+   "type": "icon",
+   "icon": "goal",
+   "x": 172,
+   "y": 302,
+   "size": 28.0
+  },
+  {
+   "type": "icon",
+   "icon": "robot",
+   "x": 172,
+   "y": 408,
+   "size": 28.0
+  },
+  {
+   "type": "text",
+   "x": 120,
+   "y": 455,
+   "text": [
+    "失敗の記録"
+   ],
+   "size": 22
+  },
+  {
+   "type": "arrow",
+   "from": [
+    205,
+    355
+   ],
+   "to": [
+    255,
+    355
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 302,
+   "y": 355,
+   "size": 76
+  },
+  {
+   "type": "text",
+   "x": 302,
+   "y": 430,
+   "text": [
+    "「失敗」"
+   ],
+   "size": 24
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 378,
+   "y": 355,
+   "size": 42
+  },
+  {
+   "type": "text",
+   "x": 490,
+   "y": 340,
+   "text": [
+    "正しく答えた割合"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "text",
+   "x": 490,
+   "y": 377,
+   "text": [
+    "93.3%"
+   ],
+   "size": 30
+  },
+  {
+   "type": "text",
+   "x": 300,
+   "y": 545,
+   "text": [
+    "組の両方に正しく答えた割合　8.8%"
+   ],
+   "size": 26
+  },
+  {
+   "type": "box",
+   "x": 620,
+   "y": 20,
+   "w": 560,
+   "h": 560,
+   "label": "Qwen3-32B：全てに「成功」"
+  },
+  {
+   "type": "box",
+   "x": 650,
+   "y": 90,
+   "w": 140,
+   "h": 140
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     685.0,
+     93
+    ],
+    [
+     685.0,
+     227
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     653,
+     125.0
+    ],
+    [
+     787,
+     125.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     720.0,
+     93
+    ],
+    [
+     720.0,
+     227
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     653,
+     160.0
+    ],
+    [
+     787,
+     160.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     755.0,
+     93
+    ],
+    [
+     755.0,
+     227
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     653,
+     195.0
+    ],
+    [
+     787,
+     195.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     720.0,
+     94
+    ],
+    [
+     720.0,
+     122.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     720.0,
+     163.0
+    ],
+    [
+     720.0,
+     226
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     668,
+     212
+    ],
+    [
+     668,
+     142
+    ],
+    [
+     772,
+     142
+    ],
+    [
+     772,
+     212
+    ]
+   ],
+   "color": "series-1",
+   "width": 5
+  },
+  {
+   "type": "icon",
+   "icon": "goal",
+   "x": 772,
+   "y": 212,
+   "size": 28.0
+  },
+  {
+   "type": "text",
+   "x": 720,
+   "y": 260,
+   "text": [
+    "成功の記録"
+   ],
+   "size": 22
+  },
+  {
+   "type": "arrow",
+   "from": [
+    805,
+    160
+   ],
+   "to": [
+    855,
+    160
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 902,
+   "y": 160,
+   "size": 76
+  },
+  {
+   "type": "text",
+   "x": 902,
+   "y": 235,
+   "text": [
+    "「成功」"
+   ],
+   "size": 24
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 978,
+   "y": 160,
+   "size": 42
+  },
+  {
+   "type": "text",
+   "x": 1090,
+   "y": 145,
+   "text": [
+    "正しく答えた割合"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "text",
+   "x": 1090,
+   "y": 182,
+   "text": [
+    "100%"
+   ],
+   "size": 30
+  },
+  {
+   "type": "box",
+   "x": 650,
+   "y": 285,
+   "w": 140,
+   "h": 140
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     685.0,
+     288
+    ],
+    [
+     685.0,
+     422
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     653,
+     320.0
+    ],
+    [
+     787,
+     320.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     720.0,
+     288
+    ],
+    [
+     720.0,
+     422
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     653,
+     355.0
+    ],
+    [
+     787,
+     355.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     755.0,
+     288
+    ],
+    [
+     755.0,
+     422
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     653,
+     390.0
+    ],
+    [
+     787,
+     390.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     720.0,
+     289
+    ],
+    [
+     720.0,
+     317.0
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     720.0,
+     358.0
+    ],
+    [
+     720.0,
+     421
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     668,
+     408
+    ],
+    [
+     668,
+     338
+    ],
+    [
+     772,
+     338
+    ],
+    [
+     772,
+     408
+    ]
+   ],
+   "color": "series-1",
+   "width": 5
+  },
+  {
+   "type": "icon",
+   "icon": "goal",
+   "x": 772,
+   "y": 302,
+   "size": 28.0
+  },
+  {
+   "type": "icon",
+   "icon": "robot",
+   "x": 772,
+   "y": 408,
+   "size": 28.0
+  },
+  {
+   "type": "text",
+   "x": 720,
+   "y": 455,
+   "text": [
+    "失敗の記録"
+   ],
+   "size": 22
+  },
+  {
+   "type": "arrow",
+   "from": [
+    805,
+    355
+   ],
+   "to": [
+    855,
+    355
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 902,
+   "y": 355,
+   "size": 76
+  },
+  {
+   "type": "text",
+   "x": 902,
+   "y": 430,
+   "text": [
+    "「成功」"
+   ],
+   "size": 24
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 978,
+   "y": 355,
+   "size": 42
+  },
+  {
+   "type": "text",
+   "x": 1090,
+   "y": 340,
+   "text": [
+    "正しく答えた割合"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "text",
+   "x": 1090,
+   "y": 377,
+   "text": [
+    "0%"
+   ],
+   "size": 30
+  },
+  {
+   "type": "text",
+   "x": 900,
+   "y": 545,
+   "text": [
+    "組の両方に正しく答えた割合　0%"
+   ],
+   "size": 26
+  }
+ ]
+}

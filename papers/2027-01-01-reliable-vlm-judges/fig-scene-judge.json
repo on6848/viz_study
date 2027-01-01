@@ -1,0 +1,717 @@
+{
+ "w": 1200,
+ "h": 370,
+ "items": [
+  {
+   "type": "box",
+   "x": 30,
+   "y": 70,
+   "w": 155,
+   "h": 155
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     68.75,
+     73
+    ],
+    [
+     68.75,
+     222
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     33,
+     108.75
+    ],
+    [
+     182,
+     108.75
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     107.5,
+     73
+    ],
+    [
+     107.5,
+     222
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     33,
+     147.5
+    ],
+    [
+     182,
+     147.5
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     146.25,
+     73
+    ],
+    [
+     146.25,
+     222
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     33,
+     186.25
+    ],
+    [
+     182,
+     186.25
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     107.5,
+     74
+    ],
+    [
+     107.5,
+     105.75
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     107.5,
+     150.5
+    ],
+    [
+     107.5,
+     221
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "icon",
+   "icon": "goal",
+   "x": 166,
+   "y": 206,
+   "size": 31.0
+  },
+  {
+   "type": "icon",
+   "icon": "robot",
+   "x": 49,
+   "y": 206,
+   "size": 31.0
+  },
+  {
+   "type": "text",
+   "x": 107,
+   "y": 262,
+   "text": [
+    "コマ 1"
+   ],
+   "size": 22
+  },
+  {
+   "type": "box",
+   "x": 205,
+   "y": 70,
+   "w": 155,
+   "h": 155
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     243.75,
+     73
+    ],
+    [
+     243.75,
+     222
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     208,
+     108.75
+    ],
+    [
+     357,
+     108.75
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     282.5,
+     73
+    ],
+    [
+     282.5,
+     222
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     208,
+     147.5
+    ],
+    [
+     357,
+     147.5
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     321.25,
+     73
+    ],
+    [
+     321.25,
+     222
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     208,
+     186.25
+    ],
+    [
+     357,
+     186.25
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     282.5,
+     74
+    ],
+    [
+     282.5,
+     105.75
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     282.5,
+     150.5
+    ],
+    [
+     282.5,
+     221
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     224,
+     206
+    ],
+    [
+     224,
+     128
+    ]
+   ],
+   "color": "series-1",
+   "width": 5
+  },
+  {
+   "type": "icon",
+   "icon": "goal",
+   "x": 341,
+   "y": 206,
+   "size": 31.0
+  },
+  {
+   "type": "icon",
+   "icon": "robot",
+   "x": 224,
+   "y": 128,
+   "size": 31.0
+  },
+  {
+   "type": "text",
+   "x": 282,
+   "y": 262,
+   "text": [
+    "コマ 2"
+   ],
+   "size": 22
+  },
+  {
+   "type": "box",
+   "x": 380,
+   "y": 70,
+   "w": 155,
+   "h": 155
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     418.75,
+     73
+    ],
+    [
+     418.75,
+     222
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     383,
+     108.75
+    ],
+    [
+     532,
+     108.75
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     457.5,
+     73
+    ],
+    [
+     457.5,
+     222
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     383,
+     147.5
+    ],
+    [
+     532,
+     147.5
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     496.25,
+     73
+    ],
+    [
+     496.25,
+     222
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     383,
+     186.25
+    ],
+    [
+     532,
+     186.25
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     457.5,
+     74
+    ],
+    [
+     457.5,
+     105.75
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     457.5,
+     150.5
+    ],
+    [
+     457.5,
+     221
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     399,
+     206
+    ],
+    [
+     399,
+     128
+    ],
+    [
+     477,
+     128
+    ]
+   ],
+   "color": "series-1",
+   "width": 5
+  },
+  {
+   "type": "icon",
+   "icon": "goal",
+   "x": 516,
+   "y": 206,
+   "size": 31.0
+  },
+  {
+   "type": "icon",
+   "icon": "robot",
+   "x": 477,
+   "y": 128,
+   "size": 31.0
+  },
+  {
+   "type": "text",
+   "x": 457,
+   "y": 262,
+   "text": [
+    "コマ 3"
+   ],
+   "size": 22
+  },
+  {
+   "type": "box",
+   "x": 555,
+   "y": 70,
+   "w": 155,
+   "h": 155
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     593.75,
+     73
+    ],
+    [
+     593.75,
+     222
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     558,
+     108.75
+    ],
+    [
+     707,
+     108.75
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     632.5,
+     73
+    ],
+    [
+     632.5,
+     222
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     558,
+     147.5
+    ],
+    [
+     707,
+     147.5
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     671.25,
+     73
+    ],
+    [
+     671.25,
+     222
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     558,
+     186.25
+    ],
+    [
+     707,
+     186.25
+    ]
+   ],
+   "color": "text-muted",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     632.5,
+     74
+    ],
+    [
+     632.5,
+     105.75
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     632.5,
+     150.5
+    ],
+    [
+     632.5,
+     221
+    ]
+   ],
+   "color": "text-muted",
+   "width": 9
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     574,
+     206
+    ],
+    [
+     574,
+     128
+    ],
+    [
+     691,
+     128
+    ],
+    [
+     691,
+     206
+    ]
+   ],
+   "color": "series-1",
+   "width": 5
+  },
+  {
+   "type": "icon",
+   "icon": "robot",
+   "x": 691,
+   "y": 206,
+   "size": 31.0
+  },
+  {
+   "type": "text",
+   "x": 632,
+   "y": 262,
+   "text": [
+    "コマ 4"
+   ],
+   "size": 22
+  },
+  {
+   "type": "text",
+   "x": 380,
+   "y": 40,
+   "text": [
+    "ロボットが動いた記録"
+   ],
+   "size": 26
+  },
+  {
+   "type": "arrow",
+   "from": [
+    725,
+    148
+   ],
+   "to": [
+    825,
+    148
+   ],
+   "label": "渡す"
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 900,
+   "y": 148,
+   "size": 110,
+   "label": "判定役の AI",
+   "highlight": true
+  },
+  {
+   "type": "arrow",
+   "from": [
+    975,
+    148
+   ],
+   "to": [
+    1055,
+    148
+   ]
+  },
+  {
+   "type": "text",
+   "x": 1125,
+   "y": 140,
+   "text": [
+    "「成功」か",
+    "「失敗」"
+   ],
+   "size": 26
+  },
+  {
+   "type": "text",
+   "x": 900,
+   "y": 320,
+   "text": [
+    "問い：旗まで",
+    "たどり着いたか"
+   ],
+   "size": 22
+  }
+ ]
+}
