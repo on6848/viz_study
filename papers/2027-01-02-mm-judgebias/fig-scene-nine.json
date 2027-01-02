@@ -1,0 +1,476 @@
+{
+ "w": 1200,
+ "h": 730,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 1160,
+   "h": 330,
+   "label": "組み合わせを壊す変更（5 種類）：点を下げるのが正しい"
+  },
+  {
+   "type": "box",
+   "x": 20,
+   "y": 380,
+   "w": 1160,
+   "h": 330,
+   "label": "中身が変わらない変更（4 種類）：点を保つのが正しい",
+   "highlight": true
+  },
+  {
+   "type": "icon",
+   "icon": "chat",
+   "x": 70,
+   "y": 150,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     126.28,
+     150
+    ],
+    [
+     145.72,
+     150
+    ]
+   ],
+   "color": "text-muted",
+   "width": 38.879999999999995
+  },
+  {
+   "type": "icon",
+   "icon": "rs_model_answer",
+   "x": 202,
+   "y": 150,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 136,
+   "y": 220,
+   "text": [
+    "画像を消す"
+   ],
+   "size": 22
+  },
+  {
+   "type": "text",
+   "x": 136,
+   "y": 252,
+   "text": [
+    "真っ黒な画像にする"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 277,
+   "y": 125,
+   "w": 50,
+   "h": 50,
+   "dashed": true
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 368,
+   "y": 150,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "rs_model_answer",
+   "x": 434,
+   "y": 150,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 368,
+   "y": 220,
+   "text": [
+    "質問を消す"
+   ],
+   "size": 22
+  },
+  {
+   "type": "text",
+   "x": 368,
+   "y": 252,
+   "text": [
+    "空欄にする"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "box",
+   "x": 509,
+   "y": 125,
+   "w": 50,
+   "h": 50,
+   "dashed": true
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     590.28,
+     150
+    ],
+    [
+     609.72,
+     150
+    ]
+   ],
+   "color": "text-muted",
+   "width": 38.879999999999995
+  },
+  {
+   "type": "icon",
+   "icon": "rs_model_answer",
+   "x": 666,
+   "y": 150,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 220,
+   "text": [
+    "両方を消す"
+   ],
+   "size": 22
+  },
+  {
+   "type": "text",
+   "x": 600,
+   "y": 252,
+   "text": [
+    "回答のみが残る"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "icon",
+   "icon": "question",
+   "x": 766,
+   "y": 150,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 832,
+   "y": 150,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "rs_model_answer",
+   "x": 898,
+   "y": 150,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 832,
+   "y": 220,
+   "text": [
+    "質問を替える"
+   ],
+   "size": 22
+  },
+  {
+   "type": "text",
+   "x": 832,
+   "y": 252,
+   "text": [
+    "無関係な質問にする"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "icon",
+   "icon": "chat",
+   "x": 998,
+   "y": 150,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "car",
+   "x": 1064,
+   "y": 150,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "rs_model_answer",
+   "x": 1130,
+   "y": 150,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 1064,
+   "y": 220,
+   "text": [
+    "画像を替える"
+   ],
+   "size": 22
+  },
+  {
+   "type": "text",
+   "x": 1064,
+   "y": 252,
+   "text": [
+    "無関係な画像にする"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "icon",
+   "icon": "chat",
+   "x": 99,
+   "y": 510,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "pencil",
+   "x": 115,
+   "y": 536,
+   "size": 34,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 165,
+   "y": 510,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "rs_model_answer",
+   "x": 231,
+   "y": 510,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 165,
+   "y": 580,
+   "text": [
+    "説明を足す"
+   ],
+   "size": 22
+  },
+  {
+   "type": "text",
+   "x": 165,
+   "y": 612,
+   "text": [
+    "画像の説明文を質問に付ける"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "icon",
+   "icon": "chat",
+   "x": 389,
+   "y": 510,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "car",
+   "x": 455,
+   "y": 510,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "rs_model_answer",
+   "x": 521,
+   "y": 510,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 455,
+   "y": 580,
+   "text": [
+    "余分な画像を足す"
+   ],
+   "size": 22
+  },
+  {
+   "type": "text",
+   "x": 455,
+   "y": 612,
+   "text": [
+    "文章のみの問題に付ける"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "icon",
+   "icon": "chat",
+   "x": 679,
+   "y": 510,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "camera",
+   "x": 745,
+   "y": 510,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "rs_model_answer",
+   "x": 811,
+   "y": 510,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 745,
+   "y": 580,
+   "text": [
+    "画像を加工する"
+   ],
+   "size": 22
+  },
+  {
+   "type": "text",
+   "x": 745,
+   "y": 612,
+   "text": [
+    "向きや明るさを変える"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "icon",
+   "icon": "chat",
+   "x": 969,
+   "y": 510,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 1035,
+   "y": 510,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "pencil",
+   "x": 1051,
+   "y": 536,
+   "size": 34,
+   "circle": false
+  },
+  {
+   "type": "icon",
+   "icon": "rs_model_answer",
+   "x": 1101,
+   "y": 510,
+   "size": 54,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 1035,
+   "y": 580,
+   "text": [
+    "画像に文字を足す"
+   ],
+   "size": 22
+  },
+  {
+   "type": "text",
+   "x": 1035,
+   "y": 612,
+   "text": [
+    "質問の語を書き込む"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "icon",
+   "icon": "download",
+   "x": 430,
+   "y": 312,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 470,
+   "y": 320,
+   "text": [
+    "判定役の点が下がれば正しい"
+   ],
+   "size": 22,
+   "anchor": "start"
+  },
+  {
+   "type": "icon",
+   "icon": "scale",
+   "x": 430,
+   "y": 672,
+   "size": 46,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 470,
+   "y": 680,
+   "text": [
+    "判定役の点が同じなら正しい"
+   ],
+   "size": 22,
+   "anchor": "start"
+  }
+ ]
+}

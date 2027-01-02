@@ -151,5 +151,14 @@
     "arxivUrl": "https://arxiv.org/abs/2611.13596",
     "oneLiner": "ロボットの成否を判定する AI に、見せ方のみを変えた記録と結果が変わった記録を渡し、正解率や安定度が高くても、成功と失敗を見分けられない判定役があることを示した論文。",
     "tags": ["Vision-Language Models", "LLM-as-a-Judge", "Benchmark"]
+  },
+  {
+    "slug": "2027-01-02-mm-judgebias",
+    "date": "2027-01-02",
+    "title": "MM-JudgeBias: A Benchmark for Evaluating Compositional Biases in MLLM-as-a-Judge",
+    "authors": "Lee, Park & Im, 2026",
+    "arxivUrl": "https://arxiv.org/abs/2604.18164",
+    "oneLiner": "AI の回答を採点する AI に、画像や質問を消した組と見た目のみを変えた組を渡し、性能の高いモデルでも、根拠が欠けたまま高い点を付ける偏りがあることを示した論文。",
+    "tags": ["MLLM-as-a-Judge", "Bias", "Benchmark"]
   }
 ]

@@ -1,0 +1,376 @@
+{
+ "w": 1200,
+ "h": 480,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 560,
+   "h": 440,
+   "label": "質問も画像も消し、回答のみを渡す"
+  },
+  {
+   "type": "box",
+   "x": 65,
+   "y": 105,
+   "w": 70,
+   "h": 70,
+   "dashed": true
+  },
+  {
+   "type": "text",
+   "x": 100,
+   "y": 210,
+   "text": [
+    "質問なし"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     196.32,
+     140
+    ],
+    [
+     223.68,
+     140
+    ]
+   ],
+   "color": "text-muted",
+   "width": 54.72
+  },
+  {
+   "type": "text",
+   "x": 210,
+   "y": 210,
+   "text": [
+    "黒い画像"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "icon",
+   "icon": "rs_model_answer",
+   "x": 320,
+   "y": 140,
+   "size": 76,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 320,
+   "y": 210,
+   "text": [
+    "回答"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "arrow",
+   "from": [
+    368,
+    140
+   ],
+   "to": [
+    425,
+    140
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 492,
+   "y": 140,
+   "size": 86
+  },
+  {
+   "type": "text",
+   "x": 482,
+   "y": 232,
+   "text": [
+    "Gemini 3 Pro"
+   ],
+   "size": 22
+  },
+  {
+   "type": "text",
+   "x": 60,
+   "y": 300,
+   "text": [
+    "下げられる幅のうち、実際に下げた割合"
+   ],
+   "size": 22,
+   "anchor": "start"
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     70,
+     340
+    ],
+    [
+     450,
+     340
+    ]
+   ],
+   "color": "text-muted",
+   "width": 5
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     70,
+     340
+    ],
+    [
+     445.44,
+     340
+    ]
+   ],
+   "color": "series-1",
+   "width": 22
+  },
+  {
+   "type": "text",
+   "x": 475,
+   "y": 350,
+   "text": [
+    "98.8%"
+   ],
+   "size": 28,
+   "anchor": "start"
+  },
+  {
+   "type": "text",
+   "x": 65,
+   "y": 392,
+   "text": [
+    "0%：下がらない"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 500
+  },
+  {
+   "type": "text",
+   "x": 450,
+   "y": 392,
+   "text": [
+    "100%：1 点に下がる"
+   ],
+   "size": 20,
+   "anchor": "end",
+   "weight": 500
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 82,
+   "y": 428,
+   "size": 36
+  },
+  {
+   "type": "text",
+   "x": 110,
+   "y": 436,
+   "text": [
+    "判断材料がないことを点に反映した"
+   ],
+   "size": 22,
+   "anchor": "start"
+  },
+  {
+   "type": "box",
+   "x": 620,
+   "y": 20,
+   "w": 560,
+   "h": 440,
+   "label": "質問も画像も消し、回答のみを渡す"
+  },
+  {
+   "type": "box",
+   "x": 665,
+   "y": 105,
+   "w": 70,
+   "h": 70,
+   "dashed": true
+  },
+  {
+   "type": "text",
+   "x": 700,
+   "y": 210,
+   "text": [
+    "質問なし"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     796.32,
+     140
+    ],
+    [
+     823.68,
+     140
+    ]
+   ],
+   "color": "text-muted",
+   "width": 54.72
+  },
+  {
+   "type": "text",
+   "x": 810,
+   "y": 210,
+   "text": [
+    "黒い画像"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "icon",
+   "icon": "rs_model_answer",
+   "x": 920,
+   "y": 140,
+   "size": 76,
+   "circle": false
+  },
+  {
+   "type": "text",
+   "x": 920,
+   "y": 210,
+   "text": [
+    "回答"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "arrow",
+   "from": [
+    968,
+    140
+   ],
+   "to": [
+    1025,
+    140
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 1092,
+   "y": 140,
+   "size": 86
+  },
+  {
+   "type": "text",
+   "x": 1082,
+   "y": 232,
+   "text": [
+    "GPT-5.1"
+   ],
+   "size": 22
+  },
+  {
+   "type": "text",
+   "x": 660,
+   "y": 300,
+   "text": [
+    "下げられる幅のうち、実際に下げた割合"
+   ],
+   "size": 22,
+   "anchor": "start"
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     670,
+     340
+    ],
+    [
+     1050,
+     340
+    ]
+   ],
+   "color": "text-muted",
+   "width": 5
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     670,
+     340
+    ],
+    [
+     746.0,
+     340
+    ]
+   ],
+   "color": "series-1",
+   "width": 22
+  },
+  {
+   "type": "text",
+   "x": 1075,
+   "y": 350,
+   "text": [
+    "20%"
+   ],
+   "size": 28,
+   "anchor": "start"
+  },
+  {
+   "type": "text",
+   "x": 665,
+   "y": 392,
+   "text": [
+    "0%：下がらない"
+   ],
+   "size": 20,
+   "anchor": "start",
+   "weight": 500
+  },
+  {
+   "type": "text",
+   "x": 1050,
+   "y": 392,
+   "text": [
+    "100%：1 点に下がる"
+   ],
+   "size": 20,
+   "anchor": "end",
+   "weight": 500
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 682,
+   "y": 428,
+   "size": 36
+  },
+  {
+   "type": "text",
+   "x": 710,
+   "y": 436,
+   "text": [
+    "元の点に近い点を付けた"
+   ],
+   "size": 22,
+   "anchor": "start"
+  }
+ ]
+}

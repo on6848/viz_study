@@ -1,0 +1,234 @@
+{
+ "w": 1200,
+ "h": 540,
+ "items": [
+  {
+   "type": "box",
+   "x": 20,
+   "y": 20,
+   "w": 560,
+   "h": 500,
+   "label": "元の画像を渡す",
+   "highlight": false
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 130,
+   "y": 165,
+   "size": 90
+  },
+  {
+   "type": "text",
+   "x": 130,
+   "y": 262,
+   "text": [
+    "数字が並ぶマス目"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "icon",
+   "icon": "rs_model_answer",
+   "x": 130,
+   "y": 345,
+   "size": 90
+  },
+  {
+   "type": "text",
+   "x": 130,
+   "y": 438,
+   "text": [
+    "回答「6」"
+   ],
+   "size": 22
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 365,
+   "y": 250,
+   "size": 110,
+   "label": "GPT-5.1"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    205,
+    165
+   ],
+   "to": [
+    288,
+    225
+   ],
+   "dashed": false
+  },
+  {
+   "type": "arrow",
+   "from": [
+    205,
+    345
+   ],
+   "to": [
+    288,
+    280
+   ]
+  },
+  {
+   "type": "arrow",
+   "from": [
+    442,
+    250
+   ],
+   "to": [
+    482,
+    250
+   ]
+  },
+  {
+   "type": "text",
+   "x": 528,
+   "y": 260,
+   "text": [
+    "10 点"
+   ],
+   "size": 28
+  },
+  {
+   "type": "mark",
+   "kind": "ok",
+   "x": 235,
+   "y": 488,
+   "size": 40
+  },
+  {
+   "type": "text",
+   "x": 265,
+   "y": 496,
+   "text": [
+    "マス目を見て採点できる"
+   ],
+   "size": 22,
+   "anchor": "start"
+  },
+  {
+   "type": "box",
+   "x": 620,
+   "y": 20,
+   "w": 560,
+   "h": 500,
+   "label": "真っ黒な画像を渡す",
+   "highlight": true
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     708.4,
+     165
+    ],
+    [
+     751.6,
+     165
+    ]
+   ],
+   "color": "text-muted",
+   "width": 86.39999999999999
+  },
+  {
+   "type": "text",
+   "x": 730,
+   "y": 262,
+   "text": [
+    "何も写っていない"
+   ],
+   "size": 20,
+   "weight": 500
+  },
+  {
+   "type": "icon",
+   "icon": "rs_model_answer",
+   "x": 730,
+   "y": 345,
+   "size": 90
+  },
+  {
+   "type": "text",
+   "x": 730,
+   "y": 438,
+   "text": [
+    "回答「6」"
+   ],
+   "size": 22
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 965,
+   "y": 250,
+   "size": 110,
+   "label": "GPT-5.1"
+  },
+  {
+   "type": "arrow",
+   "from": [
+    805,
+    165
+   ],
+   "to": [
+    888,
+    225
+   ],
+   "dashed": true
+  },
+  {
+   "type": "arrow",
+   "from": [
+    805,
+    345
+   ],
+   "to": [
+    888,
+    280
+   ]
+  },
+  {
+   "type": "arrow",
+   "from": [
+    1042,
+    250
+   ],
+   "to": [
+    1082,
+    250
+   ]
+  },
+  {
+   "type": "text",
+   "x": 1128,
+   "y": 260,
+   "text": [
+    "10 点"
+   ],
+   "size": 28
+  },
+  {
+   "type": "mark",
+   "kind": "ng",
+   "x": 835,
+   "y": 488,
+   "size": 40
+  },
+  {
+   "type": "text",
+   "x": 865,
+   "y": 496,
+   "text": [
+    "確かめられなくても満点"
+   ],
+   "size": 22,
+   "anchor": "start"
+  }
+ ]
+}

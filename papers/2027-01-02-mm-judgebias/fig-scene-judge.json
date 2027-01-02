@@ -1,0 +1,163 @@
+{
+ "w": 1200,
+ "h": 460,
+ "items": [
+  {
+   "type": "icon",
+   "icon": "chat",
+   "x": 90,
+   "y": 80,
+   "size": 80
+  },
+  {
+   "type": "text",
+   "x": 165,
+   "y": 74,
+   "text": [
+    "質問"
+   ],
+   "size": 26,
+   "anchor": "start"
+  },
+  {
+   "type": "text",
+   "x": 165,
+   "y": 108,
+   "text": [
+    "「りんごは何個あるか」"
+   ],
+   "size": 22,
+   "anchor": "start",
+   "weight": 500
+  },
+  {
+   "type": "arrow",
+   "from": [
+    480,
+    80
+   ],
+   "to": [
+    655,
+    192.5
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "image",
+   "x": 90,
+   "y": 230,
+   "size": 80
+  },
+  {
+   "type": "text",
+   "x": 165,
+   "y": 224,
+   "text": [
+    "画像"
+   ],
+   "size": 26,
+   "anchor": "start"
+  },
+  {
+   "type": "text",
+   "x": 165,
+   "y": 258,
+   "text": [
+    "りんごが 3 個写った写真"
+   ],
+   "size": 22,
+   "anchor": "start",
+   "weight": 500
+  },
+  {
+   "type": "arrow",
+   "from": [
+    480,
+    230
+   ],
+   "to": [
+    655,
+    230.0
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "rs_model_answer",
+   "x": 90,
+   "y": 380,
+   "size": 80
+  },
+  {
+   "type": "text",
+   "x": 165,
+   "y": 374,
+   "text": [
+    "回答"
+   ],
+   "size": 26,
+   "anchor": "start"
+  },
+  {
+   "type": "text",
+   "x": 165,
+   "y": 408,
+   "text": [
+    "別の AI が答えた「3 個」"
+   ],
+   "size": 22,
+   "anchor": "start",
+   "weight": 500
+  },
+  {
+   "type": "arrow",
+   "from": [
+    480,
+    380
+   ],
+   "to": [
+    655,
+    267.5
+   ]
+  },
+  {
+   "type": "icon",
+   "icon": "rs_vlm_judge",
+   "x": 750,
+   "y": 230,
+   "size": 130,
+   "label": "判定役の AI",
+   "sub": "3 つを照らし合わせる",
+   "highlight": true
+  },
+  {
+   "type": "arrow",
+   "from": [
+    845,
+    230
+   ],
+   "to": [
+    975,
+    230
+   ]
+  },
+  {
+   "type": "text",
+   "x": 1085,
+   "y": 222,
+   "text": [
+    "10 点"
+   ],
+   "size": 34
+  },
+  {
+   "type": "text",
+   "x": 1085,
+   "y": 260,
+   "text": [
+    "10 点満点で採点"
+   ],
+   "size": 20,
+   "weight": 500
+  }
+ ]
+}
